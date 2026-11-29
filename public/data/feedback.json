@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T14:59:17.779845+08:00",
+  "updatedAt": "2026-11-29T17:08:03.009830+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3894,6 +3894,52 @@
             "en": "• If you have the chance, spend about 30 minutes to an hour talking with an AI tool such as Doubao or ChatGPT. Set its role and personality, tell it what you want it to do and how you want it to respond, and specify the scope, structure, and format. You can ask for bold text, italics, bullet points, and symbols that make the answer easier to scan and organize.\n\n• Try a sample motion such as “All houses in the world should be painted the same color.” Ask for arguments for and against it in language that students can easily understand, along with evidence and citable sources you can check yourself. Check the sources, facts, and readability. Use the AI to explore the topic and find evidence you can work with, then develop the arguments in your own words.",
             "zh": "• 如果有机会，可以花大约 30 分钟到 1 小时和豆包、ChatGPT 或其他 AI 工具对话。先设定它的角色和个性，告诉它你希望它做什么、怎样回应，并说明内容范围、结构和格式。你可以要求它使用粗体、斜体、项目符号，以及帮助你快速看懂和整理内容的符号。\n\n• 可以用一个示例辩题练习，例如“世界上所有的房子都应该漆成同一种颜色”。请 AI 用学生容易理解的语言给出正反两方的论点，并提供证据和自己可以核查、引用的来源。核查来源和事实，同时看看回答是否易读。把 AI 当作探索辩题、寻找可用证据的工具，再用自己的话组织论证。"
           }
+        },
+        {
+          "id": "sun-1500-2026-11-29",
+          "date": "2026-11-29",
+          "time": "15:00–16:30",
+          "status": "held",
+          "students": [
+            {
+              "id": "leo",
+              "name": "Leo",
+              "en": null,
+              "zh": null
+            },
+            {
+              "id": "max",
+              "name": "Max",
+              "en": "• Leave toys at home for the next class: Max, please leave your toys at home for the next class. The toys became a distraction during this lesson. Keeping them at home next time will help everyone stay focused on the class activity.\n• Max kept talking to a classmate in Chinese throughout the lesson. The conversations disrupted both students and made it hard for them to follow the lesson and learn. Max, save side conversations for after class so both of you can focus on the lesson.",
+              "zh": "• 下节课请把玩具留在家里：Max，下节课请把玩具留在家里。这节课上，玩具让课堂分了心。下次把玩具留在家里，可以帮助大家专心参与课堂活动。\n• Max 在整节课里不断用中文和一位同学说话。这些交谈让两个人都分了心，很难跟上课堂内容，也影响了他们的学习。Max，想和同学聊的话可以留到下课后说，这样你们两个人上课时都能专心。"
+            },
+            {
+              "id": "celia",
+              "name": "Celia",
+              "en": null,
+              "zh": null
+            },
+            {
+              "id": "august",
+              "name": "August",
+              "en": null,
+              "zh": null
+            },
+            {
+              "id": "eva",
+              "name": "Eva",
+              "en": null,
+              "zh": null
+            },
+            {
+              "id": "james",
+              "name": "James",
+              "en": "• Recommendation to return to the morning class: I suggest that James return to the morning class to see whether that setting helps him stay focused and manage distractions. During class, I asked James twice to put his books away. He then took out a classmate’s toys. A classmate also kept talking to him in Chinese throughout the lesson. The conversations disrupted both students and made it hard for them to follow the lesson and learn.\n• James needs to practice putting materials away when asked and bringing his attention back to the lesson. In the morning class, we can see whether the different setting helps him do that more consistently.",
+              "zh": "• 建议回到上午班：我建议 James 回到上午班，看看这个课堂环境能不能帮助他更专注、更好地应对干扰。上课时，我提醒了 James 两次把书收起来。之后，他又拿出了同学的玩具。还有一位同学在整节课里不断用中文和他说话。这些交谈让两个人都分了心，很难跟上课堂内容，也影响了他们的学习。\n• James 需要练习在收到提醒后把东西收好，把注意力转回课堂。回到上午班后，我们可以观察这个环境能不能帮助他更稳定地做到这一点。"
+            }
+          ],
+          "classContent": null,
+          "homework": null
         }
       ]
     },

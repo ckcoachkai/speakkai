@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T14:59:17.779845+08:00",
+  "updatedAt": "2026-11-29T17:08:03.009830+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3211,6 +3211,39 @@
             ],
             "prepareFor": "Researching and checking evidence · 研究和核查证据"
           }
+        },
+        {
+          "id": "sun-1500-2026-11-29",
+          "date": "2026-11-29",
+          "time": "15:00–16:30",
+          "classContent": [],
+          "homework": null,
+          "students": [
+            {
+              "name": "Leo",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-11-29&student=leo"
+            },
+            {
+              "name": "Max",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-11-29&student=max"
+            },
+            {
+              "name": "Celia",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-11-29&student=celia"
+            },
+            {
+              "name": "August",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-11-29&student=august"
+            },
+            {
+              "name": "Eva",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-11-29&student=eva"
+            },
+            {
+              "name": "James",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-11-29&student=james"
+            }
+          ]
         }
       ]
     },
