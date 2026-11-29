@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T17:08:03.009830+08:00",
+  "updatedAt": "2026-11-29T23:25:49.473215+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4914,10 +4914,13 @@
             }
           ],
           "classContent": {
-            "en": "• We listened to prepared speeches and discussed how to make an expository speech clear and useful to the audience. A personal story can take about 40% of a speech, leaving about 60% to explain the concept, what makes it unique, the main takeaway, and a call to action. We also discussed fitting the work from homework into the speech itself.\n\n• We looked at ways to structure and deliver a competition speech. A concrete example can open with a question for listeners, followed by the topic and a personal connection. The speaker can bring the audience through a difficult moment and lift them back up with a quick solution. We discussed making the wording concise when over time, speaking more slowly and projecting the voice, looking up from the page, and defining unfamiliar terms when they are introduced. “PID” came up as an example of an abbreviation the audience may need explained.",
-            "zh": "• 我们听了学生的备稿演讲，并讨论了怎样让说明性演讲既容易听懂，也能让听众有所收获。个人故事可以占演讲的约 40%，剩下约 60% 用来解释概念、它的独特之处、希望听众记住的核心信息，以及行动号召。我们也讨论了怎样把作业里做好的内容融入演讲本身。\n\n• 我们讨论了怎样组织和呈现比赛演讲。可以用一个具体例子开场，让听众产生疑问，再引出主题和它与自己经历的联系。演讲者可以带着听众感受一段困难的经历，最后用一个简短的解决办法把情绪带回来。我们还讨论了超时时怎样精简措辞，怎样放慢语速、把声音送出去和抬头看听众，以及怎样在第一次用到陌生术语时加以解释。“PID”是课堂上提到的例子，听众可能需要先了解这个缩写是什么意思。"
+            "en": "• We listened to prepared speeches and discussed how to make an expository speech clear and useful to the audience. A personal story can take about 40% of a speech, leaving about 60% to explain the concept, what makes it unique, the main takeaway, and a call to action. We also discussed fitting the work from homework into the speech itself.\n\n• We looked at ways to structure and deliver a competition speech. A concrete example can open with a question for listeners, followed by the topic and a personal connection. The speaker can bring the audience through a difficult moment and lift them back up with a quick solution. We discussed making the wording concise when over time, speaking more slowly and projecting the voice, looking up from the page, and defining unfamiliar terms when they are introduced. “PID” came up as an example of an abbreviation the audience may need explained.\n\n• We also worked on four types of humor and how to add them to a speech. We looked at self-deprecating humor, wordplay or misdirection, exaggeration, and observational humor, and thought about where each kind could fit.",
+            "zh": "• 我们听了学生的备稿演讲，并讨论了怎样让说明性演讲既容易听懂，也能让听众有所收获。个人故事可以占演讲的约 40%，剩下约 60% 用来解释概念、它的独特之处、希望听众记住的核心信息，以及行动号召。我们也讨论了怎样把作业里做好的内容融入演讲本身。\n\n• 我们讨论了怎样组织和呈现比赛演讲。可以用一个具体例子开场，让听众产生疑问，再引出主题和它与自己经历的联系。演讲者可以带着听众感受一段困难的经历，最后用一个简短的解决办法把情绪带回来。我们还讨论了超时时怎样精简措辞，怎样放慢语速、把声音送出去和抬头看听众，以及怎样在第一次用到陌生术语时加以解释。“PID”是课堂上提到的例子，听众可能需要先了解这个缩写是什么意思。\n\n• 我们也练习了四种幽默，以及怎么把它们加进演讲里。我们看了自嘲、双关或误导、夸张和观察式幽默，并想了想每种幽默可以放在演讲的哪些地方。"
           },
-          "homework": null
+          "homework": {
+            "en": "• Write at least two examples for each of the four types of humor: self-deprecating, wordplay or misdirection, exaggeration, and observational humor.\n\n• See if you can add some of your examples to your speech. Test them out on an audience to see what works.",
+            "zh": "• 四种幽默各写至少两个例子：自嘲、文字游戏或误导、夸张，以及观察式幽默。\n\n• 看看能不能把其中一些例子加进自己的演讲里。试着讲给听众听，看看哪些例子有效。"
+          }
         }
       ]
     },
@@ -5298,8 +5301,8 @@
             {
               "id": "sean",
               "name": "Sean",
-              "en": null,
-              "zh": null
+              "en": "• Sean’s updated topic was good. I could see that he had worked on the speech, improved it, and added more material. The biggest next step is to show how the audience can connect with the speech and what value it can offer them. I’d like him to add more about why other people should care. The topic is still a little general. It can work as it is if he is giving the speech outside a competition. If he wants to compete, think about what unique perspective he can bring to it. What impact could the idea have on society, and how could it help other people?",
+              "zh": "• Sean 更新后的题目不错。我能看出他下了功夫，演讲有了进步，也加进了更多内容。接下来最重要的是讲清楚听众怎么和这篇演讲产生联系，以及这篇演讲能带给他们什么。我希望他多讲一点，说明别人为什么应该关心这个话题。现在的题目还是有点宽泛。如果不参赛，这个题目现在就可以用。如果想参赛，可以再想想自己能从什么独特的角度来讲。这个想法能对社会产生什么影响？它能怎样帮助别人？"
             },
             {
               "id": "nelson",
@@ -5315,10 +5318,13 @@
             }
           ],
           "classContent": {
-            "en": "• We listened to a prepared speech and discussed polishing the content before working on presentation. I also reminded the students to put down their phones and explained why relying on a phone to write and revise longer work can be inconvenient.\n\n• Students were asked to share their views on a hypothetical leadership scenario involving Jensen Huang. Imagine that the U.S. president persuaded company leaders and the media to support bringing him back as CEO of the world’s largest company. Would that be a good or bad decision? More broadly, if a potential leader had serious ethical problems, would it be acceptable to return them to power if keeping them out might hurt the stock market or the economy? Could allowing a problematic person back into a leadership role be justified by benefits to the wider world? What matters more, equality or power?",
-            "zh": "• 我们听了一篇备稿演讲，并讨论了怎样先打磨内容，再练习台上的呈现。我也提醒同学们把手机放下，并解释了为什么只用手机来写和改篇幅较长的稿件会不方便。\n\n• 同学们围绕一个涉及黄仁勋的假设情境分享自己的看法。假设美国总统说服了公司领导层和媒体，支持让黄仁勋重新担任世界上最大公司的首席执行官，这会是一个好决定还是坏决定？进一步想，如果一位潜在的领导者存在严重的道德问题，而让他离开权力岗位可能会影响股市或经济，那么让他重新掌权可以接受吗？如果让有问题的人重新掌权可以让更广泛的社会受益，这样做有道理吗？平等和权力，哪一个更重要？"
+            "en": "• We listened to a prepared speech and discussed polishing the content before working on presentation. I also reminded the students to put down their phones and explained why relying on a phone to write and revise longer work can be inconvenient.\n\n• Students were asked to share their views on a hypothetical leadership scenario involving Jensen Huang. Imagine that the U.S. president persuaded company leaders and the media to support bringing him back as CEO of the world’s largest company. Would that be a good or bad decision? More broadly, if a potential leader had serious ethical problems, would it be acceptable to return them to power if keeping them out might hurt the stock market or the economy? Could allowing a problematic person back into a leadership role be justified by benefits to the wider world? What matters more, equality or power?\n\n• As we practiced our speeches, we focused on one question: Why should the audience care? We talked about how to make the speech matter to the people listening and how the message could have a positive impact on them.",
+            "zh": "• 我们听了一篇备稿演讲，并讨论了怎样先打磨内容，再练习台上的呈现。我也提醒同学们把手机放下，并解释了为什么只用手机来写和改篇幅较长的稿件会不方便。\n\n• 同学们围绕一个涉及黄仁勋的假设情境分享自己的看法。假设美国总统说服了公司领导层和媒体，支持让黄仁勋重新担任世界上最大公司的首席执行官，这会是一个好决定还是坏决定？进一步想，如果一位潜在的领导者存在严重的道德问题，而让他离开权力岗位可能会影响股市或经济，那么让他重新掌权可以接受吗？如果让有问题的人重新掌权可以让更广泛的社会受益，这样做有道理吗？平等和权力，哪一个更重要？\n\n• 练习演讲时，我们重点思考了一个问题：听众为什么要关心这个话题？我们讨论了如何让演讲和听众有关，以及演讲的信息可以怎样对听众产生积极的影响。"
           },
-          "homework": null
+          "homework": {
+            "en": "• Practice your updated speech. As you go through it, make sure the audience can hear why they should care and how your message could have a positive impact on them. Show what the speech means for the people listening as well as what it means to you.",
+            "zh": "• 练习你更新后的演讲。练习时，要让听众听得出他们为什么应该关心这个话题，以及你的信息可以怎样对他们产生积极的影响。除了讲清楚这件事对你自己的意义，也要讲清楚它对听众有什么意义。"
+          }
         }
       ]
     },
