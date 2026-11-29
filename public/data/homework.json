@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T19:00:12.859434+08:00",
+  "updatedAt": "2026-11-29T14:59:17.779845+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2476,6 +2476,33 @@
             ],
             "prepareFor": "Impromptu speaking practice · 即兴演讲练习"
           }
+        },
+        {
+          "id": "sun-1130-2026-11-29",
+          "date": "2026-11-29",
+          "time": "11:30–13:00",
+          "classContent": [
+            "• We practiced impromptu speaking using prompts about choosing between game development and livestream gaming, whether children should learn to save money, and where a kite that could take you anywhere would go. Students worked on expanding their answers with specific reasons and examples, considering another view, sharing how they felt, and ending with a recommendation or challenge. Some speakers tried their answers again after receiving feedback."
+          ],
+          "homework": null,
+          "students": [
+            {
+              "name": "Berlingo",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-11-29&student=berlingo"
+            },
+            {
+              "name": "Yiyi",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-11-29&student=yiyi"
+            },
+            {
+              "name": "Charles",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-11-29&student=charles"
+            },
+            {
+              "name": "Ethan",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-11-29&student=ethan"
+            }
+          ]
         }
       ]
     },
@@ -2815,6 +2842,37 @@
             ],
             "prepareFor": "Impromptu speaking practice · 即兴演讲练习"
           }
+        },
+        {
+          "id": "sun-1330-2026-11-29",
+          "date": "2026-11-29",
+          "time": "13:30–15:00",
+          "classContent": [
+            "• We practiced impromptu responses, including “Ugly Tree House” and “Gray Rabbit.” Coaching covered addressing an audience consistently, bringing ideas from the opening back at the end, ending with impact, and matching delivery to the content through emotion, breathing, clear articulation, and eye contact."
+          ],
+          "homework": null,
+          "students": [
+            {
+              "name": "Arthur",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-11-29&student=arthur"
+            },
+            {
+              "name": "Audrey",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-11-29&student=audrey"
+            },
+            {
+              "name": "Ning",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-11-29&student=ning"
+            },
+            {
+              "name": "Teresa",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-11-29&student=teresa"
+            },
+            {
+              "name": "April",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-11-29&student=april"
+            }
+          ]
         }
       ]
     },
