@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "series": [
     {
       "id": "nhsdlc",
@@ -766,7 +766,7 @@
       "place": "Online",
       "format": "Extemporaneous Debate (secondary), Public Forum Debate, Original Oratory, Extemporaneous Debate (junior), Expository Speech",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1730",
-      "deadline": "Portal signup cutoff November 23, 2026.",
+      "deadline": "Registration closed November 23, 2026.",
       "divisions": [
         {
           "title": "Extemporaneous Debate (secondary)",
@@ -803,10 +803,7 @@
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1733",
           "deadline": "2026-11-23"
         }
-      ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1730",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      ]
     },
     {
       "id": "wsda-greater-bay",
@@ -814,17 +811,17 @@
       "title": "WSDA Greater Bay Fall Open",
       "short": "WSDA Shenzhen",
       "start": "2026-12-05",
-      "end": "2026-12-06",
+      "end": "2026-12-05",
       "region": "mainland",
       "place": "Shenzhen · Shenzhen Whittle School",
       "format": "Public Forum Debate, Interpretation, Original Oratory",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1781",
-      "deadline": "Portal signup cutoff November 23, 2026.",
+      "deadline": "Registration closed November 23, 2026.",
       "divisions": [
         {
           "title": "Public Forum Debate",
           "start": "2026-12-05",
-          "end": "2026-12-06",
+          "end": "2026-12-05",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1781",
           "deadline": "2026-11-23"
         },
@@ -842,10 +839,7 @@
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1782",
           "deadline": "2026-11-23"
         }
-      ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1781",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      ]
     },
     {
       "id": "esdp-december",
@@ -975,7 +969,7 @@
       ],
       "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1777",
       "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      "signupNote": "The portal lists Junior Extemporaneous Debate as full. Check Expository Speech availability separately."
     },
     {
       "id": "wsda-suzhou",
@@ -988,35 +982,35 @@
       "place": "Kunshan · Dipont HuaYao Collegiate School Kunshan",
       "format": "Public Forum Debate, Original Oratory, Expository Speech, Extemporaneous Debate (junior)",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1793",
-      "deadline": "Portal signup cutoff November 30, 2026.",
+      "deadline": "Portal signup cutoff December 2, 2026.",
       "divisions": [
         {
           "title": "Public Forum Debate",
           "start": "2026-12-12",
           "end": "2026-12-13",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1793",
-          "deadline": "2026-11-30"
+          "deadline": "2026-12-02"
         },
         {
           "title": "Original Oratory",
           "start": "2026-12-12",
           "end": "2026-12-12",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1794",
-          "deadline": "2026-11-30"
+          "deadline": "2026-12-02"
         },
         {
           "title": "Expository Speech",
           "start": "2026-12-13",
           "end": "2026-12-13",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1791",
-          "deadline": "2026-11-30"
+          "deadline": "2026-12-02"
         },
         {
           "title": "Extemporaneous Debate (junior)",
           "start": "2026-12-13",
           "end": "2026-12-13",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1792",
-          "deadline": "2026-11-30"
+          "deadline": "2026-12-02"
         }
       ],
       "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1793",
@@ -1330,7 +1324,7 @@
       "end": "2026-12-27",
       "region": "mainland",
       "place": "Shanghai",
-      "format": "Public Forum Debate, Extemporaneous Debate (secondary), Original Oratory, Impromptu Speech",
+      "format": "Public Forum Debate, Extemporaneous Debate (secondary), Original Oratory, Impromptu Speech, Interpretation",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1752",
       "deadline": "Portal signup cutoff December 14, 2026.",
       "note": "Secondary-school round. The Shanghai junior round is January 9–10.",
@@ -1361,6 +1355,13 @@
           "start": "2026-12-27",
           "end": "2026-12-27",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1814",
+          "deadline": "2026-12-14"
+        },
+        {
+          "title": "Interpretation",
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "source": "https://mp.ebaoming.cn/eventDetail?eventId=1755",
           "deadline": "2026-12-14"
         }
       ],
@@ -1938,6 +1939,46 @@
       "note": "Ages 6–16. The Asian Round is for qualifying medalists from the first round."
     },
     {
+      "id": "wsda-winternational-2027-secondary",
+      "series": "wsda",
+      "title": "WSDA Winternational Championship · Middle and High School",
+      "short": "WSDA Winternational",
+      "start": "2027-02-18",
+      "end": "2027-02-20",
+      "region": "online",
+      "place": "Online · WSDA",
+      "format": "Public Forum Debate, Original Oratory, Extemporaneous Debate",
+      "source": "https://mp.ebaoming.cn/eventDetail?eventId=1829",
+      "deadline": "Portal signup cutoff January 24, 2027.",
+      "eligibility": "Public Forum and Original Oratory list middle- and high-school divisions. Extemporaneous Debate lists an open division.",
+      "divisions": [
+        {
+          "title": "Public Forum Debate",
+          "start": "2027-02-18",
+          "end": "2027-02-20",
+          "source": "https://mp.ebaoming.cn/eventDetail?eventId=1829",
+          "deadline": "2027-01-24"
+        },
+        {
+          "title": "Original Oratory",
+          "start": "2027-02-18",
+          "end": "2027-02-19",
+          "source": "https://mp.ebaoming.cn/eventDetail?eventId=1827",
+          "deadline": "2027-01-24"
+        },
+        {
+          "title": "Extemporaneous Debate",
+          "start": "2027-02-18",
+          "end": "2027-02-20",
+          "source": "https://mp.ebaoming.cn/eventDetail?eventId=1828",
+          "deadline": "2027-01-24"
+        }
+      ],
+      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1829",
+      "signupLabel": "WSDA registration and details",
+      "signupNote": "Open the division you want in the WSDA portal to check eligibility and register."
+    },
+    {
       "id": "esu-int-macao",
       "series": "esu-i",
       "title": "ESU International Public Speaking Competition Macao final",
@@ -1980,6 +2021,39 @@
       "format": "English school debate",
       "source": "https://hkitdc.org/debate_comp_eng_2027/",
       "note": "Entry is through eligible Hong Kong secondary or international schools. The organizer may adjust the dates."
+    },
+    {
+      "id": "wsda-winternational-2027-junior",
+      "series": "wsda",
+      "title": "WSDA Junior Winternational Championship",
+      "short": "WSDA Junior Winternational",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "region": "online",
+      "place": "Online · WSDA",
+      "format": "Junior Expository Speech, Junior Extemporaneous Debate",
+      "source": "https://mp.ebaoming.cn/eventDetail?eventId=1825",
+      "deadline": "Portal signup cutoff January 24, 2027.",
+      "eligibility": "Expository Speech lists grades 1–3 and 4–6. Extemporaneous Debate lists a junior division.",
+      "divisions": [
+        {
+          "title": "Junior Expository Speech",
+          "start": "2027-02-20",
+          "end": "2027-02-21",
+          "source": "https://mp.ebaoming.cn/eventDetail?eventId=1825",
+          "deadline": "2027-01-24"
+        },
+        {
+          "title": "Junior Extemporaneous Debate",
+          "start": "2027-02-20",
+          "end": "2027-02-21",
+          "source": "https://mp.ebaoming.cn/eventDetail?eventId=1826",
+          "deadline": "2027-01-24"
+        }
+      ],
+      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1825",
+      "signupLabel": "WSDA registration and details",
+      "signupNote": "Open the division you want in the WSDA portal to check eligibility and register."
     },
     {
       "id": "toc-digital-3",
