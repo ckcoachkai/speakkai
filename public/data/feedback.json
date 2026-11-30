@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T17:12:04.438957+08:00",
+  "updatedAt": "2026-11-30T19:00:34.712439+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4497,15 +4497,18 @@
             {
               "id": "john",
               "name": "John",
-              "en": "• John spoke too quickly on his first attempt, which took 2 minutes 20 seconds. He also said he had trouble reading the script, so I asked him to try again at a slower pace. He slowed down considerably on his second attempt, which was great. He finished in 2 minutes 21 seconds, just one second longer. For his third attempt, I’d like him to slow down even more.\n\n• We still need to work on his climate speech and go deeper into the topic. An appeal to “stop climate” is too broad. I’d like John to get more specific about what problem he wants to address.",
-              "zh": "• John 第一次讲得太快，用了 2 分 20 秒。他也说自己读稿时有些吃力，所以我请他放慢语速再试一次。第二次他明显放慢了，这一点做得很好。他用了 2 分 21 秒，比第一次只多了一秒。第三次练习时，我希望他再放慢一点。\n\n• 这篇关于气候的演讲还需要再打磨，把话题讲得更深入。“阻止气候”这个说法太宽泛了。我希望 John 说得更具体一点，讲清楚自己想解决什么问题。"
+              "en": "• John spoke too quickly on his first attempt, which took 2 minutes 20 seconds. He also said he had trouble reading the script, so I asked him to try again at a slower pace. He slowed down considerably on his second attempt, which was great. He finished in 2 minutes 21 seconds, just one second longer. For his third attempt, I’d like him to slow down even more.\n\n• We still need to work on his climate speech and go deeper into the topic. An appeal to “stop climate” is too broad. I’d like John to get more specific about what problem he wants to address.\n\n• Later in class, we confirmed his competition speech topic, “Would You Eat the Worm?”",
+              "zh": "• John 第一次讲得太快，用了 2 分 20 秒。他也说自己读稿时有些吃力，所以我请他放慢语速再试一次。第二次他明显放慢了，这一点做得很好。他用了 2 分 21 秒，比第一次只多了一秒。第三次练习时，我希望他再放慢一点。\n\n• 这篇关于气候的演讲还需要再打磨，把话题讲得更深入。“阻止气候”这个说法太宽泛了。我希望 John 说得更具体一点，讲清楚自己想解决什么问题。\n\n• 后来在课堂上，我们确认了他的比赛演讲题目《你会吃下那条虫子吗？》（Would You Eat the Worm?）。"
             }
           ],
           "classContent": {
-            "en": "• We listened to prepared speeches and checked the previous homework. I was looking for either added humor or, for students entering the competition, a speech they had at least partly memorized. An attempt to add a joke counted as a humor point even if the joke did not land.\n\n• We gave feedback on speaking pace and timing, volume and emphasis, facial expressions, gestures, conveying emotion to the audience, and how much students relied on their scripts. We also discussed how to choose an angle that feels fresh to judges and how to go deeper when a competition topic is too broad. I asked whether everyone had their speech scripts.",
-            "zh": "• 我们听了同学们准备的演讲，并检查了上一次的作业。我关注两点，做到其中一点即可：在演讲中加入幽默，或者，如果要参赛，至少背熟一部分演讲稿。即使笑话没有达到预期效果，尝试加一个笑话也算加入了一个幽默点。\n\n• 我们就语速与用时、音量和重音、面部表情、手势、如何把情绪传递给听众，以及对稿子的依赖程度给出了反馈。我们也讨论了如何找到让评委觉得新鲜的角度，以及比赛题目太宽泛时该怎样往深处讲。我问了大家是否都已经拿到了自己的演讲稿。"
+            "en": "• We listened to prepared speeches and checked the previous homework. I was looking for either added humor or, for students entering the competition, a speech they had at least partly memorized. An attempt to add a joke counted as a humor point even if the joke did not land.\n\n• We gave feedback on speaking pace and timing, volume and emphasis, facial expressions, gestures, conveying emotion to the audience, and how much students relied on their scripts. We also discussed how to choose an angle that feels fresh to judges and how to go deeper when a competition topic is too broad. I asked whether everyone had their speech scripts.\n\n• We confirmed John’s competition speech topic, “Would You Eat the Worm?” With the other students, we reviewed what to do before the final competition, including how to memorize their speeches and how to prepare. I’ll try to record videos to help the students practice their delivery before the competition. For the rest of this week, we’ll also have short evening mock competition sessions or video review.",
+            "zh": "• 我们听了同学们准备的演讲，并检查了上一次的作业。我关注两点，做到其中一点即可：在演讲中加入幽默，或者，如果要参赛，至少背熟一部分演讲稿。即使笑话没有达到预期效果，尝试加一个笑话也算加入了一个幽默点。\n\n• 我们就语速与用时、音量和重音、面部表情、手势、如何把情绪传递给听众，以及对稿子的依赖程度给出了反馈。我们也讨论了如何找到让评委觉得新鲜的角度，以及比赛题目太宽泛时该怎样往深处讲。我问了大家是否都已经拿到了自己的演讲稿。\n\n• 我们确认了 John 的比赛演讲题目《你会吃下那条虫子吗？》（Would You Eat the Worm?）。我也和其他同学一起复习了正式比赛前该做些什么，包括怎么背熟演讲稿、怎么做好准备。我会尽量录制视频，帮助同学们在比赛前练习演讲的呈现。本周剩下的几天，我们也会在晚上安排简短的模拟比赛，或者做视频回看。"
           },
-          "homework": null
+          "homework": {
+            "en": "• Get ready for the competition. Go through the “Before You Take the Stage” presentation and practice your speech.",
+            "zh": "• 为比赛做好准备。请看一遍《上台之前》（Before You Take the Stage）演示文稿，并练习自己的演讲。"
+          }
         }
       ]
     },

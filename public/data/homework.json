@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T17:12:04.438957+08:00",
+  "updatedAt": "2026-11-30T19:00:34.712439+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3701,9 +3701,15 @@
             }
           ],
           "classContent": [
-            "• We listened to prepared speeches and checked the previous homework. I was looking for either added humor or, for students entering the competition, a speech they had at least partly memorized. An attempt to add a joke counted as a humor point even if the joke did not land.\n\n• We gave feedback on speaking pace and timing, volume and emphasis, facial expressions, gestures, conveying emotion to the audience, and how much students relied on their scripts. We also discussed how to choose an angle that feels fresh to judges and how to go deeper when a competition topic is too broad. I asked whether everyone had their speech scripts."
+            "• We listened to prepared speeches and checked the previous homework. I was looking for either added humor or, for students entering the competition, a speech they had at least partly memorized. An attempt to add a joke counted as a humor point even if the joke did not land.\n\n• We gave feedback on speaking pace and timing, volume and emphasis, facial expressions, gestures, conveying emotion to the audience, and how much students relied on their scripts. We also discussed how to choose an angle that feels fresh to judges and how to go deeper when a competition topic is too broad. I asked whether everyone had their speech scripts.\n\n• We confirmed John’s competition speech topic, “Would You Eat the Worm?” With the other students, we reviewed what to do before the final competition, including how to memorize their speeches and how to prepare. I’ll try to record videos to help the students practice their delivery before the competition. For the rest of this week, we’ll also have short evening mock competition sessions or video review."
           ],
-          "homework": null
+          "homework": {
+            "title": "Prepare for the competition",
+            "steps": [
+              "Get ready for the competition. Go through the “Before You Take the Stage” presentation and practice your speech."
+            ],
+            "prepareFor": "Speech competition"
+          }
         }
       ]
     },
