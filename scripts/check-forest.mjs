@@ -5,7 +5,7 @@ const page=await readFile('dist/forest/index.html','utf8');
 assert.match(page,/https:\/\/speakkai.com\/forest\//);
 for(const id of ['canvas','host-select','pause','motion','roster','result'])assert.ok(page.includes(`id="${id}"`),id);
 assert.ok(!page.includes('/src.js'),'Unbuilt entry point');
-for(const route of ['resources','resources/tools','zh/resources'])assert.ok((await readFile(`dist/${route}/index.html`,'utf8')).includes('href="/forest/"'),`Resource link missing: ${route}`);
+for(const route of ['tools','zh/resources'])assert.ok((await readFile(`dist/${route}/index.html`,'utf8')).includes('href="/forest/"'),`Resource link missing: ${route}`);
 assert.equal(cast.length,21);
 let total=0;
 for(const host of cast){

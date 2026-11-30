@@ -31,5 +31,8 @@ for(let i=0;i<topics.length;i++){
 }
 for(const key of images){const file=`dist/topic/art/${key}.webp`;const meta=await sharp(file).metadata();assert.equal(meta.format,'webp');assert.equal(meta.width,1200);assert.ok((await fs.stat(file)).size<260000);}
 assert.equal((index.match(/<article\b[^>]*\sdata-topic-card(?:\s|>)/g)||[]).length,100);assert.equal((index.match(/<p\b[^>]*\sdata-topic-rank(?:\s|>)/g)||[]).length,100);assert.ok(index.includes('Overall rank #1'));assert.ok(!index.includes('id="topic-mode"'));assert.ok(!index.includes('News references'));assert.ok(index.includes('id="topic-search"'));assert.ok(index.includes('id="topic-sort"'));
-const resources=await fs.readFile('dist/resources/index.html','utf8');assert.ok(resources.includes('href="/topic/"'));
+for (const page of ['dist/index.html', 'dist/tools/index.html']) {
+  const html = await fs.readFile(page, 'utf8');
+  assert.doesNotMatch(html, /href="\/(?:topics?|hat|what)\/?"/);
+}
 console.log(JSON.stringify({status:'PASS',pages:100,rankedStories:100,sourceCitations:sources,illustrations:images.size,sitemap:'all 101 routes',navigation:'index and previous/next complete'}));

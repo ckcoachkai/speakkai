@@ -7,7 +7,7 @@ import { languagePairs } from "../src/lib/siteLanguage.mjs";
 const read = file => readFile(file, "utf8");
 const escape = s => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 const files = (await readdir("src/content/practice")).filter(file => file.endsWith(".json"));
-const index = await read("dist/resources/index.html");
+const index = await read("dist/tools/index.html");
 const sitemap = await read("dist/sitemap.xml");
 const editorNotes = [];
 const zhIndex = await read('dist/zh/resources/index.html');

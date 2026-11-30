@@ -10,7 +10,7 @@ const { current, compact = false } = Astro.props;
 <nav class:list={["site-nav", { "is-compact": compact }]} aria-label="Main navigation">
   <a href="/" aria-current={current === "home" ? "page" : undefined}>Home</a>
   <a href="/schedule/" aria-current={current === "schedule" ? "page" : undefined}>Schedule</a>
-  <a href="/resources/" aria-current={current === "resources" ? "page" : undefined}>Resources</a>
+  <a href="/tools/" aria-current={current === "resources" ? "page" : undefined}>Games & Tools</a>
   <a href="/contact/" aria-current={current === "contact" ? "page" : undefined}>Contact</a>
 </nav>
 

@@ -61,7 +61,7 @@ for (const route of [
   "/coaching/",
   "/schools/",
   "/companies/",
-  "/resources/",
+  "/tools/",
   "/contact/",
 ])
   assert.ok(missing.includes(`href="${route}"`));

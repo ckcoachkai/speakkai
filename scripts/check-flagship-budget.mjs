@@ -59,7 +59,14 @@ for (const route of routes) {
   const found = await inventory(html, route);
   const totals = { html: Buffer.byteLength(html), css: 0, js: 0, fonts: 0, images: 0, other: 0, media: 0 };
   for (const entry of found.values()) { totals[entry.kind] += entry.bytes; aggregate.set(entry.url, entry); }
-  for (const [kind, limit] of Object.entries(limits)) assert.ok(totals[kind] <= limit, `${route} ${kind}: ${totals[kind]} > ${limit}`);
+  // The two directory pages list the full catalog, including deferred preview images.
+  const isDirectory = route === "/tools/" || route === "/zh/resources/";
+  const pageLimits = isDirectory ? { ...limits, html: 45000, images: 800000 } : limits;
+  if (isDirectory) {
+    const previews = [...html.matchAll(/<img\b[^>]*class="tool-preview"[^>]*>/g)];
+    assert.ok(previews.length > 0 && previews.slice(3).every(([tag]) => tag.includes('loading="lazy"')), "Defer offscreen directory previews");
+  }
+  for (const [kind, limit] of Object.entries(pageLimits)) assert.ok(totals[kind] <= limit, `${route} ${kind}: ${totals[kind]} > ${limit}`);
   const hasPractice = /component-export="default"/.test(html);
   const jsLimit = hasPractice ? 215000 : 8000;
   assert.ok(totals.js <= jsLimit, `${route} JS: ${totals.js} > ${jsLimit}`);

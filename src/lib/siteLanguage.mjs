@@ -5,7 +5,7 @@ export const languagePairs = [
   ["/coaching/", "/zh/coaching/"],
   ["/schools/", "/zh/schools/"],
   ["/companies/", "/zh/companies/"],
-  ["/resources/", "/zh/resources/"],
+  ["/tools/", "/zh/resources/"],
   ["/contact/", "/zh/contact/"],
   ["/watch/", "/zh/watch/"],
   ["/coaching/young-competition-speakers/", "/zh/coaching/young-competition-speakers/"],
@@ -18,7 +18,8 @@ export function pageAlternates(path) {
 }
 export function localizedPath(path, language) {
   const url = new URL(path, "https://speakkai.com");
-  const pair = languagePairs.find(routes => routes.includes(url.pathname));
+  const pathname = url.pathname === "/resources/" ? "/tools/" : url.pathname;
+  const pair = languagePairs.find(routes => routes.includes(pathname));
   return (pair ? pair[language === "zh-CN" ? 1 : 0] : url.pathname) + url.search + url.hash;
 }
 export function destinationLabel(label, path, language) {

@@ -14,7 +14,7 @@ export const publicRoutes = [
   "/contact/",
   "/watch/",
   "/zh/watch/",
-  "/resources/",
+  "/tools/",
   "/ai/",
   "/topic/",
   "/coaching/young-competition-speakers/",

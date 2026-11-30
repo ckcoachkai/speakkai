@@ -1,16 +1,16 @@
 ---
 import resourceStyles from "../styles/resources.css?url";
-import allTools from '../data/resourceTools.json';
-const tools = allTools.filter(tool => !('adult' in tool && tool.adult));
+import tools from '../data/resourceTools.json';
 import { Search, Gamepad2, Mic, Timer, Users, Grid2X2 } from '@lucide/astro';
 interface Props { headingLevel?: 'h2' | 'h3'; language?: 'en' | 'zh-CN'; }
 const { language = 'en' } = Astro.props;
 const zh = language === 'zh-CN';
 const filters = [
-  {id:'all',label:zh?'课堂资源':'All classroom',icon:Grid2X2},
+  {id:'all',label:zh?'课堂资源':'Classroom',icon:Grid2X2},
   {id:'pickers',label:zh?'点名器':'Name pickers',icon:Users},
   {id:'speaking',label:zh?'表达练习':'Speaking',icon:Mic},
   {id:'timers',label:zh?'计时器':'Timers',icon:Timer},
+  {id:'adults',label:zh?'成人对话':'Adults · 18+',icon:Mic},
   {id:'games',label:zh?'游戏与工具':'Games & apps',icon:Gamepad2},
 ];
 ---
@@ -22,9 +22,9 @@ const filters = [
     </div>
     <label class="catalog-search"><Search size={18} aria-hidden="true" /><input type="search" placeholder={zh?'搜索…':'Find a game or app…'} aria-label={zh?'搜索游戏和应用':'Search games and apps'} /></label>
   </div>
-  <div class="catalog-meta"><p class="catalog-count" aria-live="polite" aria-atomic="true">{zh?'15 个课堂游戏与应用':'15 classroom games & apps'}</p><span>{zh?'免费 · 浏览器打开':'Free · Open in your browser'}</span></div>
+  <div class="catalog-meta"><p class="catalog-count" aria-live="polite" aria-atomic="true">{tools.filter(t=>!('adult' in t)).length} {zh?'个课堂资源':'classroom resources'}</p><span>{zh?'免费 · 浏览器打开':'Free · Open in your browser'}</span></div>
   <div class="tools-grid">
-    {tools.map((tool,index)=><article class:list={['tool-card',{'adult-card':'adult' in tool}]} data-category={tool.category} data-search={[tool.name,tool.zhName,tool.label].join(' ').toLowerCase()}>
+    {tools.map((tool,index)=><article class:list={['tool-card',{'adult-card':'adult' in tool}]} data-category={tool.category} data-search={[tool.name,tool.zhName,tool.label,tool.description,tool.zhDescription].join(' ').toLowerCase()}>
       <a class="tool-link" href={tool.href} aria-label={zh?'打开 '+tool.zhName+'（英文）':'Open '+tool.name}>
         <div class="preview-frame"><img class="tool-preview" src={tool.image} width="640" height="400" loading={index<3?'eager':'lazy'} decoding="async" alt={zh?tool.zhImageAlt:tool.imageAlt} /><span class="open-icon" aria-hidden="true">↗</span>{'note' in tool && <span class="preview-note">{zh?tool.zhNote:tool.note}</span>}</div>
         <div class="tool-content"><span class="tool-label">{zh?tool.zhLabel:tool.label}</span><h3 class="tool-title">{zh?tool.zhName:tool.name}</h3><p>{zh?tool.zhDescription:tool.description}</p></div>
