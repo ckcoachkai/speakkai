@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T23:25:49.473215+08:00",
+  "updatedAt": "2026-11-30T17:12:04.438957+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4457,6 +4457,55 @@
             "en": "• Write at least two examples for each of the four types of humor: self-deprecating, wordplay or misdirection, exaggeration, and observational humor.\n\n• See if you can add some of your examples to your speech. Test them out on an audience to see what works.",
             "zh": "• 四种幽默各写至少两个例子：自嘲、文字游戏或误导、夸张，以及观察式幽默。\n\n• 看看能不能把其中一些例子加进自己的演讲里。试着讲给听众听，看看哪些例子有效。"
           }
+        },
+        {
+          "id": "mon-afternoon-2026-11-30",
+          "date": "2026-11-30",
+          "time": "15:30–17:30",
+          "status": "held",
+          "students": [
+            {
+              "id": "william",
+              "name": "William",
+              "en": "• William’s timing was good, and the speech was otherwise in good shape. As I mentioned to his mom, I’d like him to say the speech aloud about 10–20 more times. He needs to memorize it first, and then we can work on the presentation. When he hasn’t memorized the script, it’s very hard to present it well.",
+              "zh": "• William 的用时很好，演讲其他方面也不错。就像我跟他妈妈提到的，我希望他把演讲再出声练习大约 10 到 20 遍。他需要先把稿子背熟，然后我们就可以一起练习现场呈现。稿子还没背熟时，很难把演讲呈现好。"
+            },
+            {
+              "id": "sean",
+              "name": "Sean",
+              "en": "• Sean had a lot of energy. I felt his delivery was more dramatic, and he used both loud and soft moments.\n\n• My biggest concern was the topic. The dangers of AI is often the first idea students bring me. I’d estimate that around 60% of my students think of it first and ask if they can use it. AI is everywhere right now, so this is a topic teachers and judges may feel they’ve already heard. Even with a strong speech and a lot of preparation, a topic that doesn’t work can affect the whole speech. I used cats and geckos as examples in the discussion, since a less commonly chosen subject like geckos can already give a speaker a more unusual starting point.\n\n• AI in art or music once felt a little more distinctive to me, but those angles now feel crowded too. I also mentioned that I didn’t hear any speeches about AI at WSA Nationals. I’d like Sean to be careful about the angle he chooses, so the topic gives the audience a reason to listen.",
+              "zh": "• Sean 讲得很有活力。我觉得他的表达更有戏剧性了，声音有时响亮，有时轻柔。\n\n• 我最担心的是选题。“人工智能的危险”常常是学生最先想到、拿来问我能不能讲的题目。我估计大约有 60% 的学生会先想到这个题目。现在到处都在谈人工智能，所以老师和评委可能会觉得这个题目已经听过很多次。即使演讲本身很好、准备也很充分，题目选得不合适，还是会影响整篇演讲。我在讨论中拿猫和壁虎举例，因为像壁虎这样比较少有人选的题材，本身就能给演讲者一个更不寻常的切入点。\n\n• 我以前觉得人工智能在艺术或音乐中的应用稍微有些新意，不过现在我觉得这些角度也已经有很多人在讲了。我也提到，我在 WSA 全国赛上没有听到关于人工智能的演讲。我希望 Sean 仔细斟酌自己选的角度，让听众有理由听下去。"
+            },
+            {
+              "id": "royce",
+              "name": "Royce",
+              "en": "• Royce added a joke, so that counted as a humor point. One classmate laughed, but I did not find the speech humorous overall, and I felt that the joke landed awkwardly.\n\n• He spoke loudly and used emphasis. He looked at the text on his iPad the entire time, which made it hard for me to comment on his presentation beyond that. He kept smiling without much change in his facial expression. To work on presentation, I’d like to see him look up from the script and vary his expression.",
+              "zh": "• Royce 加了一个笑话，所以这算一个幽默点。有一位同学笑了，不过我觉得整篇演讲整体上还不算幽默，那个笑话讲出来也有些尴尬。\n\n• 他的声音响亮，也有重音。他全程看着 iPad 上的稿子，所以除此之外，我很难进一步评价他的现场呈现。他一直微笑，面部表情变化不多。练习呈现时，我希望看到他从稿子上抬起头，并让表情有些变化。"
+            },
+            {
+              "id": "cynthia",
+              "name": "Cynthia",
+              "en": "• Cynthia’s speech had been adjusted slightly, and she spoke with a lot of energy. I thought the helicopter angle was more interesting.\n\n• The question now is how to make that angle more distinctive so the judges find it refreshing or entertaining. She’ll be competing with other speakers who also have original topics, so I’d like her to think about how the speech can score well across the different categories listed for the SSDI competition.",
+              "zh": "• Cynthia 的演讲稍微做了一些调整，她讲得很有活力。我觉得直升机这个切入点更有意思。\n\n• 接下来可以想想，怎样让这个角度更有特色，让评委觉得新鲜或有趣。其他参赛选手也会带来有自己特色的题目，所以我希望她结合 SSDI 比赛列出的各项评分标准，想想怎样让演讲在不同评分项目中都有好的表现。"
+            },
+            {
+              "id": "ariel",
+              "name": "Ariel",
+              "en": "• Ariel had very good expression, emotion, emotional transference, and hand gestures. She stood farther back from her iPad, so she wasn’t staring at it as she spoke.\n\n• She spoke too fast and finished in two minutes. There weren’t any points where she really slowed down. Let’s see how long the speech takes when she gives those moments a chance to be much slower. If she still finishes that quickly and wants to add something, she could add another 30 seconds to one minute of material to memorize.",
+              "zh": "• Ariel 的表情、情绪表达、情绪传递和手势都很好。她站得离 iPad 远一些，所以讲话时没有一直盯着屏幕。\n\n• 她讲得太快，两分钟就讲完了。演讲中没有哪一段真正明显地慢下来。我们可以先看看，当她把这些地方的语速明显放慢后，整篇演讲需要多长时间。如果她还是这么快就讲完，而且自己想加一点内容，可以再加约 30 秒到 1 分钟的内容来背。"
+            },
+            {
+              "id": "john",
+              "name": "John",
+              "en": "• John spoke too quickly on his first attempt, which took 2 minutes 20 seconds. He also said he had trouble reading the script, so I asked him to try again at a slower pace. He slowed down considerably on his second attempt, which was great. He finished in 2 minutes 21 seconds, just one second longer. For his third attempt, I’d like him to slow down even more.\n\n• We still need to work on his climate speech and go deeper into the topic. An appeal to “stop climate” is too broad. I’d like John to get more specific about what problem he wants to address.",
+              "zh": "• John 第一次讲得太快，用了 2 分 20 秒。他也说自己读稿时有些吃力，所以我请他放慢语速再试一次。第二次他明显放慢了，这一点做得很好。他用了 2 分 21 秒，比第一次只多了一秒。第三次练习时，我希望他再放慢一点。\n\n• 这篇关于气候的演讲还需要再打磨，把话题讲得更深入。“阻止气候”这个说法太宽泛了。我希望 John 说得更具体一点，讲清楚自己想解决什么问题。"
+            }
+          ],
+          "classContent": {
+            "en": "• We listened to prepared speeches and checked the previous homework. I was looking for either added humor or, for students entering the competition, a speech they had at least partly memorized. An attempt to add a joke counted as a humor point even if the joke did not land.\n\n• We gave feedback on speaking pace and timing, volume and emphasis, facial expressions, gestures, conveying emotion to the audience, and how much students relied on their scripts. We also discussed how to choose an angle that feels fresh to judges and how to go deeper when a competition topic is too broad. I asked whether everyone had their speech scripts.",
+            "zh": "• 我们听了同学们准备的演讲，并检查了上一次的作业。我关注两点，做到其中一点即可：在演讲中加入幽默，或者，如果要参赛，至少背熟一部分演讲稿。即使笑话没有达到预期效果，尝试加一个笑话也算加入了一个幽默点。\n\n• 我们就语速与用时、音量和重音、面部表情、手势、如何把情绪传递给听众，以及对稿子的依赖程度给出了反馈。我们也讨论了如何找到让评委觉得新鲜的角度，以及比赛题目太宽泛时该怎样往深处讲。我问了大家是否都已经拿到了自己的演讲稿。"
+          },
+          "homework": null
         }
       ]
     },

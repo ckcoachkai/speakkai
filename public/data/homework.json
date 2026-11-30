@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T23:25:49.473215+08:00",
+  "updatedAt": "2026-11-30T17:12:04.438957+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3669,6 +3669,41 @@
             ],
             "prepareFor": "Revising your speech · 修改演讲稿"
           }
+        },
+        {
+          "id": "mon-afternoon-2026-11-30",
+          "date": "2026-11-30",
+          "time": "15:30–17:30",
+          "students": [
+            {
+              "name": "William",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-11-30&student=william"
+            },
+            {
+              "name": "Sean",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-11-30&student=sean"
+            },
+            {
+              "name": "Royce",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-11-30&student=royce"
+            },
+            {
+              "name": "Cynthia",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-11-30&student=cynthia"
+            },
+            {
+              "name": "Ariel",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-11-30&student=ariel"
+            },
+            {
+              "name": "John",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-11-30&student=john"
+            }
+          ],
+          "classContent": [
+            "• We listened to prepared speeches and checked the previous homework. I was looking for either added humor or, for students entering the competition, a speech they had at least partly memorized. An attempt to add a joke counted as a humor point even if the joke did not land.\n\n• We gave feedback on speaking pace and timing, volume and emphasis, facial expressions, gestures, conveying emotion to the audience, and how much students relied on their scripts. We also discussed how to choose an angle that feels fresh to judges and how to go deeper when a competition topic is too broad. I asked whether everyone had their speech scripts."
+          ],
+          "homework": null
         }
       ]
     },
