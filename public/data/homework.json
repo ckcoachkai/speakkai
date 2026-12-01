@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T17:00:07.680956+08:00",
+  "updatedAt": "2026-12-01T19:04:00.973163+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4123,7 +4123,7 @@
             }
           ],
           "classContent": [
-            "• We listened to speech presentations and reviewed delivery and script preparation. Alyssa and Harry are preparing to compete. I talked with them about reading their scripts aloud and memorizing them before working further on delivery.\n\n• We also reviewed how Patrick’s personal story fits into an expository speech and what needs to change to fit the competition format. Ethan Jia practiced presenting material I gave him, using emphasis, pauses, and rhythm."
+            "• We listened to speech presentations and reviewed delivery and script preparation. Alyssa and Harry are preparing to compete. I talked with them about reading their scripts aloud and memorizing them before working further on delivery.\n\n• We also reviewed how Patrick’s personal story fits into an expository speech and what needs to change to fit the competition format. Ethan Jia practiced presenting material I gave him, using emphasis, pauses, and rhythm.\n\n• I asked Ethan Liu to try giving his speech without the script."
           ],
           "homework": null
         }
@@ -4467,6 +4467,33 @@
               "feedbackUrl": "/fb/?class=tue-later&date=2026-11-24&student=lyon"
             }
           ]
+        },
+        {
+          "id": "tue-later-2026-12-01",
+          "date": "2026-12-01",
+          "time": "17:40–19:40",
+          "students": [
+            {
+              "name": "Jayden",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-01&student=jayden"
+            },
+            {
+              "name": "Sean",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-01&student=sean"
+            },
+            {
+              "name": "Nelson",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-01&student=nelson"
+            },
+            {
+              "name": "Lyon",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-01&student=lyon"
+            }
+          ],
+          "classContent": [
+            "• We listened to and discussed the students’ speeches. Jayden spoke about smoking, Lyon spoke about golfing, and Sean was the final speaker, with a speech about fishing. I felt some of the topics were a bit simple.\n\n• For students who aren’t entering a competition, one option might be to give a final presentation in front of their parents. That would give them a goal for this speech before we move on to new speeches."
+          ],
+          "homework": null
         }
       ]
     },

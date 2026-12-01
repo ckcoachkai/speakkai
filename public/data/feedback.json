@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T17:00:07.680956+08:00",
+  "updatedAt": "2026-12-01T19:04:00.973163+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4995,8 +4995,8 @@
             {
               "id": "alyssa",
               "name": "Alyssa",
-              "en": "• At first, I thought Alyssa wasn’t reading her script because she was looking to the right. Then I realized that was where her script was, and she was still reading from it.\n\n• For the competition, the first step is to memorize the speech. I’d like her to read her script aloud 10–20 times if possible to help her get it into her memory. I may be able to record a version to show her how it should sound.",
-              "zh": "• 一开始，我以为 Alyssa 没有在念稿，因为她在往右看。后来我发现稿子就在她看的位置，她还是在照着稿子念。\n\n• 为比赛做准备时，第一步是把演讲稿背熟。如果可以，我希望她先把稿子出声读 10 到 20 遍，帮助自己把稿子记下来。我也许可以录一版，让她听听这篇演讲应该怎么讲。"
+              "en": "• At first, I thought Alyssa wasn’t reading her script because she was looking to the right. Then I realized that was where her script was, and she was still reading from it.\n\n• For the competition, the first step is to memorize the speech. I’d like her to read her script aloud 10–20 times if possible to help her get it into her memory. I may be able to record a version to show her how it should sound.\n\n• Alyssa spoke loudly, and I think her voice would be fine for an online presentation. Her main area to work on is delivery. She spoke without hand gestures, expressive body language, or changes in facial expression, so the delivery felt mechanical. I’d like her to use her hands, body language, and facial expressions to show what she means as she speaks.",
+              "zh": "• 一开始，我以为 Alyssa 没有在念稿，因为她在往右看。后来我发现稿子就在她看的位置，她还是在照着稿子念。\n\n• 为比赛做准备时，第一步是把演讲稿背熟。如果可以，我希望她先把稿子出声读 10 到 20 遍，帮助自己把稿子记下来。我也许可以录一版，让她听听这篇演讲应该怎么讲。\n\n• Alyssa 的声音响亮，我觉得用于线上演讲是可以的。她最需要改进的是演讲的呈现。她讲话时没有用手势或肢体动作来表达，面部表情也没有变化，所以显得有些机械。我希望她讲的时候用手势、肢体语言和面部表情来传达自己想表达的意思。"
             },
             {
               "id": "patrick",
@@ -5007,13 +5007,13 @@
             {
               "id": "ethan-liu",
               "name": "Ethan Liu",
-              "en": null,
-              "zh": null
+              "en": "• I thought Ethan Liu might have memorized his speech, so I asked him to come up and try what I called the impromptu version: deliver the speech without the script.",
+              "zh": "• 我觉得 Ethan Liu 可能已经把演讲稿背下来了，所以我请他上来试试我说的“即兴版”，也就是不看稿子，把演讲讲出来。"
             }
           ],
           "classContent": {
-            "en": "• We listened to speech presentations and reviewed delivery and script preparation. Alyssa and Harry are preparing to compete. I talked with them about reading their scripts aloud and memorizing them before working further on delivery.\n\n• We also reviewed how Patrick’s personal story fits into an expository speech and what needs to change to fit the competition format. Ethan Jia practiced presenting material I gave him, using emphasis, pauses, and rhythm.",
-            "zh": "• 我们听了同学们的演讲，并针对现场表达和稿件准备给出反馈。Alyssa 和 Harry 正在备赛。我和他俩谈了怎样把稿子读出声、先把稿子背熟，再进一步练习演讲的呈现。\n\n• 我们也看了 Patrick 的个人故事怎样融入说明性演讲，以及为了符合比赛形式还需要改哪些地方。Ethan Jia 用我给他的材料练习了演讲，运用了重音、停顿和节奏。"
+            "en": "• We listened to speech presentations and reviewed delivery and script preparation. Alyssa and Harry are preparing to compete. I talked with them about reading their scripts aloud and memorizing them before working further on delivery.\n\n• We also reviewed how Patrick’s personal story fits into an expository speech and what needs to change to fit the competition format. Ethan Jia practiced presenting material I gave him, using emphasis, pauses, and rhythm.\n\n• I asked Ethan Liu to try giving his speech without the script.",
+            "zh": "• 我们听了同学们的演讲，并针对现场表达和稿件准备给出反馈。Alyssa 和 Harry 正在备赛。我和他俩谈了怎样把稿子读出声、先把稿子背熟，再进一步练习演讲的呈现。\n\n• 我们也看了 Patrick 的个人故事怎样融入说明性演讲，以及为了符合比赛形式还需要改哪些地方。Ethan Jia 用我给他的材料练习了演讲，运用了重音、停顿和节奏。\n\n• 我请 Ethan Liu 试着不看稿子讲一遍自己的演讲。"
           },
           "homework": null
         }
@@ -5420,6 +5420,43 @@
             "en": "• Practice your updated speech. As you go through it, make sure the audience can hear why they should care and how your message could have a positive impact on them. Show what the speech means for the people listening as well as what it means to you.",
             "zh": "• 练习你更新后的演讲。练习时，要让听众听得出他们为什么应该关心这个话题，以及你的信息可以怎样对他们产生积极的影响。除了讲清楚这件事对你自己的意义，也要讲清楚它对听众有什么意义。"
           }
+        },
+        {
+          "id": "tue-later-2026-12-01",
+          "date": "2026-12-01",
+          "time": "17:40–19:40",
+          "status": "held",
+          "students": [
+            {
+              "id": "jayden",
+              "name": "Jayden",
+              "en": "• Jayden spoke about smoking.",
+              "zh": "• Jayden 讲的是吸烟。"
+            },
+            {
+              "id": "sean",
+              "name": "Sean",
+              "en": "• Sean was the final speaker. He spoke about fishing.",
+              "zh": "• Sean 最后一个上台，讲的是钓鱼。"
+            },
+            {
+              "id": "nelson",
+              "name": "Nelson",
+              "en": "• Nelson’s timing was really good. The beginning was easier to remember, but the speech became a bit more confusing later on. I want him to understand the whole topic so he can explain it clearly in his own words and go beyond repeating something he heard online.\n\n• The solutions are one area I’d like him to focus on. Can he lay them out with “first, second, and finally” and end with a clear call to action? I want the audience to know what he’s asking them to do.\n\n• I’d also like him to go deeper into why this mattered so much to him. Was there a real low point when he felt devastated, horrified, or deeply sad? That moment can help the audience understand what made him want to change and why he wants other people to change too. As an example, I brought up how someone might realize they were smoking too much and decide to make a change, then encourage others to do the same.",
+              "zh": "• Nelson 的时间把握得很好。开头比较容易让人记住，但后面的内容有些让人听不明白。我希望他把整个话题弄懂，这样就能用自己的话讲清楚，也能讲得比单纯转述网上听到的内容更深入。\n\n• 解决方案是我希望他重点打磨的部分。能不能用“第一、第二、最后”把方案讲清楚，再用一句明确的行动号召收尾？我希望听众听完后知道，他想请大家做什么。\n\n• 我也希望他更深入地讲清楚，这件事为什么对他那么重要。有没有一个真正的低谷，让他感到崩溃、惊恐，或者非常难过？这个时刻能帮助听众理解，是什么让他想做出改变，以及他为什么也希望别人做出改变。我举了一个例子：有人意识到自己抽烟太多，决定做出改变，之后也鼓励别人采取行动。"
+            },
+            {
+              "id": "lyon",
+              "name": "Lyon",
+              "en": "• Lyon spoke about golfing.",
+              "zh": "• Lyon 讲的是打高尔夫球。"
+            }
+          ],
+          "classContent": {
+            "en": "• We listened to and discussed the students’ speeches. Jayden spoke about smoking, Lyon spoke about golfing, and Sean was the final speaker, with a speech about fishing. I felt some of the topics were a bit simple.\n\n• For students who aren’t entering a competition, one option might be to give a final presentation in front of their parents. That would give them a goal for this speech before we move on to new speeches.",
+            "zh": "• 我们听了同学们的演讲并进行了讨论。Jayden 讲的是吸烟，Lyon 讲的是打高尔夫球，Sean 最后一个讲，讲的是钓鱼。我觉得有些题目稍微简单了一点。\n\n• 对于不参加比赛的同学，可以考虑让他们在家长面前做一次最终展示。这样，这一篇演讲就有一个明确的目标，完成后我们再开始准备新的演讲。"
+          },
+          "homework": null
         }
       ]
     },
