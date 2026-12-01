@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T19:00:34.712439+08:00",
+  "updatedAt": "2026-12-01T17:00:07.680956+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4973,6 +4973,49 @@
             "en": "• Write at least two examples for each of the four types of humor: self-deprecating, wordplay or misdirection, exaggeration, and observational humor.\n\n• See if you can add some of your examples to your speech. Test them out on an audience to see what works.",
             "zh": "• 四种幽默各写至少两个例子：自嘲、文字游戏或误导、夸张，以及观察式幽默。\n\n• 看看能不能把其中一些例子加进自己的演讲里。试着讲给听众听，看看哪些例子有效。"
           }
+        },
+        {
+          "id": "tue-afternoon-2026-12-01",
+          "date": "2026-12-01",
+          "time": "15:30–17:30",
+          "status": "held",
+          "students": [
+            {
+              "id": "ethan-jia",
+              "name": "Ethan Jia",
+              "en": "• Ethan Jia didn’t bring his work, so he didn’t have his own material to present. I gave him something else to present, and he did a great job using emphasis, pauses, and rhythm.\n\n• He wanted help editing his own work. Since he hadn’t brought it, we couldn’t go through it together.",
+              "zh": "• Ethan Jia 没有带自己的作业，所以当时没有自己的材料可以讲。我给了他另一份材料来讲，他的重音、停顿和节奏都用得很好。\n\n• 他想让我帮他修改自己的作业。因为当时没有带来，我们没办法一起看。"
+            },
+            {
+              "id": "harry",
+              "name": "Harry",
+              "en": "• Harry is preparing for the competition, and there were only about four days left when we spoke. He wasn’t familiar with many of the words in his script. He had trouble saying some of the simpler words and putting the words together, so his speech lacked fluency and clarity. From how he spoke, I was concerned that he’d had very little practice, possibly none or only one run-through. I couldn’t tell exactly how many times he had practiced.\n\n• He hasn’t memorized his script yet. That’s the first step. I’d like him to read it aloud 10–20 times if possible to help him get the words and phrases into his memory. I may be able to record a version to show him how the speech should sound. Good luck in the competition!",
+              "zh": "• Harry 正在备赛。当时离比赛只剩大约四天。他对稿子里的不少词还不熟，有些比较简单的词也说不顺，也还没掌握怎样把这些词连起来讲，所以目前演讲的流畅度和清晰度都还欠一些。从他讲出来的情况看，我担心他练得很少，可能一次也没练，或者只练了一遍。具体练了几遍，我还不能确定。\n\n• 他还没有把稿子背下来。背熟稿子是第一步。如果可以，我希望他先把稿子出声读 10 到 20 遍，帮助自己记住这些词和词组。我也许可以录一版，让他听听这篇演讲应该怎么讲。祝他比赛顺利！"
+            },
+            {
+              "id": "alyssa",
+              "name": "Alyssa",
+              "en": "• At first, I thought Alyssa wasn’t reading her script because she was looking to the right. Then I realized that was where her script was, and she was still reading from it.\n\n• For the competition, the first step is to memorize the speech. I’d like her to read her script aloud 10–20 times if possible to help her get it into her memory. I may be able to record a version to show her how it should sound.",
+              "zh": "• 一开始，我以为 Alyssa 没有在念稿，因为她在往右看。后来我发现稿子就在她看的位置，她还是在照着稿子念。\n\n• 为比赛做准备时，第一步是把演讲稿背熟。如果可以，我希望她先把稿子出声读 10 到 20 遍，帮助自己把稿子记下来。我也许可以录一版，让她听听这篇演讲应该怎么讲。"
+            },
+            {
+              "id": "patrick",
+              "name": "Patrick",
+              "en": "• Patrick had a good personal story, and it was really good to see how much he’d written himself. The main issue is that a lot of the structure he needs for an expository speech is still missing. I need to help him adjust the draft so it keeps that good personal content and fits the competition format.\n\n• I checked whether he had added humor. I wasn’t sure whether he had, and the speech didn’t come across as very funny to me. We still need to edit it for the competition format.",
+              "zh": "• Patrick 有一个不错的个人故事，看到他自己写了这么多内容，我觉得很好。主要问题是，这篇稿子还缺少不少说明性演讲需要的结构。我需要帮他调整稿子，把好的个人内容保留下来，同时让它符合比赛形式。\n\n• 我也问了他有没有加幽默。我还不确定他有没有加，从这次听到的效果来看，我觉得演讲还不算很有趣。这篇稿子还需要按照比赛形式继续修改。"
+            },
+            {
+              "id": "ethan-liu",
+              "name": "Ethan Liu",
+              "en": null,
+              "zh": null
+            }
+          ],
+          "classContent": {
+            "en": "• We listened to speech presentations and reviewed delivery and script preparation. Alyssa and Harry are preparing to compete. I talked with them about reading their scripts aloud and memorizing them before working further on delivery.\n\n• We also reviewed how Patrick’s personal story fits into an expository speech and what needs to change to fit the competition format. Ethan Jia practiced presenting material I gave him, using emphasis, pauses, and rhythm.",
+            "zh": "• 我们听了同学们的演讲，并针对现场表达和稿件准备给出反馈。Alyssa 和 Harry 正在备赛。我和他俩谈了怎样把稿子读出声、先把稿子背熟，再进一步练习演讲的呈现。\n\n• 我们也看了 Patrick 的个人故事怎样融入说明性演讲，以及为了符合比赛形式还需要改哪些地方。Ethan Jia 用我给他的材料练习了演讲，运用了重音、停顿和节奏。"
+          },
+          "homework": null
         }
       ]
     },
