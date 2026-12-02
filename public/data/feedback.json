@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T19:46:31.289+08:00",
+  "updatedAt": "2026-12-02T12:32:04.106165+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3016,7 +3016,10 @@
             "en": "• We practiced impromptu speaking using prompts about choosing between game development and livestream gaming, whether children should learn to save money, and where a kite that could take you anywhere would go. Students worked on expanding their answers with specific reasons and examples, considering another view, sharing how they felt, and ending with a recommendation or challenge. Some speakers tried their answers again after receiving feedback.",
             "zh": "• 我们练习了即兴演讲，题目包括在游戏开发和游戏直播之间作选择、孩子应不应该学会存钱，以及如果有一只能带你去任何地方的风筝，你会去哪里。练习时，大家用具体的理由和例子把回答展开，考虑其他人的看法，分享自己的感受，并用建议或挑战收尾。有些同学听完反馈后又试了一次。"
           },
-          "homework": null
+          "homework": {
+            "en": "• Try pages 6, 7, and 8 in your workbook.",
+            "zh": "• 试着完成练习册第 6、7 和 8 页。"
+          }
         }
       ]
     },
@@ -3467,10 +3470,13 @@
             }
           ],
           "classContent": {
-            "en": "• We practiced impromptu responses, including “Ugly Tree House” and “Gray Rabbit.” Coaching covered addressing an audience consistently, bringing ideas from the opening back at the end, ending with impact, and matching delivery to the content through emotion, breathing, clear articulation, and eye contact.",
-            "zh": "• 我们进行了即兴演讲练习，题目包括“丑树屋”和“灰兔子”。反馈重点包括用一致的称呼面向听众、在结尾呼应开头的内容、有力度地收尾，以及用情绪、呼吸、清晰的咬字和眼神交流来配合演讲内容。"
+            "en": "• We practiced impromptu responses, including “Ugly Tree House” and “Gray Rabbit.” Coaching covered addressing an audience consistently, bringing ideas from the opening back at the end, ending with impact, and matching delivery to the content through emotion, breathing, clear articulation, and eye contact.\n\n• We also discussed using a historical reference and speaking from a chronological perspective to develop an impromptu answer.",
+            "zh": "• 我们进行了即兴演讲练习，题目包括“丑树屋”和“灰兔子”。反馈重点包括用一致的称呼面向听众、在结尾呼应开头的内容、有力度地收尾，以及用情绪、呼吸、清晰的咬字和眼神交流来配合演讲内容。\n\n• 我们也讨论了如何引用历史事例，以及如何按时间顺序展开即兴回答。"
           },
-          "homework": null
+          "homework": {
+            "en": "• Practice callbacks and work through these three impromptu prompts. Try to speak for longer, whether the prompt is simple or more difficult.\n1. If sewage keeps overflowing into nature reserves and lakes, what can we do?\n2. Cranberry yogurt.\n3. Do you want to become famous?",
+            "zh": "• 练习首尾呼应，并试着回答以下三个即兴题目。无论题目简单还是比较难，都试着讲得更久一些。\n1. 如果污水不断溢流到自然保护区和湖泊里，我们可以怎么办？\n2. 蔓越莓酸奶。\n3. 你想出名吗？"
+          }
         }
       ]
     },
@@ -3904,42 +3910,48 @@
             {
               "id": "leo",
               "name": "Leo",
-              "en": null,
-              "zh": null
+              "en": "• Leo was absent.",
+              "zh": "• Leo 本次缺席。"
             },
             {
               "id": "max",
               "name": "Max",
-              "en": "• Leave toys at home for the next class: Max, please leave your toys at home for the next class. The toys became a distraction during this lesson. Keeping them at home next time will help everyone stay focused on the class activity.\n• Max kept talking to a classmate in Chinese throughout the lesson. The conversations disrupted both students and made it hard for them to follow the lesson and learn. Max, save side conversations for after class so both of you can focus on the lesson.",
-              "zh": "• 下节课请把玩具留在家里：Max，下节课请把玩具留在家里。这节课上，玩具让课堂分了心。下次把玩具留在家里，可以帮助大家专心参与课堂活动。\n• Max 在整节课里不断用中文和一位同学说话。这些交谈让两个人都分了心，很难跟上课堂内容，也影响了他们的学习。Max，想和同学聊的话可以留到下课后说，这样你们两个人上课时都能专心。"
+              "en": "• Leave toys at home for the next class: Max, please leave your toys at home for the next class. The toys became a distraction during this lesson. Keeping them at home next time will help everyone stay focused on the class activity.\n• Max kept talking to a classmate in Chinese throughout the lesson. The conversations disrupted both students and made it hard for them to follow the lesson and learn. Max, save side conversations for after class so both of you can focus on the lesson.\n\n• I asked Max to summarize a classmate’s competition experience. He seemed to be listening to some extent, but I expected him to focus more. I had to remind him repeatedly to stop talking with a classmate. Later, when they sat on opposite sides of the room, things went much better.",
+              "zh": "• 下节课请把玩具留在家里：Max，下节课请把玩具留在家里。这节课上，玩具让课堂分了心。下次把玩具留在家里，可以帮助大家专心参与课堂活动。\n• Max 在整节课里不断用中文和一位同学说话。这些交谈让两个人都分了心，很难跟上课堂内容，也影响了他们的学习。Max，想和同学聊的话可以留到下课后说，这样你们两个人上课时都能专心。\n\n• 我请 Max 总结一位同学的比赛经历。他似乎听进去了一些，但我希望他更专注一点。我多次提醒他不要和旁边的同学聊天。后来他们分开坐到教室的两边，情况就好很多了。"
             },
             {
               "id": "celia",
               "name": "Celia",
-              "en": null,
-              "zh": null
+              "en": "• Celia shared what her first competition was like and what she learned from it. She felt a bit frustrated with some opponents, which was understandable. I thought her train of thought and logic were much better than before, and I felt that the competition experience helped.",
+              "zh": "• Celia 分享了第一次参赛的经历和从中学到的东西。她对有些对手感到有点挫败，这可以理解。我觉得她的思路和逻辑比以前清楚了许多，也觉得这次比赛的经历对她有帮助。"
             },
             {
               "id": "august",
               "name": "August",
-              "en": null,
-              "zh": null
+              "en": "• August shared her perspective on her first competition and what she learned. She felt a bit frustrated with some opponents, which was understandable. I thought her train of thought and logic were much better than before, and I felt that the competition experience helped.",
+              "zh": "• August 从自己的角度分享了第一次参赛的经历，以及她从中学到的东西。她对有些对手感到有点挫败，这可以理解。我觉得她的思路和逻辑比以前清楚了许多，也觉得这次比赛的经历对她有帮助。"
             },
             {
               "id": "eva",
               "name": "Eva",
-              "en": null,
-              "zh": null
+              "en": "• Eva shared her own experience and was asked to summarize what Celia said about the competition. I felt she was paying attention, and she gave a good summary of the whole account.",
+              "zh": "• Eva 分享了自己的经历，我也请她总结 Celia 讲的比赛经历。我觉得她听得很认真，也把整段分享总结得很好。"
             },
             {
               "id": "james",
               "name": "James",
-              "en": "• Recommendation to return to the morning class: I suggest that James return to the morning class to see whether that setting helps him stay focused and manage distractions. During class, I asked James twice to put his books away. He then took out a classmate’s toys. A classmate also kept talking to him in Chinese throughout the lesson. The conversations disrupted both students and made it hard for them to follow the lesson and learn.\n• James needs to practice putting materials away when asked and bringing his attention back to the lesson. In the morning class, we can see whether the different setting helps him do that more consistently.",
-              "zh": "• 建议回到上午班：我建议 James 回到上午班，看看这个课堂环境能不能帮助他更专注、更好地应对干扰。上课时，我提醒了 James 两次把书收起来。之后，他又拿出了同学的玩具。还有一位同学在整节课里不断用中文和他说话。这些交谈让两个人都分了心，很难跟上课堂内容，也影响了他们的学习。\n• James 需要练习在收到提醒后把东西收好，把注意力转回课堂。回到上午班后，我们可以观察这个环境能不能帮助他更稳定地做到这一点。"
+              "en": "• Recommendation to return to the morning class: I suggest that James return to the morning class to see whether that setting helps him stay focused and manage distractions. During class, I asked James twice to put his books away. He then took out a classmate’s toys. A classmate also kept talking to him in Chinese throughout the lesson. The conversations disrupted both students and made it hard for them to follow the lesson and learn.\n• James needs to practice putting materials away when asked and bringing his attention back to the lesson. In the morning class, we can see whether the different setting helps him do that more consistently.\n\n• I asked James to summarize a classmate’s competition experience. He seemed to be listening to some extent, but I expected him to focus more. I had to remind him repeatedly to stop talking with a classmate. Later, when they sat on opposite sides of the room, things went much better.",
+              "zh": "• 建议回到上午班：我建议 James 回到上午班，看看这个课堂环境能不能帮助他更专注、更好地应对干扰。上课时，我提醒了 James 两次把书收起来。之后，他又拿出了同学的玩具。还有一位同学在整节课里不断用中文和他说话。这些交谈让两个人都分了心，很难跟上课堂内容，也影响了他们的学习。\n• James 需要练习在收到提醒后把东西收好，把注意力转回课堂。回到上午班后，我们可以观察这个环境能不能帮助他更稳定地做到这一点。\n\n• 我请 James 总结一位同学的比赛经历。他似乎听进去了一些，但我希望他更专注一点。我多次提醒他不要和同学聊天。后来他们分开坐到教室的两边，情况就好很多了。"
             }
           ],
-          "classContent": null,
-          "homework": null
+          "classContent": {
+            "en": "• We reviewed feedback from the competition. Celia and August shared what the competition was like from their perspectives and what they had learned. Eva also shared her experience. I asked Max and James to summarize August’s account and Eva to summarize Celia’s account.\n\n• We looked at extemporaneous debate from the 2026 nationals. We used the same topic the students had debated, came up with our own points, and looked at how the speakers introduced their points. We discussed how we would rebut those points if we had been in the debate.",
+            "zh": "• 我们回顾并分析了比赛反馈。Celia 和 August 从自己的角度分享了比赛的情况和她们学到了什么，Eva 也分享了自己的经历。我请 Max 和 James 总结 August 的分享，并请 Eva 总结 Celia 的分享。\n\n• 我们一起看了 2026 年全国赛的即兴辩论。我们用同学们在比赛中辩过的同一个题目，先想出自己的论点，再看场上的辩手是怎么引出论点的。我们也讨论了如果自己在场上，会怎样反驳这些论点。"
+          },
+          "homework": {
+            "en": "• If you have time, watch at least two extemporaneous debates. You can look for WSA debates or find other examples online. Watching how other speakers do it is an important way to understand the format better yourself.\n\n• Jot down the points you would make on the debate topic or topics you watch.",
+            "zh": "• 如果有时间，请至少观看两场即兴辩论。可以找 WSA 的赛事，也可以在网上找其他场次。观察别人怎么辩论，是帮助自己更好理解这种辩论形式的重要方法。\n\n• 看完后，简单记下：如果是你来辩，针对看到的题目，你会提出哪些论点。"
+          }
         }
       ]
     },
