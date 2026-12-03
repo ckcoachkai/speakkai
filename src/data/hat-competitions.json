@@ -88,6 +88,12 @@
         "class": "周四 3:30",
         "grade": "G3",
         "format": "未注明 / Not specified"
+      },
+      {
+        "name": "Jarvis",
+        "class": "周四 3:30",
+        "grade": "",
+        "format": "未注明 / Not specified"
       }
     ]
   },
