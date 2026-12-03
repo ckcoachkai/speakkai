@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T15:04:46.935461+08:00",
+  "updatedAt": "2026-12-03T17:30:52.883+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1268,6 +1268,19 @@
               "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-11-26&student=remy"
             }
           ]
+        },
+        {
+          "id": "thu-afternoon-2026-12-03",
+          "date": "2026-12-03",
+          "time": "15:30–17:30",
+          "students": [
+            {
+              "name": "Remi",
+              "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-12-03&student=remy"
+            }
+          ],
+          "classContent": [],
+          "homework": null
         }
       ]
     },

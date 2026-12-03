@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T15:04:46.935461+08:00",
+  "updatedAt": "2026-12-03T17:30:52.883+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1475,6 +1475,22 @@
               "name": "Remi",
               "en": "• Remi’s speech also ran long, at roughly 3 minutes and 20 to 30 seconds. I’m a little concerned about the timing. We may need to cut some content to shorten the speech.",
               "zh": "• Remi 的演讲也偏长，大约用了 3 分 20 秒到 3 分 30 秒。我有点担心演讲的时长。我们可能需要删减一些内容，把演讲缩短一点。"
+            }
+          ],
+          "classContent": null,
+          "homework": null
+        },
+        {
+          "id": "thu-afternoon-2026-12-03",
+          "date": "2026-12-03",
+          "time": "15:30–17:30",
+          "status": "held",
+          "students": [
+            {
+              "id": "remy",
+              "name": "Remi",
+              "en": "I was really happy with Remi’s progress. He memorized his speech quickly and was already able to use a variety of hand gestures as he delivered it. Seeing that made me feel more confident about his performance on Sunday.\n\n➜ Before the competition, keep rehearsing the full speech and include the gestures wherever they feel natural.",
+              "zh": "我对 Remi 的进步很满意。他很快就记熟了演讲稿，也已经能在演讲中配合使用不同的手势。看到这些进步，我对他周日的比赛更有信心了。\n\n➜ 比赛前，继续把整篇演讲从头到尾练习一遍，在合适的地方自然地加上手势。"
             }
           ],
           "classContent": null,
