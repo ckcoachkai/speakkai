@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T15:32:24.764+08:00",
+  "updatedAt": "2026-12-04T15:33:43.958+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1275,14 +1275,30 @@
           "time": "15:30–17:30",
           "students": [
             {
+              "name": "Jarvis",
+              "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-12-03&student=jarvis"
+            },
+            {
+              "name": "Elsa",
+              "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-12-03&student=elsa"
+            },
+            {
               "name": "Remi",
               "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-12-03&student=remy"
             }
           ],
           "classContent": [
-            "We focused on hand gestures and body language for the stage. We went through 20 different hand gestures, and students practiced using gestures and body language as part of their stage delivery."
+            "We focused on hand gestures and body language for the stage. We went through 20 different hand gestures, and students practiced using gestures and body language as part of their stage delivery. Students also practiced their speeches. Jarvis and Remi had most of their speeches memorized."
           ],
-          "homework": null
+          "homework": {
+            "title": "Practice hand gestures in your speech",
+            "steps": [
+              "Choose three or four gestures that fit your speech. The 20 gestures we covered are ideas to choose from, not a checklist.",
+              "Try gestures for “I,” “me,” “we,” “us,” “our,” or “you.” Show the difference between “my heart” and “my mind,” or try a gesture for “all together,” “all of us,” or a number.",
+              "Rehearse the full speech aloud with your chosen gestures. Use them to make your ideas more vivid and your delivery look natural."
+            ],
+            "prepareFor": "Your next full speech rehearsal."
+          }
         }
       ]
     },

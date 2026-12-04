@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T15:32:24.764+08:00",
+  "updatedAt": "2026-12-04T15:33:43.958+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1487,6 +1487,18 @@
           "status": "held",
           "students": [
             {
+              "id": "jarvis",
+              "name": "Jarvis",
+              "en": "Jarvis practiced his speech in class and had most of it memorized.",
+              "zh": "Jarvis 在课堂上练习了自己的演讲，已经记住了演讲稿的大部分内容。"
+            },
+            {
+              "id": "elsa",
+              "name": "Elsa",
+              "en": "For Elsa’s speech, we were looking at gymnastics as a topic. She was still figuring out what she wanted to write and how to put her ideas into words. I had a script I wanted to give her to practice.",
+              "zh": "Elsa 的演讲考虑以体操为主题。她还在想具体要写什么，以及怎样把自己的想法说出来。我准备了一份演讲稿，想给她用来练习。"
+            },
+            {
               "id": "remy",
               "name": "Remi",
               "en": "I was really happy with Remi’s progress. He memorized his speech quickly and was already able to use a variety of hand gestures as he delivered it. Seeing that made me feel more confident about his performance on Sunday.\n\n➜ Before the competition, keep rehearsing the full speech and include the gestures wherever they feel natural.",
@@ -1494,10 +1506,13 @@
             }
           ],
           "classContent": {
-            "en": "We focused on hand gestures and body language for the stage. We went through 20 different hand gestures, and students practiced using gestures and body language as part of their stage delivery.",
-            "zh": "这节课重点练习舞台上的手势和肢体语言。我们学习了 20 种不同的手势，学生也练习了如何在舞台演讲中运用手势和肢体语言。"
+            "en": "We focused on hand gestures and body language for the stage. We went through 20 different hand gestures, and students practiced using gestures and body language as part of their stage delivery. Students also practiced their speeches. Jarvis and Remi had most of their speeches memorized.",
+            "zh": "这节课重点练习舞台上的手势和肢体语言。我们学习了 20 种不同的手势，学生也练习了如何在舞台演讲中运用手势和肢体语言。 学生也练习了各自的演讲。Jarvis 和 Remi 都已经记住了演讲稿的大部分内容。"
           },
-          "homework": null
+          "homework": {
+            "en": "Practice hand gestures in your speech\n\nChoose three or four gestures that fit your speech. The 20 gestures we covered are ideas to choose from, not a checklist.\n\nTry gestures for “I,” “me,” “we,” “us,” “our,” or “you.” Show the difference between “my heart” and “my mind,” or try a gesture for “all together,” “all of us,” or a number.\n\nRehearse the full speech aloud with your chosen gestures. Use them to make your ideas more vivid and your delivery look natural.",
+            "zh": "在演讲中练习手势\n\n选三到四个适合自己演讲内容的手势。课堂上学习的 20 种手势是供大家参考的，不需要全部用上。\n\n可以为 “I”“me”（我）、“we”“us”“our”（我们、我们的）或 “you”（你、你们）加上手势。也可以试着用不同的动作区分 “my heart”（我的内心）和 “my mind”（我的想法），或用手势表达 “all together”（大家一起）、“all of us”（我们所有人）或数字。\n\n带着选好的手势，把整篇演讲大声练习一遍，让表达更生动，台上的动作也更自然。"
+          }
         }
       ]
     },
