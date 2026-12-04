@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T15:43:28.837612+08:00",
+  "updatedAt": "2026-12-04T16:57:21.442532+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1826,6 +1826,37 @@
               "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-11-27&student=mikaela"
             }
           ]
+        },
+        {
+          "id": "fri-afternoon-2026-12-04",
+          "date": "2026-12-04",
+          "time": "15:40–17:40",
+          "students": [
+            {
+              "name": "Evan",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-04&student=evan"
+            },
+            {
+              "name": "Wendy",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-04&student=wendy"
+            },
+            {
+              "name": "Ethan Xu",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-04&student=ethan"
+            },
+            {
+              "name": "Ray",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-04&student=ray"
+            },
+            {
+              "name": "Mikaela",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-04&student=mikaela"
+            }
+          ],
+          "classContent": [
+            "• We started with students presenting their homework. Evan went up to speak first. For the second page of Ray’s homework, I asked him to give a short impromptu response.\n\n• Our focus for the rest of class was to practice using hand gestures to strengthen speech delivery. I also planned to spend a little time on presentation with Ethan Xu and Wendy before they compete this weekend."
+          ],
+          "homework": null
         }
       ]
     },
