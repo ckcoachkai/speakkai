@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T17:30:52.883+08:00",
+  "updatedAt": "2026-12-04T15:32:24.764+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1493,7 +1493,10 @@
               "zh": "我对 Remi 的进步很满意。他很快就记熟了演讲稿，也已经能在演讲中配合使用不同的手势。看到这些进步，我对他周日的比赛更有信心了。\n\n➜ 比赛前，继续把整篇演讲从头到尾练习一遍，在合适的地方自然地加上手势。"
             }
           ],
-          "classContent": null,
+          "classContent": {
+            "en": "We focused on hand gestures and body language for the stage. We went through 20 different hand gestures, and students practiced using gestures and body language as part of their stage delivery.",
+            "zh": "这节课重点练习舞台上的手势和肢体语言。我们学习了 20 种不同的手势，学生也练习了如何在舞台演讲中运用手势和肢体语言。"
+          },
           "homework": null
         }
       ]
