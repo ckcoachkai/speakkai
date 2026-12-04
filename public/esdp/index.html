@@ -79,9 +79,12 @@ select{background:white;border:1px solid #b9b9b5;border-radius:7px;appearance:no
 #bar{height:100%;width:100%;background:var(--ink);transform-origin:left}
 .clock-scale{font-size:10px;display:flex;justify-content:space-between;color:var(--sub);padding-top:8px}
 
-.timer[data-stage="green"]{--signal:#17603b;background:#edf8ef}
-.timer[data-stage="yellow"]{--signal:#715000;background:#fff2ba}
-.timer[data-stage="red"]{--signal:#a41d29;background:#fff0ef}
+:root[data-stage="green"]{--stage-bg:#75d893}
+:root[data-stage="yellow"]{--stage-bg:#ffda4b}
+:root[data-stage="red"]{--stage-bg:#ff8989}
+:root[data-stage]{--sub:#28312a;background-color:var(--stage-bg)}
+:root[data-stage] :is(body,.topbar,.card,.timer,.drawbot){background-color:var(--stage-bg)}
+:root[data-stage] :is(.kicker,.related a,#planner summary){color:#19362b}
 .timer .time,.timer .statusline{color:var(--signal,var(--ink))}
 .timer #bar{background:var(--signal,var(--ink))}
 .clock-label,.elapsed{color:var(--sub);font-size:13px}
@@ -369,7 +372,12 @@ body{background:#f7f8f5}.topbar{background:white}.kicker,.tag,.related a{color:#
     const overtime = running ? Math.max(0, Date.now() - state.timer.end) : state.timer.overtime || 0;
     const elapsed = Math.floor((duration - remaining + overtime) / 1000);
     $("elapsed").textContent = clockText(elapsed);
-    $("timerPanel").dataset.stage = expired ? "red" : warning ? "yellow" : elapsed >= 45 ? "green" : "neutral";
+    const stage = expired ? "red" : warning ? "yellow" : elapsed >= 45 ? "green" : "";
+    const root = document.documentElement;
+    if ((root.dataset.stage || "") !== stage) {
+      if (stage) root.dataset.stage = stage;
+      else delete root.dataset.stage;
+    }
     $("timerPanel").dataset.mode = expired ? "finished" : state.timer.mode;
     const timeText = clockText(seconds);
     if ($("clock").textContent !== timeText) $("clock").textContent = timeText;
