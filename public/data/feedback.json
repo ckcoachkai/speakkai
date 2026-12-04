@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T16:57:21.442532+08:00",
+  "updatedAt": "2026-12-04T19:04:20.663012+08:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2198,8 +2198,8 @@
             {
               "id": "evan",
               "name": "Evan",
-              "en": "• Evan went up onstage first and finished his presentation. He had completed both homework pages and showed he knew how to use what he had practiced, which was good.",
-              "zh": "• Evan 第一个上台发言，讲完了自己的内容。他完成了两页作业，也能把练过的技巧用出来，这点做得很好。"
+              "en": "• Evan went up onstage first and finished his presentation. He had completed both homework pages and showed he knew how to use what he had practiced, which was good.\n\n• Evan sat properly in his seat during class.",
+              "zh": "• Evan 第一个上台发言，讲完了自己的内容。他完成了两页作业，也能把练过的技巧用出来，这点做得很好。\n\n• Evan 上课时好好地坐在自己的座位上。"
             },
             {
               "id": "wendy",
@@ -2210,14 +2210,14 @@
             {
               "id": "ethan",
               "name": "Ethan Xu",
-              "en": "• I felt Ethan was better behaved today. He shouted less than he has on other days.\n\n• He spoke for 1 minute and 10 seconds, and I thought his answer was quite interesting. His hand gestures were fine. Next time, I’d like him to speak for about 20 seconds longer and use more vocal variety.",
-              "zh": "• 我觉得 Ethan 今天的课堂表现比平时好。他比其他几天少喊了一些。\n\n• 他讲了 1 分 10 秒，我觉得他的回答挺有意思，手势也还可以。下次我希望他再多讲大约 20 秒，声音多一些变化。"
+              "en": "• I felt Ethan was better behaved today. He shouted less than he has on other days.\n\n• He spoke for 1 minute and 10 seconds, and I thought his answer was quite interesting. His hand gestures were fine. Next time, I’d like him to speak for about 20 seconds longer and use more vocal variety.\n\n• Later, Ethan stood behind a classmate looking at her book and stayed standing after I asked him to sit down. He was distracted by the book. His answers to the questions were okay.",
+              "zh": "• 我觉得 Ethan 今天的课堂表现比平时好。他比其他几天少喊了一些。\n\n• 他讲了 1 分 10 秒，我觉得他的回答挺有意思，手势也还可以。下次我希望他再多讲大约 20 秒，声音多一些变化。\n\n• 后来，Ethan 站在一位同学身后看她的书。我请他坐下后，他还是站着，注意力也被那本书吸引了。他对问题的回答还可以。"
             },
             {
               "id": "ray",
               "name": "Ray",
-              "en": "• Ray completed one of the two homework pages. For the second page, I asked him to give a short impromptu response. He spoke smoothly, and it seemed to come easily to him.",
-              "zh": "• 两页作业里，Ray 完成了一页。第二页我请他现场做一段简短的即兴回答。他讲得很流畅，看起来说得也比较轻松。"
+              "en": "• Ray completed one of the two homework pages. For the second page, I asked him to give a short impromptu response. He spoke smoothly, and it seemed to come easily to him.\n\n• Ray stood up during class. His answer was much shorter than the time available. Next time, I’d like him to keep going and use the full speaking time.",
+              "zh": "• 两页作业里，Ray 完成了一页。第二页我请他现场做一段简短的即兴回答。他讲得很流畅，看起来说得也比较轻松。\n\n• Ray 上课时站了起来。他的回答比规定的发言时间短了很多。下次我希望他再多讲一些，把发言时间用足。"
             },
             {
               "id": "mikaela",
@@ -2227,8 +2227,8 @@
             }
           ],
           "classContent": {
-            "en": "• We started with students presenting their homework. Evan went up to speak first. For the second page of Ray’s homework, I asked him to give a short impromptu response.\n\n• Our focus for the rest of class was to practice using hand gestures to strengthen speech delivery. I also planned to spend a little time on presentation with Ethan Xu and Wendy before they compete this weekend.",
-            "zh": "• 一开始，同学们上台展示自己的作业。Evan 第一个上台发言。Ray 的第二页作业，我请他用一段简短的即兴回答来练习。\n\n• 这节课接下来的重点是练习用手势，让演讲的呈现更有表现力。Ethan Xu 和 Wendy 周末要参赛，我也计划花一点时间和他们练习演讲的呈现。"
+            "en": "• We started with students presenting their homework. Evan went up to speak first. For the second page of Ray’s homework, I asked him to give a short impromptu response.\n\n• We practiced using different hand gestures and body language to strengthen speech delivery. The students did fine in that exercise. In their answers, I’d like them to make sure they use the full time available. I also planned to spend a little time on presentation with Ethan Xu and Wendy before they compete this weekend.",
+            "zh": "• 一开始，同学们上台展示自己的作业。Evan 第一个上台发言。Ray 的第二页作业，我请他用一段简短的即兴回答来练习。\n\n• 我们练习了如何运用不同的手势和肢体语言，让演讲的呈现更有表现力。大家在这个练习里的表现都还可以。回答问题时，我希望大家用足分配到的发言时间。Ethan Xu 和 Wendy 周末要参赛，我也计划花一点时间和他们练习演讲的呈现。"
           },
           "homework": null
         }
