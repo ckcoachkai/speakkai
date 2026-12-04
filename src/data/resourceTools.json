@@ -370,10 +370,10 @@
     "category": "speaking"
   },
   {
-    "name": "ESDP Interview Trainer",
-    "zhName": "ESDP 面试练习",
-    "description": "Rehearse for the Shanghai interview with timed practice.",
-    "zhDescription": "通过限时练习为上海面试做准备。",
+    "name": "ESDP Speaking Practice",
+    "zhName": "ESDP 即兴表达练习",
+    "description": "Draw from 1,000 speaking prompts, practice a 90-second answer, or open the Shanghai interview trainer.",
+    "zhDescription": "从 1,000 道题中抽题，练习 90 秒即兴表达，也可进入上海面试模拟。",
     "href": "/esdp/",
     "image": "/images/game-previews/esdp.webp",
     "imageAlt": "ESDP Interview Trainer preview",
