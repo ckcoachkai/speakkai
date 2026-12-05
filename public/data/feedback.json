@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:08:47.975976+00:00",
+  "updatedAt": "2026-12-05T09:05:45.903256+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -776,6 +776,43 @@
             "en": "• William, Ivy, Kyle, and Neil should each send me the latest version of their script.",
             "zh": "• 请 William、Ivy、Kyle 和 Neil 分别把自己最新版本的演讲稿发给我。"
           }
+        },
+        {
+          "id": "2026-12-05-sat-foundations",
+          "date": "2026-12-05",
+          "time": "15:00–16:30",
+          "status": "held",
+          "classContent": {
+            "en": "• We worked through individual speaking practice. With William, we focused on slowing down, adding pauses, and speaking clearly enough for the audience to follow, as well as editing difficult language and making dialogue sound natural. With Neil, the focus was articulation, pronunciation, pauses, and rhythm. We discussed recording the speech as audio so he could practice with it.\n\n• Kyle worked on an improvised comparison between life and a little pink duck. We explored how the duck’s color, floating and diving, getting through a storm, finding food, and seeing its surroundings from the air could give the comparison more detail.\n\n• We reviewed the length and structure of Ivy’s script. We looked at what could be cut, how causes could lead into effects and then impact and solutions, and where familiar pop culture references could help the audience connect.",
+            "zh": "• 我们逐一进行了演讲练习。William 的重点是放慢语速、增加停顿，把话说清楚，让听众跟得上。他的稿子也需要调整比较难的用语，让对话听起来更自然。Neil 的重点是吐字、发音、停顿和节奏。我们谈到可以把演讲录成音频，方便他跟着练习。\n\n• Kyle 练习了一个即兴比喻，把人生比作一只粉红色的小鸭子。我们探讨了怎样用鸭子的颜色、浮在水面和潜入水中、穿越风暴、寻找食物，以及飞起来后看到周围的事物，把这个比喻讲得更具体。\n\n• 我们回顾了 Ivy 演讲稿的篇幅和结构，讨论了哪些部分可以删减，怎样从原因讲到结果，再讲影响和解决方案，以及在哪里可以加入听众熟悉的流行文化引用。"
+          },
+          "homework": null,
+          "students": [
+            {
+              "name": "William",
+              "en": "• William went first and mumbled some of his words. He slowed down a little on his second attempt. He still needs to pause more and speak more slowly and clearly. This is the same feedback I’ve given him in each class. Whatever the topic, the audience needs to be able to understand what he’s saying.\n\n• I think the biggest thing William needs is a substantial script edit. A lot of the language is a bit difficult, especially the dialogue, which doesn’t sound much like what people would normally say. I’d like him to revise the dialogue so it sounds natural when he speaks it aloud.",
+              "zh": "• William 第一个上台，有些词说得含糊。第二次讲的时候，他稍微放慢了一点。他还是需要多停顿一些，语速再放慢一些，把话说得更清楚。这是我每节课都给他的反馈。不管演讲主题是什么，听众首先要能听懂他在说什么。\n\n• 我觉得 William 目前最需要的是对演讲稿做一次比较全面的修改。稿子里不少用语有点难，特别是对话，听起来不太像人们平时会说的话。我希望他把这些对话改得更自然，读出来像真实的交流。",
+              "id": "william"
+            },
+            {
+              "id": "neil",
+              "name": "Neil",
+              "en": "• Neil was going through his speech. I’d like him to keep working on articulation, pronunciation, pauses, and rhythm.\n\n• Let’s make an audio recording of the speech so he can use it to practice his delivery.",
+              "zh": "• Neil 在过自己的演讲稿。我希望他继续练习吐字、发音、停顿和节奏。\n\n• 我们可以把演讲录成音频，让他用这段录音来练习演讲时的表达。"
+            },
+            {
+              "id": "kyle",
+              "name": "Kyle",
+              "en": "• Kyle struggled a little to explain how life is like a little pink duck. One way to develop the comparison is to start with the duck’s color. Sometimes we don’t like things we had little or no choice about, such as the color of our skin, the clothes we wear, or the family we grow up in. Part of life is learning to accept those things.\n\n• Another way to develop it is to picture the duck floating on water. When we’re happy, we’re above the surface. When we’re down or depressed, it can feel like we’re underwater. It’s important to come back up for a breath of air so we don’t drown.\n\n• The water can also represent the journey through life. A duck can swim gracefully when the water is calm, but a storm makes it harder to get across. Sometimes it has to cross different bodies of water to find fish and dive below the surface to get its food. That’s another way to show how we sometimes have to go through a struggle to get what we need or overcome a challenge. Kyle could also explore what happens when the duck flies and can see more of what’s around it.",
+              "zh": "• Kyle 在解释“人生就像一只粉红色的小鸭子”时有点吃力。可以先从小鸭子的颜色讲起。有些事情我们几乎没有选择，有时也不一定喜欢，比如自己的肤色、穿的衣服，或是自己成长的家庭。人生的一部分就是学着接受这些事情。\n\n• 另一个角度是想象小鸭子浮在水面上。开心的时候，我们好像浮在水面上。情绪低落或很沮丧的时候，就像沉在水下。重要的是要记得浮上来透口气，才不会被水淹没。\n\n• 水也可以代表人生的旅程。水面平静时，小鸭子可以优雅地游过去，遇到风暴时却会难走很多。有时候，它要游过不同的水域去找鱼，还要潜到水下才能找到食物。这也可以说明，我们有时要经历一番挣扎，才能得到所需要的东西，或是克服眼前的困难。Kyle 还可以想一想，小鸭子飞起来、能看到更多周围的事物时，这又能怎样用来比喻人生。"
+            },
+            {
+              "id": "ivy",
+              "name": "Ivy",
+              "en": "• Ivy’s script was about 800 words. The run-through came in at five minutes, which surprised me. I’d like her to cut some parts so the speech has more room to breathe.\n\n• I’d also like her to rearrange the logic. Right now, the effects come before the causes, and the impact section sounds a little like the ending even though she still has solutions to discuss. Put the causes before the effects, then lead the audience from the impact into the solutions before closing.\n\n• Finally, I’d like Ivy to do more pop culture name-throwing by bringing in familiar references the audience will recognize.",
+              "zh": "• Ivy 的演讲稿大约有 800 个英文单词。这次试讲用了五分钟，比我预想的快。我希望她删减一些内容，给演讲留出更多停顿和展开的空间。\n\n• 我也希望她重新调整逻辑顺序。现在是先讲结果，再讲原因。影响这一段听起来有点像已经到了结尾，但后面其实还有解决方案。可以先讲原因，再讲结果，然后从影响过渡到解决方案，最后再收尾。\n\n• 最后，我希望 Ivy 多用一点“抛出流行文化的名字”这个技巧，加入一些听众一听就能认出来的流行文化引用。"
+            }
+          ]
         }
       ]
     },

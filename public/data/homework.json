@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T07:08:47.975976+00:00",
+  "updatedAt": "2026-12-05T09:05:45.903256+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -660,6 +660,33 @@
             {
               "name": "Ivy",
               "feedbackUrl": "/fb/?class=sat-foundations&date=2026-11-28&student=ivy"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-sat-foundations",
+          "date": "2026-12-05",
+          "time": "15:00–16:30",
+          "classContent": [
+            "• We worked through individual speaking practice. With William, we focused on slowing down, adding pauses, and speaking clearly enough for the audience to follow, as well as editing difficult language and making dialogue sound natural. With Neil, the focus was articulation, pronunciation, pauses, and rhythm. We discussed recording the speech as audio so he could practice with it.\n\n• Kyle worked on an improvised comparison between life and a little pink duck. We explored how the duck’s color, floating and diving, getting through a storm, finding food, and seeing its surroundings from the air could give the comparison more detail.\n\n• We reviewed the length and structure of Ivy’s script. We looked at what could be cut, how causes could lead into effects and then impact and solutions, and where familiar pop culture references could help the audience connect."
+          ],
+          "homework": null,
+          "students": [
+            {
+              "name": "William",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-05&student=william"
+            },
+            {
+              "name": "Neil",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-05&student=neil"
+            },
+            {
+              "name": "Kyle",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-05&student=kyle"
+            },
+            {
+              "name": "Ivy",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-05&student=ivy"
             }
           ]
         }
