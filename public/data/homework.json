@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T19:04:20.663012+08:00",
+  "updatedAt": "2026-12-05T07:08:47.975976+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -331,6 +331,29 @@
             {
               "name": "Kailyn",
               "feedbackUrl": "/fb/?class=sat-original-oratory&date=2026-11-28&student=kailyn"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-sat-original-oratory",
+          "date": "2026-12-05",
+          "time": "13:00–15:00",
+          "classContent": [
+            "• We reviewed the students’ original oratory speeches and looked at examples from speech competitions. We talked about how some speakers use and refine the same speech from their first competition through their last.\n\n• In one opening, the speaker named familiar examples like Dora the Explorer and Mister Rogers’ Neighborhood. I called this “pop culture name-throwing.” I used Avengers: Endgame and Thanos snapping his fingers as another example of using a familiar image to raise a question the audience can picture. Specific, recognizable references can make a speech more memorable. We also looked at how the speaker cited evidence to support her reasoning, signposted the roadmap with “first, then, and finally,” and then returned to develop her first point.\n\n• We watched part of a speech that opened with the scene of a serious car accident. The opening brought the audience to an emotional low point, and a brief moment of humor released some of the tension. We discussed how the delivery itself helped create the mood.\n\n• We revisited ethos, pathos, and logos because I felt the class could use them more deliberately. For ethos, think about your personal connection and the experience you bring to the topic. For pathos, ask what’s at stake for you, how it affects you, and how you can make listeners feel that it matters. For logos, give the audience research, evidence, and real-life examples to support your reasoning.\n\n• We watched part of Greta Thunberg’s speech to see how her facial expression, intense voice, and slight quiver conveyed her passion. We talked about showing emotion while still speaking clearly. We then watched an AI-generated short about a girl going through cancer treatment who plays a game with Death. We looked at how the music, hopes and expectations, and the way her story unfolds over time helped the audience feel what was at stake.\n\n• We discussed several societal topics through these examples and had students work on bringing ethos, pathos, and logos into their own speeches, with a particular focus on pathos."
+          ],
+          "homework": null,
+          "students": [
+            {
+              "name": "Kailyn",
+              "feedbackUrl": "/fb/?class=sat-original-oratory&date=2026-12-05&student=kailyn"
+            },
+            {
+              "name": "Louis",
+              "feedbackUrl": "/fb/?class=sat-original-oratory&date=2026-12-05&student=louis"
+            },
+            {
+              "name": "Kenny",
+              "feedbackUrl": "/fb/?class=sat-original-oratory&date=2026-12-05&student=kenny"
             }
           ]
         }
