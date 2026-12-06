@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T06:58:11.013823+00:00",
+  "updatedAt": "2026-12-06T07:13:57.966727+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2643,6 +2643,40 @@
               "feedbackUrl": "/fb/?class=sun-1130&date=2026-11-29&student=ethan"
             }
           ]
+        },
+        {
+          "id": "2026-12-06-sun-1130",
+          "date": "2026-12-06",
+          "time": "11:30–13:00",
+          "classContent": [
+            "• We went through six actual contest questions while helping Yiyi prepare for her afternoon contest. We focused first on having Berlingo go through the answers. I then gave my own answers as models, and students imitated my hand gestures as we worked through the questions.\n\n1. If you could describe your personality using one animal, which animal would you choose and why?\n2. How would you describe your ideal weekend in three words?\n3. What is one thing you are afraid to face?\n4. What do you hope for in the future?\n5. What are you most afraid of losing?\n6. What is something you once longed for but never obtained?"
+          ],
+          "homework": {
+            "title": "Six impromptu questions · 六道即兴演讲题",
+            "steps": [
+              "• Keep practicing impromptu speaking. Come up with your own answers to the six contest questions above, or as many of them as you can, and try to record one video for each question you answer.",
+              "• 继续练习即兴演讲。为上面六道比赛题目准备自己的回答，能回答几道就试几道，并试着为每道回答过的题目录一段视频。"
+            ],
+            "prepareFor": "Impromptu speaking practice"
+          },
+          "students": [
+            {
+              "name": "Berlingo",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-06&student=berlingo"
+            },
+            {
+              "name": "Yiyi",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-06&student=yiyi"
+            },
+            {
+              "name": "Charles",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-06&student=charles"
+            },
+            {
+              "name": "Ethan",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-06&student=ethan"
+            }
+          ]
         }
       ]
     },
@@ -3018,6 +3052,37 @@
             {
               "name": "April",
               "feedbackUrl": "/fb/?class=sun-1330&date=2026-11-29&student=april"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-06-sun-1330",
+          "date": "2026-12-06",
+          "time": "13:30–15:00",
+          "classContent": [
+            "• We watched an unconventional performance by Norwegian comedian Viggo Venn that won Britain’s Got Talent to give students inspiration for their own answers to “What does humor mean to you?”\n\n• Everyone answered the same question. The speaking order was Audrey, April, Teresa, Ning, and Arthur. The first speaker had the most room for an original answer because nobody had spoken yet. The last speaker had the hardest challenge because several ideas had already been used. Later speakers could take an opposing position or approach the question from a different point of view to find a fresh angle."
+          ],
+          "homework": null,
+          "students": [
+            {
+              "name": "Arthur",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-06&student=arthur"
+            },
+            {
+              "name": "Audrey",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-06&student=audrey"
+            },
+            {
+              "name": "Ning",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-06&student=ning"
+            },
+            {
+              "name": "Teresa",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-06&student=teresa"
+            },
+            {
+              "name": "April",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-06&student=april"
             }
           ]
         }
