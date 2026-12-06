@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T09:05:45.903256+00:00",
+  "updatedAt": "2026-12-06T06:58:11.013823+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -403,10 +403,13 @@
           "time": "13:00–15:00",
           "status": "held",
           "classContent": {
-            "en": "• We reviewed the students’ original oratory speeches and looked at examples from speech competitions. We talked about how some speakers use and refine the same speech from their first competition through their last.\n\n• In one opening, the speaker named familiar examples like Dora the Explorer and Mister Rogers’ Neighborhood. I called this “pop culture name-throwing.” I used Avengers: Endgame and Thanos snapping his fingers as another example of using a familiar image to raise a question the audience can picture. Specific, recognizable references can make a speech more memorable. We also looked at how the speaker cited evidence to support her reasoning, signposted the roadmap with “first, then, and finally,” and then returned to develop her first point.\n\n• We watched part of a speech that opened with the scene of a serious car accident. The opening brought the audience to an emotional low point, and a brief moment of humor released some of the tension. We discussed how the delivery itself helped create the mood.\n\n• We revisited ethos, pathos, and logos because I felt the class could use them more deliberately. For ethos, think about your personal connection and the experience you bring to the topic. For pathos, ask what’s at stake for you, how it affects you, and how you can make listeners feel that it matters. For logos, give the audience research, evidence, and real-life examples to support your reasoning.\n\n• We watched part of Greta Thunberg’s speech to see how her facial expression, intense voice, and slight quiver conveyed her passion. We talked about showing emotion while still speaking clearly. We then watched an AI-generated short about a girl going through cancer treatment who plays a game with Death. We looked at how the music, hopes and expectations, and the way her story unfolds over time helped the audience feel what was at stake.\n\n• We discussed several societal topics through these examples and had students work on bringing ethos, pathos, and logos into their own speeches, with a particular focus on pathos.",
-            "zh": "• 我们回顾了学生的原创演讲，也看了比赛中的演讲示例。我们讨论到，有些选手会从第一场比赛一直到最后一场都使用同一篇演讲，并在这个过程中继续打磨。\n\n• 有一篇演讲在开头就提到了《爱探险的朵拉》和《罗杰斯先生的邻居》等听众熟悉的节目。我把这种做法叫作“抛出流行文化的名字”。我也举了《复仇者联盟：终局之战》里灭霸打响指的例子，说明怎样利用熟悉的画面提出一个听众能够想象的问题。具体、容易辨认的引用能让演讲更令人印象深刻。我们还看了这位演讲者怎样用证据支持自己的推理，用“首先、然后、最后”交代演讲路线，再回过头展开第一个要点。\n\n• 我们看了一段以严重车祸场景开头的演讲。这个开头把听众带到一个情绪低点，随后用一个简短的幽默片段缓和了紧张感。我们讨论了演讲者的表达方式本身怎样营造这种气氛。\n\n• 我们重新讲了 ethos、pathos 和 logos，因为我觉得大家可以更有意识地运用它们。Ethos 强调你和话题的个人联系，以及你有什么亲身经历。Pathos 要问，这件事对你有什么切身影响，你怎样让听众感受到它的重要性。Logos 则需要用研究、证据和真实案例来支撑推理。\n\n• 我们看了 Greta Thunberg 演讲的一部分，观察她怎么通过面部表情、充满情感的声音以及声音中一点颤抖来表达她对话题的强烈感受。我们讨论了怎样让情绪传达出来，同时也让观众听清楚。随后我们看了一段用 AI 制作的短片，讲的是一个接受癌症治疗的女孩和死神下棋。我们观察了音乐、希望与期待，以及故事随时间推进的方式，怎样让观众感受到这个故事中的得失。\n\n• 我们通过这些例子讨论了几个社会议题，并让同学们练习在自己的演讲中进一步运用 ethos、pathos 和 logos，尤其是加强 pathos（情感感染力）。"
+            "en": "• We reviewed the students’ original oratory speeches and looked at examples from speech competitions. We talked about how some speakers use and refine the same speech from their first competition through their last.\n\n• In one opening, the speaker named familiar examples like Dora the Explorer and Mister Rogers’ Neighborhood. I called this “pop culture name-throwing.” I used Avengers: Endgame and Thanos snapping his fingers as another example of using a familiar image to raise a question the audience can picture. Specific, recognizable references can make a speech more memorable. We also looked at how the speaker cited evidence to support her reasoning, signposted the roadmap with “first, then, and finally,” and then returned to develop her first point.\n\n• We watched part of a speech that opened with the scene of a serious car accident. The opening brought the audience to an emotional low point, and a brief moment of humor released some of the tension. We discussed how the delivery itself helped create the mood.\n\n• We revisited ethos, pathos, and logos because I felt the class could use them more deliberately. For ethos, think about your personal connection and the experience you bring to the topic. For pathos, ask what’s at stake for you, how it affects you, and how you can make listeners feel that it matters. For logos, give the audience research, evidence, and real-life examples to support your reasoning.\n\n• We watched part of Greta Thunberg’s speech to see how her facial expression, intense voice, and slight quiver conveyed her passion. We talked about showing emotion while still speaking clearly. We then watched an AI-generated short about a girl going through cancer treatment who plays a game with Death. We looked at how the music, hopes and expectations, and the way her story unfolds over time helped the audience feel what was at stake.\n\n• We discussed several societal topics through these examples and had students work on bringing ethos, pathos, and logos into their own speeches, with a particular focus on pathos.\n\n• We used a worksheet with examples of ways to include ethos, pathos, and logos in a speech, with extra time on personal ways to build pathos.\n\n• We used this prompt to practice structuring and organizing answers. As video games become more realistic, how do we protect children from mimicking what they see? Or are we worrying too much as a society?\n\n• We looked at six ways to organize an answer. You can follow chronological order (time), spatial order (place), or logical order (how the ideas fit together). You can also use cause, effect, impact, and solution, weigh pros and cons, or contrast two sides.",
+            "zh": "• 我们回顾了学生的原创演讲，也看了比赛中的演讲示例。我们讨论到，有些选手会从第一场比赛一直到最后一场都使用同一篇演讲，并在这个过程中继续打磨。\n\n• 有一篇演讲在开头就提到了《爱探险的朵拉》和《罗杰斯先生的邻居》等听众熟悉的节目。我把这种做法叫作“抛出流行文化的名字”。我也举了《复仇者联盟：终局之战》里灭霸打响指的例子，说明怎样利用熟悉的画面提出一个听众能够想象的问题。具体、容易辨认的引用能让演讲更令人印象深刻。我们还看了这位演讲者怎样用证据支持自己的推理，用“首先、然后、最后”交代演讲路线，再回过头展开第一个要点。\n\n• 我们看了一段以严重车祸场景开头的演讲。这个开头把听众带到一个情绪低点，随后用一个简短的幽默片段缓和了紧张感。我们讨论了演讲者的表达方式本身怎样营造这种气氛。\n\n• 我们重新讲了 ethos、pathos 和 logos，因为我觉得大家可以更有意识地运用它们。Ethos 强调你和话题的个人联系，以及你有什么亲身经历。Pathos 要问，这件事对你有什么切身影响，你怎样让听众感受到它的重要性。Logos 则需要用研究、证据和真实案例来支撑推理。\n\n• 我们看了 Greta Thunberg 演讲的一部分，观察她怎么通过面部表情、充满情感的声音以及声音中一点颤抖来表达她对话题的强烈感受。我们讨论了怎样让情绪传达出来，同时也让观众听清楚。随后我们看了一段用 AI 制作的短片，讲的是一个接受癌症治疗的女孩和死神下棋。我们观察了音乐、希望与期待，以及故事随时间推进的方式，怎样让观众感受到这个故事中的得失。\n\n• 我们通过这些例子讨论了几个社会议题，并让同学们练习在自己的演讲中进一步运用 ethos、pathos 和 logos，尤其是加强 pathos（情感感染力）。\n\n• 我们用练习单上的例子，学习怎样把 ethos、pathos 和 logos 融入演讲，并特别练习怎样用个人经历和细节加强情感感染力。\n\n• 我们用这道题练习搭建回答的结构、组织要点。随着电子游戏变得越来越逼真，我们怎样避免孩子模仿他们在游戏中看到的行为？还是说，我们整个社会对此担心得太多了？\n\n• 我们看了六种组织回答的方式。可以按时间顺序、空间顺序（按地点或位置）或逻辑顺序（按观点之间的关系）展开。也可以用“原因、结果、影响、解决方案”的结构，分析利弊，或对比两方面。"
           },
-          "homework": null,
+          "homework": {
+            "en": "• Use the worksheet examples to add more ethos, pathos, and logos to your current speech. Give extra attention to pathos and try different ways to use personal material so the audience can feel why your topic matters.",
+            "zh": "• 参考练习单上的例子，在你现在的演讲里加入更多 ethos（可信度）、pathos（情感感染力）和 logos（逻辑与证据）。特别注意加强 pathos，可以尝试用不同方式加入个人经历或细节，让听众感受到这个话题为什么重要。"
+          },
           "students": [
             {
               "id": "kailyn",
@@ -783,10 +786,13 @@
           "time": "15:00–16:30",
           "status": "held",
           "classContent": {
-            "en": "• We worked through individual speaking practice. With William, we focused on slowing down, adding pauses, and speaking clearly enough for the audience to follow, as well as editing difficult language and making dialogue sound natural. With Neil, the focus was articulation, pronunciation, pauses, and rhythm. We discussed recording the speech as audio so he could practice with it.\n\n• Kyle worked on an improvised comparison between life and a little pink duck. We explored how the duck’s color, floating and diving, getting through a storm, finding food, and seeing its surroundings from the air could give the comparison more detail.\n\n• We reviewed the length and structure of Ivy’s script. We looked at what could be cut, how causes could lead into effects and then impact and solutions, and where familiar pop culture references could help the audience connect.",
-            "zh": "• 我们逐一进行了演讲练习。William 的重点是放慢语速、增加停顿，把话说清楚，让听众跟得上。他的稿子也需要调整比较难的用语，让对话听起来更自然。Neil 的重点是吐字、发音、停顿和节奏。我们谈到可以把演讲录成音频，方便他跟着练习。\n\n• Kyle 练习了一个即兴比喻，把人生比作一只粉红色的小鸭子。我们探讨了怎样用鸭子的颜色、浮在水面和潜入水中、穿越风暴、寻找食物，以及飞起来后看到周围的事物，把这个比喻讲得更具体。\n\n• 我们回顾了 Ivy 演讲稿的篇幅和结构，讨论了哪些部分可以删减，怎样从原因讲到结果，再讲影响和解决方案，以及在哪里可以加入听众熟悉的流行文化引用。"
+            "en": "• We worked through individual speaking practice. With William, we focused on slowing down, adding pauses, and speaking clearly enough for the audience to follow, as well as editing difficult language and making dialogue sound natural. With Neil, the focus was articulation, pronunciation, pauses, and rhythm. We discussed recording the speech as audio so he could practice with it.\n\n• Kyle worked on an improvised comparison between life and a little pink duck. We explored how the duck’s color, floating and diving, getting through a storm, finding food, and seeing its surroundings from the air could give the comparison more detail.\n\n• We reviewed the length and structure of Ivy’s script. We looked at what could be cut, how causes could lead into effects and then impact and solutions, and where familiar pop culture references could help the audience connect.\n\n• We reviewed the students’ current Original Oratory speeches and went deeper into ethos, pathos, and logos. We used a worksheet with examples of how to include all three in a speech. We focused especially on different ways of building pathos, including through personal material.",
+            "zh": "• 我们逐一进行了演讲练习。William 的重点是放慢语速、增加停顿，把话说清楚，让听众跟得上。他的稿子也需要调整比较难的用语，让对话听起来更自然。Neil 的重点是吐字、发音、停顿和节奏。我们谈到可以把演讲录成音频，方便他跟着练习。\n\n• Kyle 练习了一个即兴比喻，把人生比作一只粉红色的小鸭子。我们探讨了怎样用鸭子的颜色、浮在水面和潜入水中、穿越风暴、寻找食物，以及飞起来后看到周围的事物，把这个比喻讲得更具体。\n\n• 我们回顾了 Ivy 演讲稿的篇幅和结构，讨论了哪些部分可以删减，怎样从原因讲到结果，再讲影响和解决方案，以及在哪里可以加入听众熟悉的流行文化引用。\n\n• 我们回顾了学生目前的原创演讲，进一步学习了 ethos（可信度）、pathos（情感感染力）和 logos（逻辑与证据）。我们用练习单上的例子，学习怎样把这三种说服方式融入演讲，尤其关注怎样用不同方法加强情感感染力，包括运用个人经历和细节。"
           },
-          "homework": null,
+          "homework": {
+            "en": "• Use the worksheet examples to add more ethos, pathos, and logos to your current speech. Give extra attention to pathos and try different ways to use personal material so the audience can feel why your topic matters.",
+            "zh": "• 参考练习单上的例子，在你现在的演讲里加入更多 ethos（可信度）、pathos（情感感染力）和 logos（逻辑与证据）。特别注意加强 pathos，可以尝试用不同方式加入个人经历或细节，让听众感受到这个话题为什么重要。"
+          },
           "students": [
             {
               "name": "William",
@@ -2272,8 +2278,8 @@
             {
               "id": "wendy",
               "name": "Wendy",
-              "en": null,
-              "zh": null
+              "en": "• I thought Wendy did fine overall.",
+              "zh": "• 我觉得 Wendy 整体表现还不错。"
             },
             {
               "id": "ethan",
@@ -2291,14 +2297,18 @@
               "id": "mikaela",
               "name": "Mikaela",
               "en": null,
-              "zh": null
+              "zh": null,
+              "attendance": "absent"
             }
           ],
           "classContent": {
             "en": "• We started with students presenting their homework. Evan went up to speak first. For the second page of Ray’s homework, I asked him to give a short impromptu response.\n\n• We practiced using different hand gestures and body language to strengthen speech delivery. The students did fine in that exercise. In their answers, I’d like them to make sure they use the full time available. I also planned to spend a little time on presentation with Ethan Xu and Wendy before they compete this weekend.",
             "zh": "• 一开始，同学们上台展示自己的作业。Evan 第一个上台发言。Ray 的第二页作业，我请他用一段简短的即兴回答来练习。\n\n• 我们练习了如何运用不同的手势和肢体语言，让演讲的呈现更有表现力。大家在这个练习里的表现都还可以。回答问题时，我希望大家用足分配到的发言时间。Ethan Xu 和 Wendy 周末要参赛，我也计划花一点时间和他们练习演讲的呈现。"
           },
-          "homework": null
+          "homework": {
+            "en": "• Go to https://speakkai.com/esdp/. Answer three random speaking questions. In each answer, use hand gestures from the video or from our class practice. Record and send three videos, one for each answer.",
+            "zh": "• 打开 https://speakkai.com/esdp/。随机回答三道口语题。每个回答都要用上视频里示范过的手势，或我们在课堂上练过的手势。每道题录一段视频，把三段视频发过来。"
+          }
         }
       ]
     },
