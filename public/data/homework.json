@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T07:13:57.966727+00:00",
+  "updatedAt": "2026-12-06T09:00:46.529340+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3463,6 +3463,19 @@
             {
               "name": "James",
               "feedbackUrl": "/fb/?class=sun-1500&date=2026-11-29&student=james"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-06-sun-1500",
+          "date": "2026-12-06",
+          "time": "15:00–16:30",
+          "classContent": [],
+          "homework": null,
+          "students": [
+            {
+              "name": "Celia",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-06&student=celia"
             }
           ]
         }

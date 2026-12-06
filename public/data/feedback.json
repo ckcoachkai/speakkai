@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:13:57.966727+00:00",
+  "updatedAt": "2026-12-06T09:00:46.529340+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4190,6 +4190,22 @@
             "en": "• If you have time, watch at least two extemporaneous debates. You can look for WSA debates or find other examples online. Watching how other speakers do it is an important way to understand the format better yourself.\n\n• Jot down the points you would make on the debate topic or topics you watch.",
             "zh": "• 如果有时间，请至少观看两场即兴辩论。可以找 WSA 的赛事，也可以在网上找其他场次。观察别人怎么辩论，是帮助自己更好理解这种辩论形式的重要方法。\n\n• 看完后，简单记下：如果是你来辩，针对看到的题目，你会提出哪些论点。"
           }
+        },
+        {
+          "id": "2026-12-06-sun-1500",
+          "date": "2026-12-06",
+          "time": "15:00–16:30",
+          "status": "held",
+          "classContent": null,
+          "homework": null,
+          "students": [
+            {
+              "id": "celia",
+              "name": "Celia",
+              "en": "• Celia spoke for more than three minutes. She gave a lot of examples and specific details, which was really good. She spent a little too much of the answer on the story. I’d like her to give more room to her logical reasoning and, if possible, focus a bit more on the audience.\n\n• I’d also like her to think about the societal impact. What is the bigger message, and why should it matter to people beyond her own experience?",
+              "zh": "• Celia 讲了三分多钟，举了很多例子，也给了很多具体细节，这一点很好。她在讲故事上花的篇幅有点多。我希望她留出更多篇幅解释自己的逻辑和理由，也可以尽量多考虑一下听众。\n\n• 我也希望她想一想这个话题对社会有什么影响。她想传达的更大的信息是什么？除了她自己的经历，这件事为什么也值得其他人关心？"
+            }
+          ]
         }
       ]
     },
