@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:00:46.529340+00:00",
+  "updatedAt": "2026-12-07T09:07:28.560332+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4775,6 +4775,55 @@
             "en": "• Get ready for the competition. Go through the “Before You Take the Stage” presentation and practice your speech.",
             "zh": "• 为比赛做好准备。请看一遍《上台之前》（Before You Take the Stage）演示文稿，并练习自己的演讲。"
           }
+        },
+        {
+          "id": "2026-12-07-mon-afternoon",
+          "date": "2026-12-07",
+          "time": "15:30–17:30",
+          "status": "held",
+          "classContent": {
+            "en": "• We reviewed the students’ competition experiences. We discussed how long they spoke, how their topic choices affected the challenge, and how confidence and preparation shaped their delivery. We also looked at how to make John’s delivery clearer and strengthen the solutions at the end of his speech.",
+            "zh": "• 我们回顾了同学们的比赛经历，讨论了他们讲了多久、选题怎样影响了难度，以及信心和准备情况怎样影响了表达。我们也讨论了怎样让 John 的表达更清楚，并加强他演讲结尾提出的解决方案。"
+          },
+          "homework": null,
+          "students": [
+            {
+              "id": "william",
+              "name": "William",
+              "en": "• William felt his topic was harder and more varied than the topics the other students received.",
+              "zh": "• William 觉得，他拿到的题目比其他同学拿到的更难，变化也更多。"
+            },
+            {
+              "id": "sean",
+              "name": "Sean",
+              "en": "• Sean wanted a challenge, so he chose what I thought was the hardest topic possible. He spoke for 2 minutes and 30 seconds. He had better luck with his judging assignments and saw four different judges. He felt more confident facing younger students and was happy to compete against them.",
+              "zh": "• Sean 想挑战自己，所以选了一个我认为是最难的题目。他讲了 2 分 30 秒。他在评委安排上运气比较好，遇到了四位不同的评委。面对年纪较小的同学时，他更有信心，也很高兴和他们同场比赛。"
+            },
+            {
+              "id": "royce",
+              "name": "Royce",
+              "en": "• Royce spoke for 4 minutes. He seemed underprepared and jumped straight into his speech.",
+              "zh": "• Royce 讲了 4 分钟。我觉得他准备得还不够，一开始就直接进入了演讲内容。"
+            },
+            {
+              "id": "cynthia",
+              "name": "Cynthia",
+              "en": "• Cynthia timed her speeches well, finishing between 2:56 and 2:59. There were a few exaggerations and moments when she slowed down. She had the same judges three times in a row, which I felt was bad luck.\n\n• I’d like her to work more on impromptu speaking and revisit her topic choice.",
+              "zh": "• Cynthia 的时间把握得很好，结束时间在 2 分 56 秒到 2 分 59 秒之间。她有些地方说得比较夸张，有时也放慢了速度。她连续三次遇到同一组评委，我觉得这个安排有些不走运。\n\n• 我希望她多练习即兴演讲，也重新考虑一下选题。"
+            },
+            {
+              "id": "ariel",
+              "name": "Ariel",
+              "en": "• Ariel spoke for 2 minutes and 30 seconds and finished under time in all three rounds.",
+              "zh": "• Ariel 讲了 2 分 30 秒，三轮的时长都偏短。"
+            },
+            {
+              "id": "john",
+              "name": "John",
+              "en": "• John completed two rounds and left for swimming in the third round. I didn’t see him practice, and I think the lack of practice was part of why he spoke for only two minutes.\n\n• He remembered his speech well, and his pronunciation was good. I’d like him to slow down a little and articulate more clearly. His delivery sounded like he was reading aloud, with few pauses and little vocal emphasis.\n\n• I’d like him to have a bit more control over his delivery. Some of his hand gestures seemed random, and both his gestures and facial expressions didn’t match what he was saying. I also noticed him touching his nose as he spoke, which looked like a nervous habit. He can choose where to pause, which words to emphasize, and where a gesture or facial expression would support what he’s saying.\n\n• The topic is meant to be really funny and unique, and I thought the speech was fun overall. The detail about liking to eat worms could pleasantly surprise the judges. I’d like to refine the solutions he presents at the end so the speech finishes more strongly.",
+              "zh": "• John 完成了前两轮，在第三轮时离开去游泳。我没有看到他练习，我觉得练习不足可能是他只讲了两分钟的原因之一。\n\n• 他的稿子记得很好，发音也不错。我希望他稍微放慢一些，把字咬得更清楚。他讲起来有点像在朗读，停顿比较少，语气上也缺少重音。\n\n• 我希望他对自己的表达多一点控制。有些手势看起来比较随意，手势和面部表情都没有配合他说的内容。我也注意到他讲话时会摸鼻子，看起来像是紧张时的一个习惯。他可以想好在哪里停顿、哪些词要强调，以及哪里可以用手势或表情来配合他的话。\n\n• 这个题目本来就很有趣，也很独特。我觉得整篇演讲总体挺好玩。提到喜欢吃虫子这个细节，可能会让评委觉得意外又有趣。我希望把结尾提出的解决方案再调整一下，让收尾更有力。"
+            }
+          ]
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T09:00:46.529340+00:00",
+  "updatedAt": "2026-12-07T09:07:28.560332+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3944,6 +3944,41 @@
             ],
             "prepareFor": "Speech competition"
           }
+        },
+        {
+          "id": "2026-12-07-mon-afternoon",
+          "date": "2026-12-07",
+          "time": "15:30–17:30",
+          "classContent": [
+            "• We reviewed the students’ competition experiences. We discussed how long they spoke, how their topic choices affected the challenge, and how confidence and preparation shaped their delivery. We also looked at how to make John’s delivery clearer and strengthen the solutions at the end of his speech."
+          ],
+          "homework": null,
+          "students": [
+            {
+              "name": "William",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-07&student=william"
+            },
+            {
+              "name": "Sean",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-07&student=sean"
+            },
+            {
+              "name": "Royce",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-07&student=royce"
+            },
+            {
+              "name": "Cynthia",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-07&student=cynthia"
+            },
+            {
+              "name": "Ariel",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-07&student=ariel"
+            },
+            {
+              "name": "John",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-07&student=john"
+            }
+          ]
         }
       ]
     },
