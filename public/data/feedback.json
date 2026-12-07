@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T09:07:28.560332+00:00",
+  "updatedAt": "2026-12-07T11:00:18.387796+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4782,8 +4782,8 @@
           "time": "15:30–17:30",
           "status": "held",
           "classContent": {
-            "en": "• We reviewed the students’ competition experiences. We discussed how long they spoke, how their topic choices affected the challenge, and how confidence and preparation shaped their delivery. We also looked at how to make John’s delivery clearer and strengthen the solutions at the end of his speech.",
-            "zh": "• 我们回顾了同学们的比赛经历，讨论了他们讲了多久、选题怎样影响了难度，以及信心和准备情况怎样影响了表达。我们也讨论了怎样让 John 的表达更清楚，并加强他演讲结尾提出的解决方案。"
+            "en": "• We started by gathering students’ feedback and hearing about their competition experiences. We discussed how long they spoke, how their topic choices affected the challenge, and how confidence and preparation shaped their delivery. We also looked at how to make John’s delivery clearer and strengthen the solutions at the end of his speech.\n\n• We then talked about judging paradigms, focusing on four judge backgrounds: speech coaches, debate coaches, professors, and university students.\n\n• We also wanted students to think about what can vary from round to round. For example, Cynthia had the same judge three times in a row. Judge preferences and being grouped with very strong speakers can affect how a round goes. A student’s own timing, confidence, articulation, and speaking pace can also vary.",
+            "zh": "• 我们先收集同学们的反馈，听他们分享比赛经历。我们讨论了他们讲了多久、选题怎样影响了难度，以及信心和准备情况怎样影响了表达。我们也讨论了怎样让 John 的表达更清楚，并加强他演讲结尾提出的解决方案。\n\n• 接着我们讨论了不同背景的评委会看重什么，重点看了四种评委背景：演讲教练、辩论教练、教授和大学生。\n\n• 我们也希望同学们想一想，每轮比赛有哪些因素会变化。例如，Cynthia 连续三轮遇到了同一位评委。评委的偏好以及是否和实力很强的选手分在同一组，都会影响一轮比赛的情况。选手自己的时间把握、信心、吐字清晰度和语速也可能有变化。"
           },
           "homework": null,
           "students": [
@@ -4808,8 +4808,8 @@
             {
               "id": "cynthia",
               "name": "Cynthia",
-              "en": "• Cynthia timed her speeches well, finishing between 2:56 and 2:59. There were a few exaggerations and moments when she slowed down. She had the same judges three times in a row, which I felt was bad luck.\n\n• I’d like her to work more on impromptu speaking and revisit her topic choice.",
-              "zh": "• Cynthia 的时间把握得很好，结束时间在 2 分 56 秒到 2 分 59 秒之间。她有些地方说得比较夸张，有时也放慢了速度。她连续三次遇到同一组评委，我觉得这个安排有些不走运。\n\n• 我希望她多练习即兴演讲，也重新考虑一下选题。"
+              "en": "• Cynthia timed her speeches well, finishing between 2:56 and 2:59. There were a few exaggerations and moments when she slowed down. She had the same judge three times in a row, which I felt was bad luck.\n\n• I’d like her to work more on impromptu speaking and revisit her topic choice.",
+              "zh": "• Cynthia 的时间把握得很好，结束时间在 2 分 56 秒到 2 分 59 秒之间。她有些地方说得比较夸张，有时也放慢了速度。她连续三次遇到同一位评委，我觉得这个安排有些不走运。\n\n• 我希望她多练习即兴演讲，也重新考虑一下选题。"
             },
             {
               "id": "ariel",
