@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "series": [
     {
       "id": "nhsdlc",
@@ -456,6 +456,20 @@
       "signupLabel": "Register with World Scholar’s Cup"
     },
     {
+      "id": "toc-online-iii",
+      "series": "toc-asia",
+      "title": "Online Qualifier III",
+      "short": "TOC Online III",
+      "start": "2026-11-28",
+      "end": "2026-11-29",
+      "region": "online",
+      "place": "Online",
+      "format": "Public Forum, Junior World Schools Debate, Expository Speaking and Impromptu Speaking",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42570",
+      "note": "Tabroom records the online round on November 28–29.",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42570"
+    },
+    {
       "id": "nhsdlc-shanghai",
       "series": "nhsdlc",
       "title": "Shanghai fall debate round",
@@ -504,20 +518,6 @@
       "deadline": "Registration closed on November 21, 2026.",
       "note": "Dialogy gives November 28–29 as competition days. The wider Tabroom tournament window starts November 27.",
       "rules": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=41965"
-    },
-    {
-      "id": "toc-shenzhen",
-      "series": "toc-asia",
-      "title": "South China Qualifier",
-      "short": "TOC Shenzhen",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "region": "mainland",
-      "place": "Shenzhen",
-      "format": "Public Forum",
-      "source": "https://www.jingsailian.com/sheke/1655764.html",
-      "status": "Reported",
-      "note": "A published fall schedule lists these dates. Confirm the invitation and registration with TOC Asia."
     },
     {
       "id": "wsda-guangzhou",
@@ -678,10 +678,10 @@
       "end": "2026-12-06",
       "region": "mainland",
       "place": "Hangzhou",
-      "format": "Public Forum & Junior World Schools debate",
-      "source": "https://www.jingsailian.com/sheke/1655764.html",
-      "status": "Reported",
-      "note": "A published fall schedule lists these dates. Confirm the invitation and registration with TOC Asia."
+      "format": "Public Forum, Junior World Schools Debate, Expository Speaking and Impromptu Speaking",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42683",
+      "note": "Tabroom records the Hangzhou round on December 5–6.",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42683"
     },
     {
       "id": "nhsdlc-guangzhou",
@@ -926,18 +926,18 @@
       "eligibility": "Junior World Schools is for ages 7–13, with 3–5 students per team. Public Forum eligibility varies by division."
     },
     {
-      "id": "toc-online-iii",
+      "id": "toc-shenzhen",
       "series": "toc-asia",
-      "title": "Online Qualifier III",
-      "short": "TOC Online III",
+      "title": "South China Qualifier",
+      "short": "TOC Shenzhen",
       "start": "2026-12-12",
       "end": "2026-12-13",
-      "region": "online",
-      "place": "Online",
-      "format": "Public Forum",
-      "source": "https://www.jingsailian.com/sheke/1655764.html",
-      "status": "Reported",
-      "note": "A published fall schedule lists these dates. Confirm the invitation and registration with TOC Asia."
+      "region": "mainland",
+      "place": "Shenzhen",
+      "format": "Public Forum, Junior World Schools Debate, Expository Speaking and Impromptu Speaking",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42797",
+      "note": "Tabroom lists December 12–13 in Shenzhen. Contact the organizer for registration availability and the actual entry cutoff.",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42797"
     },
     {
       "id": "wsda-greater-bay-junior",
@@ -950,7 +950,7 @@
       "place": "Shenzhen · Shenzhen Whittle School",
       "format": "Expository Speech, Extemporaneous Debate (junior)",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1777",
-      "deadline": "Portal signup cutoff November 30, 2026.",
+      "deadline": "Registration closed November 30, 2026.",
       "divisions": [
         {
           "title": "Expository Speech",
@@ -966,10 +966,7 @@
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1773",
           "deadline": "2026-11-30"
         }
-      ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1777",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "The portal lists Junior Extemporaneous Debate as full. Check Expository Speech availability separately."
+      ]
     },
     {
       "id": "wsda-suzhou",
@@ -982,12 +979,12 @@
       "place": "Kunshan · Dipont HuaYao Collegiate School Kunshan",
       "format": "Public Forum Debate, Original Oratory, Expository Speech, Extemporaneous Debate (junior)",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1793",
-      "deadline": "Portal signup cutoff December 2, 2026.",
+      "deadline": "Registration closed December 2, 2026.",
       "divisions": [
         {
           "title": "Public Forum Debate",
           "start": "2026-12-12",
-          "end": "2026-12-13",
+          "end": "2026-12-12",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1793",
           "deadline": "2026-12-02"
         },
@@ -1012,10 +1009,7 @@
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1792",
           "deadline": "2026-12-02"
         }
-      ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1793",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      ]
     },
     {
       "id": "skt-cnad-registration",
@@ -1177,7 +1171,8 @@
       ],
       "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1765",
       "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      "signupNote": "Open the division you want in the WSDA portal to check availability and register.",
+      "note": "The Public Forum entry lists the middle-school division."
     },
     {
       "id": "skt-cbpa-video",
@@ -1192,10 +1187,11 @@
       "source": "https://img.webloom.cn/Img/home/21-3c9a2aacf7a26a81b44ea1bd81b3febc-20260929140217381.webp",
       "signup": "https://www.webloom.cn/#/CBPA",
       "signupLabel": "Open CBPA on Bloom",
-      "deadline": "Registration closes December 6, 2026 at 11:59 p.m. China time. The video is due December 20.",
+      "deadline": "Bloom lists December 11, 2026 at 11:59 p.m. China time as the signup cutoff. The video is due December 20.",
       "eligibility": "Classic English Business Presentation is for grades 9–12. Teams of 3–4. Other tracks have different grade and language rules.",
       "details": "The preliminary stage uses an online project submission. A separate written academic assessment is listed for December 27.",
-      "rules": "https://en.businessprofessionalsofamerica.org.cn/rules"
+      "rules": "https://en.businessprofessionalsofamerica.org.cn/rules",
+      "signupNote": "The current Bloom cutoff supersedes the December 6 date on the earlier timeline."
     },
     {
       "id": "wsda-catoelts",
@@ -1323,11 +1319,11 @@
       "start": "2026-12-26",
       "end": "2026-12-27",
       "region": "mainland",
-      "place": "Shanghai",
+      "place": "Shanghai · Adcote School for most divisions",
       "format": "Public Forum Debate, Extemporaneous Debate (secondary), Original Oratory, Impromptu Speech, Interpretation",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1752",
       "deadline": "Portal signup cutoff December 14, 2026.",
-      "note": "Secondary-school round. The Shanghai junior round is January 9–10.",
+      "note": "Adcote School, Shanghai hosts Public Forum, Extemporaneous Debate, Original Oratory and Interpretation. The portal lists the Impromptu Speech venue as pending. The Shanghai junior round is January 9–10.",
       "divisions": [
         {
           "title": "Public Forum Debate",
@@ -2100,6 +2096,22 @@
       "note": "Hong Kong full-time secondary students in S1–S6 or equivalent. Preliminary entry is through a school or individually."
     },
     {
+      "id": "wsc-2027-nanjing",
+      "series": "wsc",
+      "title": "Nanjing Round",
+      "short": "WSC Nanjing",
+      "start": "2027-03-14",
+      "end": "2027-03-15",
+      "region": "mainland",
+      "place": "Nanjing · Nanjing International School",
+      "format": "Team debate, collaborative writing & academic challenges",
+      "source": "https://beta.scholarscup.org/calendar/2027-nanjing/",
+      "eligibility": "Junior and Senior divisions. Check the organizer for round-specific age rules.",
+      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl.",
+      "signup": "https://registration.scholarscup.org/?round=2027-nanjing",
+      "signupLabel": "Register with World Scholar’s Cup"
+    },
+    {
       "id": "hkfyg-district",
       "series": "hkfyg",
       "title": "District finals",
@@ -2298,20 +2310,52 @@
       "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl."
     },
     {
+      "id": "wsc-2027-suzhou",
+      "series": "wsc",
+      "title": "Suzhou Round",
+      "short": "WSC Suzhou",
+      "start": "2027-06-05",
+      "end": "2027-06-06",
+      "region": "mainland",
+      "place": "Suzhou · Overseas Chinese Academy of Concord Suzhou",
+      "format": "Team debate, collaborative writing & academic challenges",
+      "source": "https://beta.scholarscup.org/calendar/2027-suzhou/",
+      "eligibility": "Junior and Senior divisions. Check the organizer for round-specific age rules.",
+      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl.",
+      "signup": "https://registration.scholarscup.org/?round=2027-suzhou",
+      "signupLabel": "Register with World Scholar’s Cup"
+    },
+    {
+      "id": "wsc-2027-xiamen",
+      "series": "wsc",
+      "title": "Xiamen Round",
+      "short": "WSC Xiamen",
+      "start": "2027-06-05",
+      "end": "2027-06-06",
+      "region": "mainland",
+      "place": "Xiamen · ECNU Xiping Bilingual School Xiamen",
+      "format": "Team debate, collaborative writing & academic challenges",
+      "source": "https://beta.scholarscup.org/calendar/2027-xiamen/",
+      "eligibility": "Junior and Senior divisions. Check the organizer for round-specific age rules.",
+      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl.",
+      "signup": "https://registration.scholarscup.org/?round=2027-xiamen",
+      "signupLabel": "Register with World Scholar’s Cup"
+    },
+    {
       "id": "wsc-2027-dalian",
       "series": "wsc",
       "title": "Dalian Round",
       "short": "WSC Dalian",
-      "start": "2027-06-05",
-      "end": "2027-06-06",
+      "start": "2027-06-12",
+      "end": "2027-06-13",
       "region": "mainland",
       "place": "Dalian · Dalian Vanguard Bilingual School",
       "format": "Team debate, collaborative writing & academic challenges",
       "source": "https://beta.scholarscup.org/calendar/2027-dalian/",
-      "status": "Provisional",
-      "note": "The organizer marks this round as tentative. Check its calendar for confirmation.",
       "eligibility": "Junior and Senior divisions. Check the organizer for round-specific age rules.",
-      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl."
+      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl.",
+      "signup": "https://registration.scholarscup.org/?round=2027-dalian",
+      "signupLabel": "Register with World Scholar’s Cup"
     },
     {
       "id": "future-voices-provincial",
