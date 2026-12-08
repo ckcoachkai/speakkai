@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T09:17:47.018367+00:00",
+  "updatedAt": "2026-12-08T11:03:56.690114+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -5821,6 +5821,37 @@
             "en": "• How does wastewater get into rivers, lakes, or protected natural areas, and what do you think should be done about it?\n\n• Do a little research into storm sewage overflows or factory wastewater. You can look for an example from the UK or elsewhere. In your own words, without using AI, outline your opinion using the four parts below. If you can, write it as a short speech.\n\n1. Cause: How does the wastewater get into the waterway?\n2. Effect: What happens to the water when the wastewater enters it?\n3. Impact: Who or what is affected, and why does it matter?\n4. Solution: What do you think should be done, and why would it help?\n\n• Say what you think and make it easy for a listener to follow how one part leads to the next.",
             "zh": "• 污水是怎样进入河流、湖泊或自然保护区的？你认为应该怎么处理这个问题？\n\n• 做一点小调查，可以查暴雨时的污水溢流，也可以查工厂排放的废水。你可以找英国或其他地方的例子。请用自己的话写出观点，按下面四个部分列出提纲，全程不用 AI。如果可以，把它写成一篇简短的演讲。\n\n1. 原因：污水是怎样进入水域的？\n2. 结果：污水流进去后，水域会发生什么变化？\n3. 影响：谁或什么会受到影响？为什么值得关注？\n4. 解决办法：你认为应该怎么做？为什么这样做会有帮助？\n\n• 说清楚你自己的看法，也让听众能顺着你的思路，听懂每一部分是怎样接到下一部分的。"
           }
+        },
+        {
+          "id": "2026-12-08-tue-later",
+          "date": "2026-12-08",
+          "time": "17:40–19:40",
+          "status": "held",
+          "classContent": {
+            "en": "• We discussed variance in competition and judging paradigms. We focused on four types of judges: speech judges, debate judges, university professors, and university students.\n\n• We talked about how to adapt your content and delivery based on who is judging. If a judge seems to have limited English proficiency, you can simplify your language so they can follow your ideas. With debate judges, you can put a little less emphasis on presentation. With speech judges, you can bring out more emotion and emphasize the story.\n\n• We also discussed drama coaches as an example. If a drama coach is judging, you can lean more into exaggeration in your delivery.",
+            "zh": "• 我们讨论了比赛中的变量和评委的评判偏好，重点看了四类评委：演讲评委、辩论评委、大学教授和大学生。\n\n• 我们谈到怎样根据评委来调整内容和表达。如果评委看起来英语水平有限，可以把语言说得简单一些，让对方跟得上你的思路。面对辩论评委时，可以稍微少一些舞台表现。面对演讲评委时，可以多带出一些情感，把故事讲得更突出。\n\n• 我们还用戏剧教练举了个例子。如果评委是戏剧教练，表达时可以把表达处理得更夸张一些。"
+          },
+          "homework": null,
+          "students": [
+            {
+              "id": "jayden",
+              "name": "Jayden",
+              "en": "• Jayden spoke for 2 minutes and 12 seconds. He said he’d put more preparation into this speech than he’d ever put into anything else, including classwork, schoolwork, homework, or studying for tests. After all that preparation, he delivered a speech a little over two minutes long.\n\n• I was glad to hear him try a topic beyond smoking this time.",
+              "zh": "• Jayden 讲了 2 分 12 秒。他说自己这次为演讲做的准备，比以往为任何事情做的都多，包括课堂作业、学校功课、家庭作业和复习考试。做了这么多准备后，他完成了一段两分多钟的演讲。\n\n• 我很高兴这次听到他尝试了吸烟之外的话题。"
+            },
+            {
+              "id": "nelson",
+              "name": "Nelson",
+              "en": "• Nelson spoke for 2 minutes and 5 seconds. I thought he put together a reasonably well-structured answer that felt realistic. He wanted to give the speech without relying on a script or other support.",
+              "zh": "• Nelson 讲了 2 分 05 秒。我觉得他的回答组织得比较清楚，听起来也比较贴近实际。他想在不依赖讲稿或其他辅助的情况下完成演讲。"
+            },
+            {
+              "id": "lyon",
+              "name": "Lyon",
+              "en": "• Lyon didn’t do the homework. His answer felt a bit disconnected. I’d like him to make the links between his points clearer so the audience can follow his train of thought.",
+              "zh": "• Lyon 没有做作业。他的回答听起来有点不连贯。我希望他把各个要点之间的关系说得更清楚，让听众跟得上他的思路。"
+            }
+          ]
         }
       ]
     },

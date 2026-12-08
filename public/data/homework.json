@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T09:17:47.018367+00:00",
+  "updatedAt": "2026-12-08T11:03:56.690114+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4808,6 +4808,29 @@
             ],
             "prepareFor": "Impromptu speaking · 即兴演讲"
           }
+        },
+        {
+          "id": "2026-12-08-tue-later",
+          "date": "2026-12-08",
+          "time": "17:40–19:40",
+          "classContent": [
+            "• We discussed variance in competition and judging paradigms. We focused on four types of judges: speech judges, debate judges, university professors, and university students.\n\n• We talked about how to adapt your content and delivery based on who is judging. If a judge seems to have limited English proficiency, you can simplify your language so they can follow your ideas. With debate judges, you can put a little less emphasis on presentation. With speech judges, you can bring out more emotion and emphasize the story.\n\n• We also discussed drama coaches as an example. If a drama coach is judging, you can lean more into exaggeration in your delivery."
+          ],
+          "homework": null,
+          "students": [
+            {
+              "name": "Jayden",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-08&student=jayden"
+            },
+            {
+              "name": "Nelson",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-08&student=nelson"
+            },
+            {
+              "name": "Lyon",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-08&student=lyon"
+            }
+          ]
         }
       ]
     },
