@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T11:00:18.387796+00:00",
+  "updatedAt": "2026-12-08T08:57:37.523259+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4402,6 +4402,33 @@
             ],
             "prepareFor": "Speech rehearsal · 演讲排练"
           }
+        },
+        {
+          "id": "2026-12-08-tue-afternoon",
+          "date": "2026-12-08",
+          "time": "15:30–17:30",
+          "classContent": [
+            "• We went through students’ speeches and discussed ways to revise them. We looked at repetition in an opening, how to turn a personal story into a speech with a clear message, and how speaking pace and the competition format affect how much material can fit."
+          ],
+          "homework": null,
+          "students": [
+            {
+              "name": "Harry",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-08&student=harry"
+            },
+            {
+              "name": "Alyssa",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-08&student=alyssa"
+            },
+            {
+              "name": "Patrick",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-08&student=patrick"
+            },
+            {
+              "name": "Ethan Liu",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-08&student=ethan-liu"
+            }
+          ]
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:00:18.387796+00:00",
+  "updatedAt": "2026-12-08T08:57:37.523259+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -5334,6 +5334,43 @@
             "en": "• If you’re competing, review “Before You Take the Stage” and check your event’s time limit and judging criteria. Read your current script aloud until the words feel natural. Practice one section at a time from memory, then do a full timed run. Once you can get through it comfortably, pick one delivery point to improve, such as a clear pause or emphasis on a key word.\n\n• If you’re not competing, keep practicing your current prepared speech. Bring the latest draft so we can keep working on the structure and delivery.",
             "zh": "• 参加比赛的同学，请看一遍《上台之前》（Before You Take the Stage）演示文稿，确认自己组别的时限和评分标准。先把现有稿件大声读熟，再分段脱稿练习，最后完整讲一遍并计时。讲顺之后，再选一个表达重点来改进，比如在关键处停顿，或把一个关键词读重一些。\n\n• 不参加比赛的同学，请继续练习目前这篇备稿演讲，并带上最新版稿件，方便我们继续打磨结构和表达。"
           }
+        },
+        {
+          "id": "2026-12-08-tue-afternoon",
+          "date": "2026-12-08",
+          "time": "15:30–17:30",
+          "status": "held",
+          "classContent": {
+            "en": "• We went through students’ speeches and discussed ways to revise them. We looked at repetition in an opening, how to turn a personal story into a speech with a clear message, and how speaking pace and the competition format affect how much material can fit.",
+            "zh": "• 我们听了同学们的演讲，讨论了可以怎样修改。我们谈到了开头的重复、怎样把个人故事讲成一篇中心信息明确的演讲，以及语速和比赛形式怎样影响演讲里能容纳多少内容。"
+          },
+          "homework": null,
+          "students": [
+            {
+              "id": "harry",
+              "name": "Harry",
+              "en": "• Harry went through his speech. It sounded like he was reading from the script the whole way through.",
+              "zh": "• Harry 从头到尾过了一遍自己的演讲。听起来，他整个过程都在照着稿子念。"
+            },
+            {
+              "id": "alyssa",
+              "name": "Alyssa",
+              "en": "• The judges gave Alyssa feedback, and we still need to review what they said.",
+              "zh": "• 评委给了 Alyssa 反馈，我们还需要看看他们具体说了什么。"
+            },
+            {
+              "id": "patrick",
+              "name": "Patrick",
+              "en": "• Patrick’s speech still needs editing. There’s a bit too much repetition right at the beginning. He has a personal story, and I’d like him to make the key message clearer so the audience knows what he wants them to take away.\n\n• I’d like him to make that message more distinctive and realistic. I used “Don’t eat plastic” as an example. If the audience already avoids doing something, simply telling them to avoid it gives them little to take away.",
+              "zh": "• Patrick 的演讲还需要修改，开头有些重复。他讲了一个个人故事，我希望他把中心信息说得更清楚，让听众知道他最想让大家从故事里记住什么。\n\n• 我希望他把这个信息说得更有特色，也更贴近现实。我用“不要吃塑料”举了个例子。如果听众本来就不会做某件事，单是叫他们不要做，很难让他们带走什么新的想法。"
+            },
+            {
+              "id": "ethan-liu",
+              "name": "Ethan Liu",
+              "en": "• Ethan’s speech is a little risky, like another student’s speech about eating worms, which I suggested when that student was unsure what to talk about. I think Ethan’s approach is refreshing and interesting because he tells the story from the point of view of someone who is complaining about him.\n\n• Ethan spoke for 3 minutes and 44 seconds at a very fast pace. If he wants to compete in WSDA, he’ll need to cut the speech so he can slow down. My first estimate was about 30%. Given that he was already close to four minutes at that speed, I think he may need to cut closer to 40% to give himself room to slow down.\n\n• The other option is primary-school TOC. I think the time limit is five minutes. If that’s the limit for his event, he could slow down and still keep all his content.\n\n• I asked Ethan three times to put down the metal pipe he was playing with in class, and he continued playing with it. He should put it down when asked and keep it put away during class.",
+              "zh": "• Ethan 的演讲选题有一点冒险，和另一位同学讲吃虫子的演讲有点像。那位同学不知道想讲什么时，是我建议他讲吃虫子的。我觉得 Ethan 的处理方式挺新鲜，也有意思，因为他从一个正在抱怨他的人的角度来讲这个故事。\n\n• Ethan 讲了 3 分 44 秒，语速非常快。如果他想参加 WSDA，就需要删减演讲内容，好把语速放慢。我最初估计要删掉大约 30%。考虑到他讲得这么快也已经接近四分钟，我估计可能要删掉接近 40%，才能留出放慢语速的空间。\n\n• 另一个选择是参加小学组 TOC。我印象中时限是五分钟。如果他参加的项目确实限时五分钟，他就可以放慢语速，同时保留现在的全部内容。\n\n• 我三次请 Ethan 放下他在课堂上玩的一根金属管，他还是继续玩。他应该在被提醒时把金属管放下，并在上课期间把它收起来。"
+            }
+          ]
         }
       ]
     },
