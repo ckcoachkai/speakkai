@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:57:37.523259+00:00",
+  "updatedAt": "2026-12-08T09:17:47.018367+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -5347,6 +5347,12 @@
           "homework": null,
           "students": [
             {
+              "id": "ethan-jia",
+              "name": "Ethan Jia",
+              "en": "• Ethan’s speech is a little risky, like another student’s speech about eating worms, which I suggested when that student was unsure what to talk about. I think Ethan’s approach is refreshing and interesting because he tells the story from the point of view of someone who is complaining about him.",
+              "zh": "• Ethan 的演讲选题有一点冒险，和另一位同学讲吃虫子的演讲有点像。那位同学不知道想讲什么时，是我建议他讲吃虫子的。我觉得 Ethan 的处理方式挺新鲜，也有意思，因为他从一个正在抱怨他的人的角度来讲这个故事。"
+            },
+            {
               "id": "harry",
               "name": "Harry",
               "en": "• Harry went through his speech. It sounded like he was reading from the script the whole way through.",
@@ -5367,8 +5373,8 @@
             {
               "id": "ethan-liu",
               "name": "Ethan Liu",
-              "en": "• Ethan’s speech is a little risky, like another student’s speech about eating worms, which I suggested when that student was unsure what to talk about. I think Ethan’s approach is refreshing and interesting because he tells the story from the point of view of someone who is complaining about him.\n\n• Ethan spoke for 3 minutes and 44 seconds at a very fast pace. If he wants to compete in WSDA, he’ll need to cut the speech so he can slow down. My first estimate was about 30%. Given that he was already close to four minutes at that speed, I think he may need to cut closer to 40% to give himself room to slow down.\n\n• The other option is primary-school TOC. I think the time limit is five minutes. If that’s the limit for his event, he could slow down and still keep all his content.\n\n• I asked Ethan three times to put down the metal pipe he was playing with in class, and he continued playing with it. He should put it down when asked and keep it put away during class.",
-              "zh": "• Ethan 的演讲选题有一点冒险，和另一位同学讲吃虫子的演讲有点像。那位同学不知道想讲什么时，是我建议他讲吃虫子的。我觉得 Ethan 的处理方式挺新鲜，也有意思，因为他从一个正在抱怨他的人的角度来讲这个故事。\n\n• Ethan 讲了 3 分 44 秒，语速非常快。如果他想参加 WSDA，就需要删减演讲内容，好把语速放慢。我最初估计要删掉大约 30%。考虑到他讲得这么快也已经接近四分钟，我估计可能要删掉接近 40%，才能留出放慢语速的空间。\n\n• 另一个选择是参加小学组 TOC。我印象中时限是五分钟。如果他参加的项目确实限时五分钟，他就可以放慢语速，同时保留现在的全部内容。\n\n• 我三次请 Ethan 放下他在课堂上玩的一根金属管，他还是继续玩。他应该在被提醒时把金属管放下，并在上课期间把它收起来。"
+              "en": "• Ethan spoke for 3 minutes and 44 seconds at a very fast pace. If he wants to compete in WSDA, he’ll need to cut the speech so he can slow down. My first estimate was about 30%. Given that he was already close to four minutes at that speed, I think he may need to cut closer to 40% to give himself room to slow down.\n\n• The other option is primary-school TOC. I think the time limit is five minutes. If that’s the limit for his event, he could slow down and still keep all his content.\n\n• I asked Ethan three times to put down the metal pipe he was playing with in class, and he continued playing with it. He should put it down when asked and keep it put away during class.",
+              "zh": "• Ethan 讲了 3 分 44 秒，语速非常快。如果他想参加 WSDA，就需要删减演讲内容，好把语速放慢。我最初估计要删掉大约 30%。考虑到他讲得这么快也已经接近四分钟，我估计可能要删掉接近 40%，才能留出放慢语速的空间。\n\n• 另一个选择是参加小学组 TOC。我印象中时限是五分钟。如果他参加的项目确实限时五分钟，他就可以放慢语速，同时保留现在的全部内容。\n\n• 我三次请 Ethan 放下他在课堂上玩的一根金属管，他还是继续玩。他应该在被提醒时把金属管放下，并在上课期间把它收起来。"
             }
           ]
         }

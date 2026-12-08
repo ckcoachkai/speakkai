@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T08:57:37.523259+00:00",
+  "updatedAt": "2026-12-08T09:17:47.018367+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4412,6 +4412,10 @@
           ],
           "homework": null,
           "students": [
+            {
+              "name": "Ethan Jia",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-08&student=ethan-jia"
+            },
             {
               "name": "Harry",
               "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-08&student=harry"
