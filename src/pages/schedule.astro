@@ -688,7 +688,9 @@ import "@fontsource/manrope/700.css";
 
           const eventMatch = line.match(/^((?:[01]\d|2[0-3]):[0-5]\d(?:[–-](?:[01]\d|2[0-3]):[0-5]\d)?) · (.+)$/);
           if (eventMatch) {
-            const booking = publicBookingPresentation(eventMatch[2]);
+            const label = eventMatch[2].trim();
+            if (/^(?:CAT TMC meeting|Yilan Online 1-1)$/i.test(label)) continue;
+            const booking = publicBookingPresentation(label);
             content.append(makePublicEvent(booking.kind, eventMatch[1], booking.title));
           }
         }
