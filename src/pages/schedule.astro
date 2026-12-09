@@ -470,22 +470,6 @@ import "@fontsource/manrope/700.css";
       .status strong { display: block; margin-bottom: 8px; font-size: 18px; }
       .status span { color: #68736f; font-size: 14px; }
       [hidden] { display: none !important; }
-      .schedule-pin {
-        max-width: 420px; margin: clamp(30px, 9vh, 110px) auto; padding: 26px;
-        border: 1px solid #cbd6e7; border-radius: 16px; background: #fff; color: #17233d;
-        box-shadow: 0 10px 25px rgb(16 34 74 / 12%);
-      }
-      .schedule-pin h2 { margin: 0 0 12px; font-size: 24px; }
-      .schedule-pin label { display: block; margin: 0 0 8px; }
-      .schedule-pin input, .schedule-pin button {
-        display: block; width: 100%; min-height: 44px; padding: 8px 12px;
-        border: 1px solid #58749a; border-radius: 6px; font: inherit;
-      }
-      .schedule-pin button {
-        margin-top: 12px; border-color: #173d70; background: #173d70; color: #fff;
-        font-weight: 750; cursor: pointer;
-      }
-      .schedule-pin-error { margin: 10px 0 0; color: #a12626; }
 
       @media (max-width: 900px) {
         .calendar-layout { grid-template-columns: 1fr; }
@@ -569,23 +553,12 @@ import "@fontsource/manrope/700.css";
       <div slot="context" class="spatial-schedule-context">
         <h1 id="schedule-title">Coach Kai's Schedule</h1>
       </div>
-      <button slot="action" class="refresh-button" type="button" title="Refresh" aria-label="Refresh schedule" hidden>
+      <button slot="action" class="refresh-button" type="button" title="Refresh" aria-label="Refresh schedule">
         <RefreshCw size={17} stroke-width={2} aria-hidden="true" />
       </button>
     </SpatialSiteHeader>
 
-    <section class="schedule-pin" id="schedule-pin" aria-labelledby="schedule-pin-title">
-      <h2 id="schedule-pin-title">Coach Kai’s Schedule</h2>
-      <form id="schedule-pin-form">
-        <label for="schedule-pin-input">Schedule PIN / 访问密码</label>
-        <input id="schedule-pin-input" type="password" inputmode="numeric" maxlength="4" required aria-describedby="schedule-pin-error" />
-        <button type="submit">View schedule / 查看课程表</button>
-        <p class="schedule-pin-error" id="schedule-pin-error" role="alert"></p>
-      </form>
-      <noscript>Enable JavaScript to view the schedule.</noscript>
-    </section>
-
-    <main id="schedule-content" hidden>
+    <main>
       <p style="margin:0 0 10px;color:#334155;font-size:13px;line-height:1.6">Scheduled classes and events · Shanghai time (UTC+8)</p>
       <div class="schedule-legend" aria-label="Schedule color legend">
         <span class="legend-item kind-group"><i class="legend-swatch" aria-hidden="true"></i>Class booked</span>
@@ -860,56 +833,16 @@ import "@fontsource/manrope/700.css";
         renderSheet(visibleSheets[0]);
       }
 
-      // This is a convenience screen only. GitHub Pages still serves the data publicly.
-      const gate = document.querySelector<HTMLElement>("#schedule-pin");
-      const gateForm = document.querySelector<HTMLFormElement>("#schedule-pin-form");
-      const gateInput = document.querySelector<HTMLInputElement>("#schedule-pin-input");
-      const gateError = document.querySelector<HTMLElement>("#schedule-pin-error");
-      const main = document.querySelector<HTMLElement>("#schedule-content");
-      const sessionKey = "speakkai-schedule-view-unlocked";
-      let unlocked = false;
-
-      function unlockSchedule() {
-        if (unlocked || !gate || !main) return;
-        unlocked = true;
-        gate.hidden = true;
-        main.hidden = false;
-        main.tabIndex = -1;
-        main.focus();
-        if (refreshButton) refreshButton.hidden = false;
-
-        fetch("/data/schedule.json", { cache: "no-store" })
-          .then((response) => {
-            if (!response.ok) throw new Error("Schedule data is unavailable.");
-            return response.json() as Promise<ScheduleData>;
-          })
-          .then(renderSchedule)
-          .catch(() => {
-            showStatus("暂时无法载入时间表", "The schedule could not be loaded");
-            if (updatedTime) updatedTime.textContent = "";
-          });
-      }
-
-      gateForm?.addEventListener("submit", (event) => {
-        event.preventDefault();
-        if (!gateInput || !gateError) return;
-        if (gateInput.value.trim() !== "1234") {
-          gateInput.setAttribute("aria-invalid", "true");
-          gateError.textContent = "PIN incorrect. Please try again. / 密码错误，请重试。";
-          gateInput.select();
-          return;
-        }
-        gateInput.value = "";
-        try { sessionStorage.setItem(sessionKey, "yes"); } catch { /* browser storage may be blocked */ }
-        unlockSchedule();
-      });
-      gateInput?.addEventListener("input", () => {
-        gateInput.removeAttribute("aria-invalid");
-        if (gateError) gateError.textContent = "";
-      });
-      try {
-        if (sessionStorage.getItem(sessionKey) === "yes") unlockSchedule();
-      } catch { /* require the PIN if browser storage is blocked */ }
+      fetch("/data/schedule.json", { cache: "no-store" })
+        .then((response) => {
+          if (!response.ok) throw new Error("Schedule data is unavailable.");
+          return response.json() as Promise<ScheduleData>;
+        })
+        .then(renderSchedule)
+        .catch(() => {
+          showStatus("暂时无法载入时间表", "The schedule could not be loaded");
+          if (updatedTime) updatedTime.textContent = "";
+        });
     </script>
   </body>
 </html>
