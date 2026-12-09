@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:17:05.256220+00:00",
+  "updatedAt": "2026-12-09T11:36:18.120429+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4200,10 +4200,13 @@
           "time": "15:00–16:30",
           "status": "held",
           "classContent": {
-            "en": "• Celia, Max, August, Eva, and James were in class. We returned to impromptu speaking and practiced with some of the ESTP questions we had used before.",
-            "zh": "• Celia、Max、August、Eva 和 James 参加了这节课。我们回到即兴演讲练习，用了之前做过的一些 ESTP 题目来练习表达。"
+            "en": "• Celia, Max, August, Eva, James, and Leo were in class. We returned to impromptu speaking and practiced with some of the ESTP questions we had used before.",
+            "zh": "• Celia、Max、August、Eva、James 和 Leo 参加了这节课。我们回到即兴演讲练习，用了之前做过的一些 ESTP 题目来练习表达。"
           },
-          "homework": null,
+          "homework": {
+            "en": "• We’re returning to impromptu speaking with only a few classes left. Practice all three questions below to prepare for a possible impromptu speech competition. Use a pros-and-cons structure. Explain what’s good and what’s bad so you can see both sides of an argument, as you would in debate.\n\n1. What can we do to protect animals better? Think about animal rights.\n2. What is one thing people do at your school that makes classes inefficient? What initiative could you introduce to make classes more efficient?\n3. With the rise of AI, should AI classes be a mandatory part of the school curriculum?",
+            "zh": "• 剩下的课不多了，我们要回到即兴演讲练习。请练习下面三道题，为以后可能参加的即兴演讲比赛做准备。试着用分析利弊的结构，讲清楚好处和坏处，像辩论时那样看到一个论点的两面。\n\n1. 我们可以怎样更好地保护动物？从动物权利的角度想一想。\n2. 在你们学校，大家做的哪一件事让课堂效率不高？你能提出什么举措来提高课堂效率？\n3. 随着人工智能兴起，你认为学校应该把人工智能课列为必修课吗？"
+          },
           "students": [
             {
               "id": "celia",
