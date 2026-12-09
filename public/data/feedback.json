@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T11:03:56.690114+00:00",
+  "updatedAt": "2026-12-09T11:17:05.256220+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3182,8 +3182,8 @@
           "time": "11:30–13:00",
           "status": "held",
           "classContent": {
-            "en": "• We went through six actual contest questions while helping Yiyi prepare for her afternoon contest. We focused first on having Berlingo go through the answers. I then gave my own answers as models, and students imitated my hand gestures as we worked through the questions.\n\n1. If you could describe your personality using one animal, which animal would you choose and why?\n2. How would you describe your ideal weekend in three words?\n3. What is one thing you are afraid to face?\n4. What do you hope for in the future?\n5. What are you most afraid of losing?\n6. What is something you once longed for but never obtained?",
-            "zh": "• 我们练习了六道真实的比赛题目，帮助 Yiyi 为下午的比赛做准备。我们先重点请 Berlingo 过一遍回答。然后我用自己的回答做示范，大家在练习这些题目时模仿了我的手势。\n\n1. 如果你可以用一种动物来形容自己的性格，你会选哪种动物，为什么？\n2. 你会用哪三个词来形容你理想中的周末？\n3. 有什么事是你害怕面对的？\n4. 你对未来有什么期待？\n5. 你最害怕失去什么？\n6. 有什么东西是你曾经很渴望、却一直没有得到的？"
+            "en": "• We went through six actual contest questions while helping Yiyi prepare for her afternoon contest. We focused first on having Berlingo go through the answers. I then gave my own answers as models, and students imitated my hand gestures as we worked through the questions.\n\n1. If you could describe your personality using one animal, which animal would you choose and why?\n2. How would you describe your ideal weekend in three words?\n3. What is one thing you are afraid to face?\n4. What do you hope for in the future?\n5. What are you most afraid of losing?\n6. What is something you once longed for but never obtained?\n\n• We went straight into contest preparation with very little warm-up. The priority was helping Yiyi prepare for the afternoon contest and giving her the best chance of making the finals.",
+            "zh": "• 我们练习了六道真实的比赛题目，帮助 Yiyi 为下午的比赛做准备。我们先重点请 Berlingo 过一遍回答。然后我用自己的回答做示范，大家在练习这些题目时模仿了我的手势。\n\n1. 如果你可以用一种动物来形容自己的性格，你会选哪种动物，为什么？\n2. 你会用哪三个词来形容你理想中的周末？\n3. 有什么事是你害怕面对的？\n4. 你对未来有什么期待？\n5. 你最害怕失去什么？\n6. 有什么东西是你曾经很渴望、却一直没有得到的？\n\n• 这一节课几乎没有做热身，我们直接进入比赛准备。重点是帮助 Yiyi 为下午的比赛做好准备，争取进入决赛。"
           },
           "homework": {
             "en": "• Keep practicing impromptu speaking. Come up with your own answers to the six contest questions above, or as many of them as you can, and try to record one video for each question you answer.",
@@ -3199,20 +3199,20 @@
             {
               "id": "yiyi",
               "name": "Yiyi",
-              "en": null,
-              "zh": null
+              "en": "• When Yiyi gets a more difficult question, I’d like her to stay confident and work through it without getting thrown off. I also want her to be aware of what she’s doing as she answers so she can manage her hand gestures, body language, and facial expressions at the same time.\n\n• Congratulations to Yiyi on making the finals.",
+              "zh": "• 遇到稍难的题目时，我希望 Yiyi 保持信心，继续把问题答下去，不被难题打乱。我也希望她在回答时留意自己的表现，同时控制好手势、肢体语言和面部表情。\n\n• 恭喜 Yiyi 进入决赛。"
             },
             {
               "id": "charles",
               "name": "Charles",
-              "en": null,
-              "zh": null
+              "en": "• I feel Charles is getting a lot more mature. I didn’t notice any nervous mannerisms, and there wasn’t much I needed to flag about his overall presence or engagement. I thought he did fine in those areas.\n\n• I’d like him to be a little more prepared to expand his answers and give responses that are a bit more distinctive or creative.",
+              "zh": "• 我觉得 Charles 越来越成熟了。我没有注意到他有什么紧张的小动作，他整体的表现和参与度也没有太多需要我特别指出的地方。我觉得他在这些方面做得挺好。\n\n• 我希望他多准备一下怎样把回答展开，让回答更有特色或更有创意。"
             },
             {
               "id": "ethan",
               "name": "Ethan",
-              "en": null,
-              "zh": null
+              "en": "• Ethan can speak for longer when the topic really interests him. On other topics, some of his answers were a bit short, and I felt he sometimes wasn’t sure how to keep going. I’d like him to work on how to expand his answers, especially when the topic is less familiar or less interesting to him.",
+              "zh": "• 遇到特别感兴趣的题目时，Ethan 能讲得更久。换成其他题目，他有些回答就偏短，我觉得他有时不知道怎样继续展开。我希望他练习把答案说得更充分，尤其是遇到不太熟悉或不那么感兴趣的题目时。"
             }
           ]
         }
@@ -3679,10 +3679,13 @@
           "time": "13:30–15:00",
           "status": "held",
           "classContent": {
-            "en": "• We watched an unconventional performance by Norwegian comedian Viggo Venn that won Britain’s Got Talent to give students inspiration for their own answers to “What does humor mean to you?”\n\n• Everyone answered the same question. The speaking order was Audrey, April, Teresa, Ning, and Arthur. The first speaker had the most room for an original answer because nobody had spoken yet. The last speaker had the hardest challenge because several ideas had already been used. Later speakers could take an opposing position or approach the question from a different point of view to find a fresh angle.",
-            "zh": "• 我们看了挪威喜剧演员 Viggo Venn 在《英国达人秀》夺冠的那段别出心裁的表演，为大家回答“幽默对你来说意味着什么？”提供灵感。\n\n• 每个人都回答同一个问题。发言顺序是 Audrey、April、Teresa、Ning 和 Arthur。第一位同学最容易提出新颖的回答，因为前面还没有人发言。最后一位同学面对的挑战最大，因为前面的人已经用过一些观点。后面的发言者可以尝试反方立场，或从不同的角度切入，找到新的观点。"
+            "en": "• We watched an unconventional performance by Norwegian comedian Viggo Venn that won Britain’s Got Talent to give students inspiration for their own answers to “What does humor mean to you?”\n\n• Everyone answered the same question. The speaking order was Audrey, April, Teresa, Ning, and Arthur. The first speaker had the most room for an original answer because nobody had spoken yet. The last speaker had the hardest challenge because several ideas had already been used. Later speakers could take an opposing position or approach the question from a different point of view to find a fresh angle.\n\n• With the competition coming up, we went deeper into how to expand an answer. We focused on different speech structures that can help students organize their ideas, share more, connect with the audience, and speak for longer. The goal is to use less time to prepare and more time to speak, where possible.",
+            "zh": "• 我们看了挪威喜剧演员 Viggo Venn 在《英国达人秀》夺冠的那段别出心裁的表演，为大家回答“幽默对你来说意味着什么？”提供灵感。\n\n• 每个人都回答同一个问题。发言顺序是 Audrey、April、Teresa、Ning 和 Arthur。第一位同学最容易提出新颖的回答，因为前面还没有人发言。最后一位同学面对的挑战最大，因为前面的人已经用过一些观点。后面的发言者可以尝试反方立场，或从不同的角度切入，找到新的观点。\n\n• 比赛快到了，我们进一步练习了怎样把答案展开。我们重点看了几种演讲结构，帮助同学们组织思路、分享更多内容、与听众建立联系，并讲得更久。在可以做到的情况下，尽量缩短准备时间，把更多时间留给表达。"
           },
-          "homework": null,
+          "homework": {
+            "en": "• Practice all three questions below. Record the full seven minutes for each question, including both preparation and speaking. If possible, aim for two minutes of preparation and five minutes of speaking. Try to use less time to prepare and more time to speak. Use the structures we practiced to organize your points, expand your answer, and connect with your audience.\n\n1. How can we make subway systems in the United States safer after the fatal attack on a Chinese chef in the New York City subway that we discussed in class?\n2. What is your perspective on monetary inequality now that AI has created even more millionaires and billionaires?\n3. What do other people see in you?",
+            "zh": "• 练习下面三道题。每道题都要录下完整的七分钟，包括准备和演讲。如果可以，尽量用两分钟准备、五分钟演讲。试着减少准备时间，增加演讲时间。用课堂上练过的结构组织要点，把回答展开，并和听众建立联系。\n\n1. 结合我们在课堂上讨论的纽约地铁一名华人厨师遇袭身亡的事件，我们怎样才能让美国的地铁系统更安全？\n2. 在 AI 造就了更多百万富翁和亿万富翁的背景下，你怎么看财富不平等？\n3. 别人从你身上看到了什么？"
+          },
           "students": [
             {
               "id": "arthur",
@@ -4196,14 +4199,35 @@
           "date": "2026-12-06",
           "time": "15:00–16:30",
           "status": "held",
-          "classContent": null,
+          "classContent": {
+            "en": "• Celia, Max, August, Eva, and James were in class. We returned to impromptu speaking and practiced with some of the ESTP questions we had used before.",
+            "zh": "• Celia、Max、August、Eva 和 James 参加了这节课。我们回到即兴演讲练习，用了之前做过的一些 ESTP 题目来练习表达。"
+          },
           "homework": null,
           "students": [
             {
               "id": "celia",
               "name": "Celia",
-              "en": "• Celia spoke for more than three minutes. She gave a lot of examples and specific details, which was really good. She spent a little too much of the answer on the story. I’d like her to give more room to her logical reasoning and, if possible, focus a bit more on the audience.\n\n• I’d also like her to think about the societal impact. What is the bigger message, and why should it matter to people beyond her own experience?",
-              "zh": "• Celia 讲了三分多钟，举了很多例子，也给了很多具体细节，这一点很好。她在讲故事上花的篇幅有点多。我希望她留出更多篇幅解释自己的逻辑和理由，也可以尽量多考虑一下听众。\n\n• 我也希望她想一想这个话题对社会有什么影响。她想传达的更大的信息是什么？除了她自己的经历，这件事为什么也值得其他人关心？"
+              "en": "• Celia spoke for more than three minutes. She gave a lot of examples and specific details, which was really good. She spent a little too much of the answer on the story. I’d like her to give more room to her logical reasoning and, if possible, focus a bit more on the audience.\n\n• I’d also like her to think about the societal impact. What is the bigger message, and why should it matter to people beyond her own experience?\n\n• I felt Celia did much better in this impromptu practice.",
+              "zh": "• Celia 讲了三分多钟，举了很多例子，也给了很多具体细节，这一点很好。她在讲故事上花的篇幅有点多。我希望她留出更多篇幅解释自己的逻辑和理由，也可以尽量多考虑一下听众。\n\n• 我也希望她想一想这个话题对社会有什么影响。她想传达的更大的信息是什么？除了她自己的经历，这件事为什么也值得其他人关心？\n\n• 我觉得 Celia 这次即兴练习表现好多了。"
+            },
+            {
+              "id": "august",
+              "name": "August",
+              "en": "• I felt August did much better in this impromptu practice.",
+              "zh": "• 我觉得 August 这次即兴练习表现好多了。"
+            },
+            {
+              "id": "eva",
+              "name": "Eva",
+              "en": "• I felt Eva did much better in this impromptu practice. She became a little emotional during class after an interaction with a classmate.",
+              "zh": "• 我觉得 Eva 这次即兴练习表现好多了。她在课堂上和一位同学互动后，情绪有一点波动。"
+            },
+            {
+              "id": "max",
+              "name": "Max",
+              "en": "• If competition isn’t Max’s main focus and he’s working more on his English, I’d like him to focus on using a wider range of vocabulary and articulating his words more clearly while expressing his ideas.",
+              "zh": "• 如果比赛不是 Max 的主要目标，而他更想练好英语，我希望他在表达自己的想法时，多用一些不同的词，也把字说得更清楚。"
             }
           ]
         }
@@ -4785,7 +4809,10 @@
             "en": "• We started by gathering students’ feedback and hearing about their competition experiences. We discussed how long they spoke, how their topic choices affected the challenge, and how confidence and preparation shaped their delivery. We also looked at how to make John’s delivery clearer and strengthen the solutions at the end of his speech.\n\n• We then talked about judging paradigms, focusing on four judge backgrounds: speech coaches, debate coaches, professors, and university students.\n\n• We also wanted students to think about what can vary from round to round. For example, Cynthia had the same judge three times in a row. Judge preferences and being grouped with very strong speakers can affect how a round goes. A student’s own timing, confidence, articulation, and speaking pace can also vary.",
             "zh": "• 我们先收集同学们的反馈，听他们分享比赛经历。我们讨论了他们讲了多久、选题怎样影响了难度，以及信心和准备情况怎样影响了表达。我们也讨论了怎样让 John 的表达更清楚，并加强他演讲结尾提出的解决方案。\n\n• 接着我们讨论了不同背景的评委会看重什么，重点看了四种评委背景：演讲教练、辩论教练、教授和大学生。\n\n• 我们也希望同学们想一想，每轮比赛有哪些因素会变化。例如，Cynthia 连续三轮遇到了同一位评委。评委的偏好以及是否和实力很强的选手分在同一组，都会影响一轮比赛的情况。选手自己的时间把握、信心、吐字清晰度和语速也可能有变化。"
           },
-          "homework": null,
+          "homework": {
+            "en": "• Everyone should work on their own speech. Review the judging paradigms and think about how to make your speech connect more strongly with the audience or judges. Consider the impact of a speech you’ve already given. What could you add or change slightly to deepen its impact for a debate judge, a speech coach, a university professor, or a university student?\n\n• Cynthia and Sean can use the speeches they’ve already given as examples for this exercise.",
+            "zh": "• 每个人都要从自己的演讲出发。回顾不同评委的评判偏好，想一想怎样让演讲和听众或评委建立更强的联系。也可以想想自己已经讲过的演讲给听众带来了什么影响。面对辩论评委、演讲教练、大学教授或大学生，你会增加什么，或稍微调整哪些地方，让这篇演讲带来更深的影响？\n\n• Cynthia 和 Sean 可以用自己已经讲过的演讲作为这次练习的例子。"
+          },
           "students": [
             {
               "id": "william",
@@ -5341,10 +5368,13 @@
           "time": "15:30–17:30",
           "status": "held",
           "classContent": {
-            "en": "• We went through students’ speeches and discussed ways to revise them. We looked at repetition in an opening, how to turn a personal story into a speech with a clear message, and how speaking pace and the competition format affect how much material can fit.",
-            "zh": "• 我们听了同学们的演讲，讨论了可以怎样修改。我们谈到了开头的重复、怎样把个人故事讲成一篇中心信息明确的演讲，以及语速和比赛形式怎样影响演讲里能容纳多少内容。"
+            "en": "• We went through students’ speeches and discussed ways to revise them. We looked at repetition in an opening, how to turn a personal story into a speech with a clear message, and how speaking pace and the competition format affect how much material can fit.\n\n• We also focused on judging paradigms and the different kinds of variance students can encounter in competition. We wanted them to have clearer expectations and a deeper understanding of what can happen when they compete.",
+            "zh": "• 我们听了同学们的演讲，讨论了可以怎样修改。我们谈到了开头的重复、怎样把个人故事讲成一篇中心信息明确的演讲，以及语速和比赛形式怎样影响演讲里能容纳多少内容。\n\n• 我们也讨论了评委的评判偏好，以及学生在比赛中可能遇到的不同变量，帮助大家对比赛有更清楚的预期，也更深入地理解比赛中可能发生的情况。"
           },
-          "homework": null,
+          "homework": {
+            "en": "• Everyone should work on their own speech. Review the judging paradigms and think about how to make your speech connect more strongly with the audience or judges. Consider the impact of a speech you’ve already given. What could you add or change slightly to deepen its impact for a debate judge, a speech coach, a university professor, or a university student?",
+            "zh": "• 每个人都要从自己的演讲出发。回顾不同评委的评判偏好，想一想怎样让演讲和听众或评委建立更强的联系。也可以想想自己已经讲过的演讲给听众带来了什么影响。面对辩论评委、演讲教练、大学教授或大学生，你会增加什么，或稍微调整哪些地方，让这篇演讲带来更深的影响？"
+          },
           "students": [
             {
               "id": "ethan-jia",
@@ -5828,10 +5858,13 @@
           "time": "17:40–19:40",
           "status": "held",
           "classContent": {
-            "en": "• We discussed variance in competition and judging paradigms. We focused on four types of judges: speech judges, debate judges, university professors, and university students.\n\n• We talked about how to adapt your content and delivery based on who is judging. If a judge seems to have limited English proficiency, you can simplify your language so they can follow your ideas. With debate judges, you can put a little less emphasis on presentation. With speech judges, you can bring out more emotion and emphasize the story.\n\n• We also discussed drama coaches as an example. If a drama coach is judging, you can lean more into exaggeration in your delivery.",
-            "zh": "• 我们讨论了比赛中的变量和评委的评判偏好，重点看了四类评委：演讲评委、辩论评委、大学教授和大学生。\n\n• 我们谈到怎样根据评委来调整内容和表达。如果评委看起来英语水平有限，可以把语言说得简单一些，让对方跟得上你的思路。面对辩论评委时，可以稍微少一些舞台表现。面对演讲评委时，可以多带出一些情感，把故事讲得更突出。\n\n• 我们还用戏剧教练举了个例子。如果评委是戏剧教练，表达时可以把表达处理得更夸张一些。"
+            "en": "• We discussed variance in competition and judging paradigms. We focused on four types of judges: speech judges, debate judges, university professors, and university students.\n\n• We talked about how to adapt your content and delivery based on who is judging. If a judge seems to have limited English proficiency, you can simplify your language so they can follow your ideas. With debate judges, you can put a little less emphasis on presentation. With speech judges, you can bring out more emotion and emphasize the story.\n\n• We also discussed drama coaches as an example. If a drama coach is judging, you can lean more into exaggeration in your delivery.\n\n• Each student practiced speaking about how to better protect people on the subway after the fatal attack on a Chinese chef in the New York City subway. I shared an example of how I would organize and present the same topic so the students could compare it with how they had approached it.",
+            "zh": "• 我们讨论了比赛中的变量和评委的评判偏好，重点看了四类评委：演讲评委、辩论评委、大学教授和大学生。\n\n• 我们谈到怎样根据评委来调整内容和表达。如果评委看起来英语水平有限，可以把语言说得简单一些，让对方跟得上你的思路。面对辩论评委时，可以稍微少一些舞台表现。面对演讲评委时，可以多带出一些情感，把故事讲得更突出。\n\n• 我们还用戏剧教练举了个例子。如果评委是戏剧教练，表达时可以把表达处理得更夸张一些。\n\n• 结合纽约地铁一名华人厨师遇袭身亡的事件，每位同学都练习了怎样就如何更好地保护地铁乘客发表看法。我也示范了自己会怎样组织和讲述同一个话题，让同学们可以和自己的讲法作比较。"
           },
-          "homework": null,
+          "homework": {
+            "en": "• Review the judging paradigms and think about how to connect better with the judges or audience through your own speech. For this assignment, Jayden, Nelson, Lyon, and Sean should each prepare a simple, story-focused speech about one area of personal growth over the past year. Explain one way you changed.\n\n• Tell the story in a straightforward way without using the cause–effect–impact–solution structure. Imagine the judges are in their twenties or thirties. How can you share your growth so that adult listeners can connect with your experience?",
+            "zh": "• 回顾不同评委的评判偏好，想一想怎样通过自己的演讲与评委或听众建立更好的联系。这次请 Jayden、Nelson、Lyon 和 Sean 每人准备一篇简单、以故事为主的演讲，讲过去一年自己在哪一个方面有所成长，以及自己发生了哪一个变化。\n\n• 直接把故事讲清楚，这次不用“原因、结果、影响、解决方案”的结构。想象评委是二三十岁的成年人。你怎样分享自己的成长，才能让成年听众也和这段经历产生共鸣？"
+          },
           "students": [
             {
               "id": "jayden",
@@ -5850,6 +5883,12 @@
               "name": "Lyon",
               "en": "• Lyon didn’t do the homework. His answer felt a bit disconnected. I’d like him to make the links between his points clearer so the audience can follow his train of thought.",
               "zh": "• Lyon 没有做作业。他的回答听起来有点不连贯。我希望他把各个要点之间的关系说得更清楚，让听众跟得上他的思路。"
+            },
+            {
+              "id": "sean",
+              "name": "Sean",
+              "en": "• Sean came up to speak, and I thought he did well in class overall. He seemed fairly engaged while sharing, and I thought his topics were interesting. I could see he was putting in effort, though I felt he could have put a little more into developing his ideas.\n\n• His delivery still felt a little timid. I’d like to hear more confidence and energy when he expresses his ideas.\n\n• Sean always sits on the opposite side from me. I tend to keep an eye on what the other three students are doing from where I sit.",
+              "zh": "• Sean 上来发言了，我觉得他整体的课堂表现挺好。分享时他还算投入，我也觉得他的题目有意思。我看得出他在努力，不过我觉得他在展开想法上还可以再多投入一点。\n\n• 他表达时还是有点拘谨。我希望他在表达自己的想法时能多一点信心和活力。\n\n• Sean 总是坐在我对面。我坐在自己的位置上时，通常会留意另外三位同学在做什么。"
             }
           ]
         }

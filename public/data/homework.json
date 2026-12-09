@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T11:03:56.690114+00:00",
+  "updatedAt": "2026-12-09T11:17:05.256220+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2649,7 +2649,7 @@
           "date": "2026-12-06",
           "time": "11:30–13:00",
           "classContent": [
-            "• We went through six actual contest questions while helping Yiyi prepare for her afternoon contest. We focused first on having Berlingo go through the answers. I then gave my own answers as models, and students imitated my hand gestures as we worked through the questions.\n\n1. If you could describe your personality using one animal, which animal would you choose and why?\n2. How would you describe your ideal weekend in three words?\n3. What is one thing you are afraid to face?\n4. What do you hope for in the future?\n5. What are you most afraid of losing?\n6. What is something you once longed for but never obtained?"
+            "• We went through six actual contest questions while helping Yiyi prepare for her afternoon contest. We focused first on having Berlingo go through the answers. I then gave my own answers as models, and students imitated my hand gestures as we worked through the questions.\n\n1. If you could describe your personality using one animal, which animal would you choose and why?\n2. How would you describe your ideal weekend in three words?\n3. What is one thing you are afraid to face?\n4. What do you hope for in the future?\n5. What are you most afraid of losing?\n6. What is something you once longed for but never obtained?\n\n• We went straight into contest preparation with very little warm-up. The priority was helping Yiyi prepare for the afternoon contest and giving her the best chance of making the finals."
           ],
           "homework": {
             "title": "Six impromptu questions · 六道即兴演讲题",
@@ -3060,9 +3060,16 @@
           "date": "2026-12-06",
           "time": "13:30–15:00",
           "classContent": [
-            "• We watched an unconventional performance by Norwegian comedian Viggo Venn that won Britain’s Got Talent to give students inspiration for their own answers to “What does humor mean to you?”\n\n• Everyone answered the same question. The speaking order was Audrey, April, Teresa, Ning, and Arthur. The first speaker had the most room for an original answer because nobody had spoken yet. The last speaker had the hardest challenge because several ideas had already been used. Later speakers could take an opposing position or approach the question from a different point of view to find a fresh angle."
+            "• We watched an unconventional performance by Norwegian comedian Viggo Venn that won Britain’s Got Talent to give students inspiration for their own answers to “What does humor mean to you?”\n\n• Everyone answered the same question. The speaking order was Audrey, April, Teresa, Ning, and Arthur. The first speaker had the most room for an original answer because nobody had spoken yet. The last speaker had the hardest challenge because several ideas had already been used. Later speakers could take an opposing position or approach the question from a different point of view to find a fresh angle.\n\n• With the competition coming up, we went deeper into how to expand an answer. We focused on different speech structures that can help students organize their ideas, share more, connect with the audience, and speak for longer. The goal is to use less time to prepare and more time to speak, where possible."
           ],
-          "homework": null,
+          "homework": {
+            "title": "Three recorded impromptu practices · 三道即兴演讲录像练习",
+            "steps": [
+              "• Practice all three questions below. Record the full seven minutes for each question, including both preparation and speaking. If possible, aim for two minutes of preparation and five minutes of speaking. Try to use less time to prepare and more time to speak. Use the structures we practiced to organize your points, expand your answer, and connect with your audience.\n\n1. How can we make subway systems in the United States safer after the fatal attack on a Chinese chef in the New York City subway that we discussed in class?\n2. What is your perspective on monetary inequality now that AI has created even more millionaires and billionaires?\n3. What do other people see in you?",
+              "• 练习下面三道题。每道题都要录下完整的七分钟，包括准备和演讲。如果可以，尽量用两分钟准备、五分钟演讲。试着减少准备时间，增加演讲时间。用课堂上练过的结构组织要点，把回答展开，并和听众建立联系。\n\n1. 结合我们在课堂上讨论的纽约地铁一名华人厨师遇袭身亡的事件，我们怎样才能让美国的地铁系统更安全？\n2. 在 AI 造就了更多百万富翁和亿万富翁的背景下，你怎么看财富不平等？\n3. 别人从你身上看到了什么？"
+            ],
+            "prepareFor": "Record preparation and speaking"
+          },
           "students": [
             {
               "name": "Arthur",
@@ -3470,12 +3477,26 @@
           "id": "2026-12-06-sun-1500",
           "date": "2026-12-06",
           "time": "15:00–16:30",
-          "classContent": [],
+          "classContent": [
+            "• Celia, Max, August, Eva, and James were in class. We returned to impromptu speaking and practiced with some of the ESTP questions we had used before."
+          ],
           "homework": null,
           "students": [
             {
               "name": "Celia",
               "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-06&student=celia"
+            },
+            {
+              "name": "August",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-06&student=august"
+            },
+            {
+              "name": "Eva",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-06&student=eva"
+            },
+            {
+              "name": "Max",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-06&student=max"
             }
           ]
         }
@@ -3952,7 +3973,14 @@
           "classContent": [
             "• We started by gathering students’ feedback and hearing about their competition experiences. We discussed how long they spoke, how their topic choices affected the challenge, and how confidence and preparation shaped their delivery. We also looked at how to make John’s delivery clearer and strengthen the solutions at the end of his speech.\n\n• We then talked about judging paradigms, focusing on four judge backgrounds: speech coaches, debate coaches, professors, and university students.\n\n• We also wanted students to think about what can vary from round to round. For example, Cynthia had the same judge three times in a row. Judge preferences and being grouped with very strong speakers can affect how a round goes. A student’s own timing, confidence, articulation, and speaking pace can also vary."
           ],
-          "homework": null,
+          "homework": {
+            "title": "Judging paradigms and audience impact · 评判偏好与听众影响",
+            "steps": [
+              "• Everyone should work on their own speech. Review the judging paradigms and think about how to make your speech connect more strongly with the audience or judges. Consider the impact of a speech you’ve already given. What could you add or change slightly to deepen its impact for a debate judge, a speech coach, a university professor, or a university student?\n\n• Cynthia and Sean can use the speeches they’ve already given as examples for this exercise.",
+              "• 每个人都要从自己的演讲出发。回顾不同评委的评判偏好，想一想怎样让演讲和听众或评委建立更强的联系。也可以想想自己已经讲过的演讲给听众带来了什么影响。面对辩论评委、演讲教练、大学教授或大学生，你会增加什么，或稍微调整哪些地方，让这篇演讲带来更深的影响？\n\n• Cynthia 和 Sean 可以用自己已经讲过的演讲作为这次练习的例子。"
+            ],
+            "prepareFor": "Review your own speech"
+          },
           "students": [
             {
               "name": "William",
@@ -4408,9 +4436,16 @@
           "date": "2026-12-08",
           "time": "15:30–17:30",
           "classContent": [
-            "• We went through students’ speeches and discussed ways to revise them. We looked at repetition in an opening, how to turn a personal story into a speech with a clear message, and how speaking pace and the competition format affect how much material can fit."
+            "• We went through students’ speeches and discussed ways to revise them. We looked at repetition in an opening, how to turn a personal story into a speech with a clear message, and how speaking pace and the competition format affect how much material can fit.\n\n• We also focused on judging paradigms and the different kinds of variance students can encounter in competition. We wanted them to have clearer expectations and a deeper understanding of what can happen when they compete."
           ],
-          "homework": null,
+          "homework": {
+            "title": "Judging paradigms and audience impact · 评判偏好与听众影响",
+            "steps": [
+              "• Everyone should work on their own speech. Review the judging paradigms and think about how to make your speech connect more strongly with the audience or judges. Consider the impact of a speech you’ve already given. What could you add or change slightly to deepen its impact for a debate judge, a speech coach, a university professor, or a university student?",
+              "• 每个人都要从自己的演讲出发。回顾不同评委的评判偏好，想一想怎样让演讲和听众或评委建立更强的联系。也可以想想自己已经讲过的演讲给听众带来了什么影响。面对辩论评委、演讲教练、大学教授或大学生，你会增加什么，或稍微调整哪些地方，让这篇演讲带来更深的影响？"
+            ],
+            "prepareFor": "Review your own speech"
+          },
           "students": [
             {
               "name": "Ethan Jia",
@@ -4814,9 +4849,16 @@
           "date": "2026-12-08",
           "time": "17:40–19:40",
           "classContent": [
-            "• We discussed variance in competition and judging paradigms. We focused on four types of judges: speech judges, debate judges, university professors, and university students.\n\n• We talked about how to adapt your content and delivery based on who is judging. If a judge seems to have limited English proficiency, you can simplify your language so they can follow your ideas. With debate judges, you can put a little less emphasis on presentation. With speech judges, you can bring out more emotion and emphasize the story.\n\n• We also discussed drama coaches as an example. If a drama coach is judging, you can lean more into exaggeration in your delivery."
+            "• We discussed variance in competition and judging paradigms. We focused on four types of judges: speech judges, debate judges, university professors, and university students.\n\n• We talked about how to adapt your content and delivery based on who is judging. If a judge seems to have limited English proficiency, you can simplify your language so they can follow your ideas. With debate judges, you can put a little less emphasis on presentation. With speech judges, you can bring out more emotion and emphasize the story.\n\n• We also discussed drama coaches as an example. If a drama coach is judging, you can lean more into exaggeration in your delivery.\n\n• Each student practiced speaking about how to better protect people on the subway after the fatal attack on a Chinese chef in the New York City subway. I shared an example of how I would organize and present the same topic so the students could compare it with how they had approached it."
           ],
-          "homework": null,
+          "homework": {
+            "title": "Personal growth speech and audience connection · 个人成长演讲与听众联系",
+            "steps": [
+              "• Review the judging paradigms and think about how to connect better with the judges or audience through your own speech. For this assignment, Jayden, Nelson, Lyon, and Sean should each prepare a simple, story-focused speech about one area of personal growth over the past year. Explain one way you changed.\n\n• Tell the story in a straightforward way without using the cause–effect–impact–solution structure. Imagine the judges are in their twenties or thirties. How can you share your growth so that adult listeners can connect with your experience?",
+              "• 回顾不同评委的评判偏好，想一想怎样通过自己的演讲与评委或听众建立更好的联系。这次请 Jayden、Nelson、Lyon 和 Sean 每人准备一篇简单、以故事为主的演讲，讲过去一年自己在哪一个方面有所成长，以及自己发生了哪一个变化。\n\n• 直接把故事讲清楚，这次不用“原因、结果、影响、解决方案”的结构。想象评委是二三十岁的成年人。你怎样分享自己的成长，才能让成年听众也和这段经历产生共鸣？"
+            ],
+            "prepareFor": "Prepare your personal growth speech"
+          },
           "students": [
             {
               "name": "Jayden",
@@ -4829,6 +4871,10 @@
             {
               "name": "Lyon",
               "feedbackUrl": "/fb/?class=tue-later&date=2026-12-08&student=lyon"
+            },
+            {
+              "name": "Sean",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-08&student=sean"
             }
           ]
         }
