@@ -17,9 +17,9 @@ import "@fontsource/manrope/700.css";
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta
       name="description"
-      content="View Coach Kai's general availability and contact him to confirm a suitable coaching time."
+      content="View Coach Kai's scheduled classes and events."
     />
-    <title>Coach Kai's Availability | SpeakKai</title>
+    <title>Coach Kai's Schedule | SpeakKai</title>
     <style is:global>
       :root {
         font-family:
@@ -345,13 +345,6 @@ import "@fontsource/manrope/700.css";
       .event-line.kind-reserved { border-left-color: #64748b; background: #f1f5f9; }
       .event-line.kind-reserved:has(.event-time), .legend-item.kind-reserved { color: #9a3412; }
       .event-line.kind-reserved:has(.event-time) { border-left-color: #c2410c; background: #ffedd5; }
-      .event-line.kind-free, .legend-item.kind-free { color: #166534; }
-      .event-line.kind-free {
-        border-left-color: #22c55e;
-        color: #12340e;
-        background: #b7ff3c;
-        box-shadow: inset 0 0 0 1px rgb(34 197 94 / 30%);
-      }
       .event-line.kind-special {
         border-left-color: #0284c7;
         color: #0c4a6e;
@@ -477,6 +470,22 @@ import "@fontsource/manrope/700.css";
       .status strong { display: block; margin-bottom: 8px; font-size: 18px; }
       .status span { color: #68736f; font-size: 14px; }
       [hidden] { display: none !important; }
+      .schedule-pin {
+        max-width: 420px; margin: clamp(30px, 9vh, 110px) auto; padding: 26px;
+        border: 1px solid #cbd6e7; border-radius: 16px; background: #fff; color: #17233d;
+        box-shadow: 0 10px 25px rgb(16 34 74 / 12%);
+      }
+      .schedule-pin h2 { margin: 0 0 12px; font-size: 24px; }
+      .schedule-pin label { display: block; margin: 0 0 8px; }
+      .schedule-pin input, .schedule-pin button {
+        display: block; width: 100%; min-height: 44px; padding: 8px 12px;
+        border: 1px solid #58749a; border-radius: 6px; font: inherit;
+      }
+      .schedule-pin button {
+        margin-top: 12px; border-color: #173d70; background: #173d70; color: #fff;
+        font-weight: 750; cursor: pointer;
+      }
+      .schedule-pin-error { margin: 10px 0 0; color: #a12626; }
 
       @media (max-width: 900px) {
         .calendar-layout { grid-template-columns: 1fr; }
@@ -558,17 +567,27 @@ import "@fontsource/manrope/700.css";
   <body>
     <SpatialSiteHeader current="schedule">
       <div slot="context" class="spatial-schedule-context">
-        <h1 id="schedule-title">Coach Kai's Availability</h1>
+        <h1 id="schedule-title">Coach Kai's Schedule</h1>
       </div>
-      <button slot="action" class="refresh-button" type="button" title="Refresh" aria-label="Refresh schedule">
+      <button slot="action" class="refresh-button" type="button" title="Refresh" aria-label="Refresh schedule" hidden>
         <RefreshCw size={17} stroke-width={2} aria-hidden="true" />
       </button>
     </SpatialSiteHeader>
 
-    <main>
-      <p style="margin:0 0 10px;color:#334155;font-size:13px;line-height:1.6">November 2026–January 2027 availability. Contact Coach Kai to confirm a time.</p>
+    <section class="schedule-pin" id="schedule-pin" aria-labelledby="schedule-pin-title">
+      <h2 id="schedule-pin-title">Coach Kai’s Schedule</h2>
+      <form id="schedule-pin-form">
+        <label for="schedule-pin-input">Schedule PIN / 访问密码</label>
+        <input id="schedule-pin-input" type="password" inputmode="numeric" maxlength="4" required aria-describedby="schedule-pin-error" />
+        <button type="submit">View schedule / 查看课程表</button>
+        <p class="schedule-pin-error" id="schedule-pin-error" role="alert"></p>
+      </form>
+      <noscript>Enable JavaScript to view the schedule.</noscript>
+    </section>
+
+    <main id="schedule-content" hidden>
+      <p style="margin:0 0 10px;color:#334155;font-size:13px;line-height:1.6">Scheduled classes and events · Shanghai time (UTC+8)</p>
       <div class="schedule-legend" aria-label="Schedule color legend">
-        <span class="legend-item kind-free"><i class="legend-swatch" aria-hidden="true"></i>Free</span>
         <span class="legend-item kind-group"><i class="legend-swatch" aria-hidden="true"></i>Class booked</span>
         <span class="legend-item kind-vip"><i class="legend-swatch" aria-hidden="true"></i>VIP 1-to-1 booked</span>
         <span class="legend-item kind-reserved"><i class="legend-swatch" aria-hidden="true"></i>Time booked</span>
@@ -593,8 +612,8 @@ import "@fontsource/manrope/700.css";
     <SiteFooter />
 
     <script>
-      import { publicBookingBlocks, scheduleDateKey } from "../lib/weeklySchedule";
-      import { calendarDisplayEventKind, sortScheduleEvents, publicBookingPresentation } from "../lib/schedulePresentation";
+      import { scheduleDateKey } from "../lib/weeklySchedule";
+      import { sortScheduleEvents, publicBookingPresentation } from "../lib/schedulePresentation";
 
       type Cell = { value?: string };
       type Sheet = {
@@ -639,17 +658,6 @@ import "@fontsource/manrope/700.css";
         return sheet.rows[row]?.cells?.[column]?.value?.trim() ?? "";
       }
 
-      function availabilityKind(value: string) {
-        if (/^Holiday$/i.test(value)) return "availability";
-        if (/^Unavailable$/i.test(value)) return "availability";
-        if (/^Limited availability$/i.test(value)) return "availability";
-        if (/^Online available$/i.test(value)) return "availability";
-        if (/^In-person: Malaysia only$/i.test(value)) return "travel";
-        if (/^Travel: Malaysia$/i.test(value)) return "travel";
-        const eventMatch = value.match(/^(?:[01]\d|2[0-3]):[0-5]\d(?:–(?:[01]\d|2[0-3]):[0-5]\d)? · (.+)$/);
-        return eventMatch ? calendarDisplayEventKind(eventMatch[1]) : "";
-      }
-
       function makePublicEvent(kind: string, timeText: string, titleText: string) {
         const event = document.createElement("span");
         event.className = `event-line kind-${kind}`;
@@ -672,9 +680,7 @@ import "@fontsource/manrope/700.css";
       function appendLines(
         cell: HTMLTableCellElement,
         value: string,
-        column: number,
         monthTitle: string,
-        dates: Map<string, string[]>,
       ) {
         const lines = value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
         const content = document.createElement("div");
@@ -695,11 +701,9 @@ import "@fontsource/manrope/700.css";
         content.append(date);
 
         const dayKey = scheduleDateKey(monthTitle, lines[0]);
-        const nextDate = dayKey === null ? null : new Date(dayKey + 'T12:00:00Z');
-        if (nextDate) nextDate.setUTCDate(nextDate.getUTCDate() + 1);
-        const nextLines = nextDate ? dates.get(nextDate.toISOString().slice(0,10)) : undefined;
-        for (const block of publicBookingBlocks(column, lines, monthTitle, nextLines)) {
-          content.append(makePublicEvent(block.kind, block.timeText, block.title));
+        // One-off website entry, until it appears in the synced source.
+        if (dayKey === "2026-12-13" && !lines.some((line) => /^20:00(?:–\d{2}:\d{2})? · .*?(?:sharing|分享)/i.test(line))) {
+          lines.push("20:00 · Sharing");
         }
 
         for (const line of lines.slice(1)) {
@@ -713,17 +717,6 @@ import "@fontsource/manrope/700.css";
           if (eventMatch) {
             const booking = publicBookingPresentation(eventMatch[2]);
             content.append(makePublicEvent(booking.kind, eventMatch[1], booking.title));
-            continue;
-          }
-
-          if (/^(?:Free|Available)$/i.test(line)) {
-            content.append(makePublicEvent("free", "", "Free"));
-          } else if (/^Online available$/i.test(line)) {
-            continue;
-          } else if (/^(?:Holiday|Unavailable)$/i.test(line)) {
-            content.append(makePublicEvent("reserved", "", "Unavailable"));
-          } else if (/^(?:Travel:|In-person:)/i.test(line)) {
-            content.append(makePublicEvent("travel", "", "Travel"));
           }
         }
         sortScheduleEvents(content);
@@ -749,7 +742,7 @@ import "@fontsource/manrope/700.css";
         imageWrap.append(qrImage);
         const guidance = document.createElement("p");
         guidance.className = "contact-guidance";
-        guidance.textContent = "Bright green times are available. Other displayed times are already booked. Contact Coach Kai to confirm an available coaching time.";
+        guidance.textContent = "This calendar shows scheduled classes and events. Contact Coach Kai to ask about a coaching time.";
         const contactLink = document.createElement("a");
         contactLink.className = "contact-confirm";
         contactLink.href = "/contact/";
@@ -758,7 +751,7 @@ import "@fontsource/manrope/700.css";
         return section;
       }
 
-      function renderSheet(sheet: Sheet, dates: Map<string, string[]>) {
+      function renderSheet(sheet: Sheet) {
         if (!tableShell || !notesRail || !monthHeading) return;
         tableShell.replaceChildren();
         notesRail.replaceChildren();
@@ -806,7 +799,7 @@ import "@fontsource/manrope/700.css";
             const td = document.createElement("td");
             td.style.cssText = "height:auto;padding:0;overflow:visible;border:1px solid #9eb0c8;vertical-align:top;background:#fff;font-size:9px;line-height:1.24";
             if (column === 0 || column === 6) td.classList.add("is-weekend");
-            appendLines(td, row.cells?.[column]?.value ?? "", column, sheet.title, dates);
+            appendLines(td, row.cells?.[column]?.value ?? "", sheet.title);
             tr.append(td);
           }
           tbody.append(tr);
@@ -826,7 +819,11 @@ import "@fontsource/manrope/700.css";
           updatedTime.textContent = "";
           return;
         }
-        const visibleSheets = data.sheets;
+        const visibleSheets = data.sheets
+          .map((sheet) => ({ sheet, date: scheduleDateKey(sheet.title, "1") }))
+          .filter((entry) => entry.date !== null && entry.date >= "2026-12-01")
+          .sort((a, b) => (a.date ?? "").localeCompare(b.date ?? ""))
+          .map((entry) => entry.sheet);
         if (data.status !== "ready" || visibleSheets.length === 0) {
           showStatus("时间表尚未发布", "Schedule setup is not complete");
           updatedTime.textContent = "等待首次同步 Waiting for first sync";
@@ -841,18 +838,6 @@ import "@fontsource/manrope/700.css";
           : "";
 
 
-        const dates = new Map<string, string[]>();
-        for (const listed of visibleSheets) {
-          const firstDay = listed.rows.findIndex((_, index) => /^Sunday$/i.test(cellValue(listed, index, 0)));
-          if (firstDay < 0) continue;
-          for (const row of listed.rows.slice(firstDay + 1)) {
-            for (const cell of row.cells?.slice(0, 7) ?? []) {
-              const lines = (cell.value ?? '').split(/\r?\n/).map(line => line.trim()).filter(Boolean);
-              const date = scheduleDateKey(listed.title, lines[0] ?? '');
-              if (date) dates.set(date, lines);
-            }
-          }
-        }
         tabsElement.replaceChildren();
         visibleSheets.forEach((sheet, index) => {
           const button = document.createElement("button");
@@ -865,28 +850,66 @@ import "@fontsource/manrope/700.css";
             tabsElement.querySelectorAll(".sheet-tab").forEach((tab) => {
               tab.setAttribute("aria-selected", String(tab === button));
             });
-            renderSheet(sheet, dates);
+            renderSheet(sheet);
           });
           tabsElement.append(button);
         });
 
         statusElement.hidden = true;
         scheduleElement.hidden = false;
-        renderSheet(visibleSheets[0], dates);
+        renderSheet(visibleSheets[0]);
       }
 
-      const scheduleDataUrl = "/data/schedule.json";
+      // This is a convenience screen only. GitHub Pages still serves the data publicly.
+      const gate = document.querySelector<HTMLElement>("#schedule-pin");
+      const gateForm = document.querySelector<HTMLFormElement>("#schedule-pin-form");
+      const gateInput = document.querySelector<HTMLInputElement>("#schedule-pin-input");
+      const gateError = document.querySelector<HTMLElement>("#schedule-pin-error");
+      const main = document.querySelector<HTMLElement>("#schedule-content");
+      const sessionKey = "speakkai-schedule-view-unlocked";
+      let unlocked = false;
 
-      fetch(scheduleDataUrl, { cache: "no-store" })
-        .then((response) => {
-          if (!response.ok) throw new Error("Schedule data is unavailable.");
-          return response.json() as Promise<ScheduleData>;
-        })
-        .then(renderSchedule)
-        .catch(() => {
-          showStatus("暂时无法载入时间表", "The schedule could not be loaded");
-          if (updatedTime) updatedTime.textContent = "";
-        });
+      function unlockSchedule() {
+        if (unlocked || !gate || !main) return;
+        unlocked = true;
+        gate.hidden = true;
+        main.hidden = false;
+        main.tabIndex = -1;
+        main.focus();
+        if (refreshButton) refreshButton.hidden = false;
+
+        fetch("/data/schedule.json", { cache: "no-store" })
+          .then((response) => {
+            if (!response.ok) throw new Error("Schedule data is unavailable.");
+            return response.json() as Promise<ScheduleData>;
+          })
+          .then(renderSchedule)
+          .catch(() => {
+            showStatus("暂时无法载入时间表", "The schedule could not be loaded");
+            if (updatedTime) updatedTime.textContent = "";
+          });
+      }
+
+      gateForm?.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!gateInput || !gateError) return;
+        if (gateInput.value.trim() !== "1234") {
+          gateInput.setAttribute("aria-invalid", "true");
+          gateError.textContent = "PIN incorrect. Please try again. / 密码错误，请重试。";
+          gateInput.select();
+          return;
+        }
+        gateInput.value = "";
+        try { sessionStorage.setItem(sessionKey, "yes"); } catch { /* browser storage may be blocked */ }
+        unlockSchedule();
+      });
+      gateInput?.addEventListener("input", () => {
+        gateInput.removeAttribute("aria-invalid");
+        if (gateError) gateError.textContent = "";
+      });
+      try {
+        if (sessionStorage.getItem(sessionKey) === "yes") unlockSchedule();
+      } catch { /* require the PIN if browser storage is blocked */ }
     </script>
   </body>
 </html>
