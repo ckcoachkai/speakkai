@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:36:18.120429+00:00",
+  "updatedAt": "2026-12-10T09:15:08.113020+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1587,6 +1587,31 @@
             "en": "Practice hand gestures in your speech\n\nChoose three or four gestures that fit your speech. The 20 gestures we covered are ideas to choose from, not a checklist.\n\nTry gestures for “I,” “me,” “we,” “us,” “our,” or “you.” Show the difference between “my heart” and “my mind,” or try a gesture for “all together,” “all of us,” or a number.\n\nRehearse the full speech aloud with your chosen gestures. Use them to make your ideas more vivid and your delivery look natural.",
             "zh": "在演讲中练习手势\n\n选三到四个适合自己演讲内容的手势。课堂上学习的 20 种手势是供大家参考的，不需要全部用上。\n\n可以为 “I”“me”（我）、“we”“us”“our”（我们、我们的）或 “you”（你、你们）加上手势。也可以试着用不同的动作区分 “my heart”（我的内心）和 “my mind”（我的想法），或用手势表达 “all together”（大家一起）、“all of us”（我们所有人）或数字。\n\n带着选好的手势，把整篇演讲大声练习一遍，让表达更生动，台上的动作也更自然。"
           }
+        },
+        {
+          "id": "thu-afternoon-2026-12-10",
+          "date": "2026-12-10",
+          "time": "15:30–17:30",
+          "status": "held",
+          "students": [
+            {
+              "id": "remy",
+              "name": "Remi",
+              "en": "Remi spoke first and finished in 2 minutes 30 seconds. The judges might have felt it was a little short. He knew his speech well, used hand gestures with some variety, and got through the whole speech quite smoothly. I could also see some confidence in his delivery.\n\nI think one reason the judges may have given him somewhat higher marks was that he connected his speech to the importance of time in a way younger students could relate to. A topic like this can make it easier for students in that age group to focus on personal growth.\n\nThe main things I’d like Remi to work on are pacing and rhythm. It still sounded a little like a memorized speech because his speed stayed fairly similar throughout. His pronunciation and articulation were a little unclear at times, and his facial expressions could be more expressive.\n\nHe still had about 20–30 seconds to spare, so he could afford to slow down. Once he is very familiar with the speech, I’d like him to slow down a little and vary his pace.\n\nDuring class, he kept handling the 3D-printed Christmas trees. I told him to stop three times and then took them away. I’d like him to put classroom items down when asked.",
+              "zh": "Remi 第一个上台，演讲用时 2 分 30 秒。评委可能会觉得稍微短了一点。他把演讲稿背得很熟，也用到了不同的手势，整篇讲下来相当流畅。我也能看出他在台上有一定的自信。\n\n我觉得，评委可能给他打了相对高一点的分数，其中一个原因是他谈到了时间的重要性，而且讲得让年龄较小的学生也容易产生共鸣。对这个年龄段的学生来说，这样的话题也比较容易围绕个人成长来展开。\n\n我最想让 Remi 练习的是语速和节奏。他讲起来还是有一点像在背稿，因为从头到尾的语速变化不太明显。有些地方的发音和咬字也还不够清楚，面部表情可以再丰富一些。\n\n他其实还有大约 20–30 秒，所以完全可以说慢一点。等他对演讲稿已经很熟悉时，我希望他放慢一点，并让语速更有变化。\n\n上课时，他一直在摆弄 3D 打印的圣诞树。我提醒了他三次，请他别再碰，最后把圣诞树收了起来。我希望他在被提醒时就把课堂物品放下。"
+            },
+            {
+              "id": "jarvis",
+              "name": "Jarvis",
+              "en": "Jarvis spoke for 2 minutes 30 seconds. He brought a lot of enthusiasm and energy to his speech, and he could have slowed down a little.\n\nHe had a big smile on his face for nearly the whole speech, so there was very little emotional change in his expression. I’d like him to vary his facial expressions and tone to match what he’s saying and use more vocal emphasis at key moments.\n\nA classmate used a wider range of gestures. Jarvis mostly repeated the same up-and-down hand movement. I think the judges would probably point out the limited vocal variety, the lack of change in facial expression, and the overuse of that one gesture.\n\nI think the content itself was probably fine. I’d still like to see the judges’ actual feedback to get a better idea of how it came across.\n\nDuring class, he kept handling the 3D-printed Christmas trees. I told him to stop three times and then took them away. I’d like him to put classroom items down when asked.",
+              "zh": "Jarvis 的演讲用时 2 分 30 秒。他讲得很有热情，也很有活力，语速还可以再放慢一点。\n\n他几乎从头到尾都面带灿烂的笑容，所以脸上的情绪变化很少。我希望他的表情和语气能随着演讲内容而变化，并在关键的地方用声音加以强调。\n\n有位同学的手势更有变化。Jarvis 则主要在反复做同一个上下挥手的动作。我觉得评委可能会指出，他的声音变化不够，面部表情缺少变化，而且同一个手势用得太多。\n\n我觉得内容本身应该还可以。我还是想看看评委的实际反馈，更准确地了解演讲内容给他们留下了什么印象。\n\n上课时，他一直在摆弄 3D 打印的圣诞树。我提醒了他三次，请他别再碰，最后把圣诞树收了起来。我希望他在被提醒时就把课堂物品放下。"
+            }
+          ],
+          "classContent": {
+            "en": "We reviewed students’ speech delivery. Remi spoke first, and Remi and Jarvis each spoke for 2 minutes 30 seconds. The feedback covered pacing and rhythm, clarity, vocal emphasis and variety, facial expressions, and how to vary hand gestures.",
+            "zh": "我们回顾了学生的演讲呈现。Remi 第一个上台，Remi 和 Jarvis 都讲了 2 分 30 秒。反馈涉及语速和节奏、表达清晰度、重音和声音变化、面部表情，以及如何让手势更有变化。"
+          },
+          "homework": null
         }
       ]
     },

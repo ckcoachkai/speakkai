@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T11:36:18.120429+00:00",
+  "updatedAt": "2026-12-10T09:01:14.666872+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1363,6 +1363,25 @@
             ],
             "prepareFor": "Your next full speech rehearsal."
           }
+        },
+        {
+          "id": "thu-afternoon-2026-12-10",
+          "date": "2026-12-10",
+          "time": "15:30–17:30",
+          "students": [
+            {
+              "name": "Remi",
+              "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-12-10&student=remy"
+            },
+            {
+              "name": "Jarvis",
+              "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-12-10&student=jarvis"
+            }
+          ],
+          "classContent": [
+            "We reviewed students’ speech delivery. Remi spoke first, and Remi and Jarvis each spoke for 2 minutes 30 seconds. The feedback covered pacing and rhythm, clarity, vocal emphasis and variety, facial expressions, and how to vary hand gestures."
+          ],
+          "homework": null
         }
       ]
     },
