@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T09:25:32.150923+00:00",
+  "updatedAt": "2026-12-11T08:06:49.702827+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2334,6 +2334,43 @@
             "en": "• Go to https://speakkai.com/esdp/. Answer three random speaking questions. In each answer, use hand gestures from the video or from our class practice. Record and send three videos, one for each answer.",
             "zh": "• 打开 https://speakkai.com/esdp/。随机回答三道口语题。每个回答都要用上视频里示范过的手势，或我们在课堂上练过的手势。每道题录一段视频，把三段视频发过来。"
           }
+        },
+        {
+          "id": "fri-afternoon-2026-12-11",
+          "date": "2026-12-11",
+          "time": "15:40–17:40",
+          "homework": null,
+          "status": "held",
+          "classContent": {
+            "en": "We practiced answering “How can we respect others?” We reviewed one way to organize an answer, Answer → Reason → Example → Message. Start with a specific answer, explain why, give an example, and finish with a message for the audience.",
+            "zh": "我们练习回答“我们可以怎样尊重他人？”这个问题，也复习了一种组织回答的方式，即“答案 → 理由 → 例子 → 想传达的信息”（Answer → Reason → Example → Message）。先给出具体的答案，再解释原因，接着举例，最后说出希望听众记住的信息。"
+          },
+          "students": [
+            {
+              "id": "wendy",
+              "name": "Wendy",
+              "en": "• When I asked, “How can we respect others?” Wendy talked a little about her own experience, but she didn’t give a direct answer to the question. She sounded unsure and paused a lot, so her response didn’t flow very smoothly. She got stuck and was silent for the last 20 seconds.\n\n• She didn’t use transition words such as “first,” “second,” or “finally.” I’d like her to start by saying how we can show respect, then use those words to organize her points and explain how her experience illustrates her answer.",
+              "zh": "• 当我问“我们可以怎样尊重他人？”时，Wendy 简单讲了一点自己的经历，但没有直接回答这个问题。她说起来有些犹豫，停顿很多，整个回答不太流畅。后来她卡住了，最后 20 秒一直没有继续说下去。\n\n• 她没有用到“first（首先）”“second（其次）”或“finally（最后）”这样的过渡词。我希望她先说清楚我们可以怎样表示尊重，再用这些词来组织要点，并解释自己的经历如何说明她的观点。"
+            },
+            {
+              "id": "evan",
+              "name": "Evan",
+              "en": "• Evan went next and spoke for about 1 minute 19 seconds. By the end, he still hadn’t really given us his answer. He spoke in general terms, so listeners were left wondering, “So what is your answer?” In a competition, that can affect how the judges understand the whole speech.\n\n• I reminded Evan of one of the structures we discussed at the beginning, Answer → Reason → Example → Message. Give us a specific answer first, then tell us why. Give us an example, and finish with the message you want everyone else to take away.",
+              "zh": "• 接下来是 Evan，他讲了大约 1 分 19 秒。一直到最后，他还是没有真正说出自己的答案。他讲得比较笼统，听众听完还是会想：“所以，你的答案到底是什么？”如果是在比赛中，这会影响评委对整篇演讲的理解。\n\n• 我提醒 Evan，刚开始我们讲过一种结构，叫作“答案 → 理由 → 例子 → 想传达的信息”（Answer → Reason → Example → Message）。先给出一个具体的答案，再告诉大家为什么。接着举一个例子，最后说清楚你希望其他人听完后记住什么。"
+            },
+            {
+              "id": "ray",
+              "name": "Ray",
+              "en": "• Ray was jumping around, waving his arms and speaking in a loud voice. He brought a lot of energy to his presentation, which was very good.\n\n• He used the full 1 minute 30 seconds and gave his answer to the question. He showed confidence, which is one of the most important things I want to see in a competition. Overall, I thought he did a very good job presenting his answer.",
+              "zh": "• Ray 一边跳动，一边挥动双臂，说话的声音也很响亮。整个演讲很有活力，这一点非常好。\n\n• 他用足了 1 分 30 秒，也给出了自己的答案。他表现得很自信，这是我在比赛中最希望看到的表现之一。整体来说，我觉得他这次回答问题时的呈现非常好。"
+            },
+            {
+              "id": "ethan",
+              "name": "Ethan Xu",
+              "en": "• Ethan spoke in a very loud voice. He used exaggeration well, spoke with confidence and was very expressive. He also made good use of transition words. His timing was very good at 1 minute 27 seconds.\n\n• Ethan, slow down a little so everyone can hear you more clearly. Speaking too fast can affect your articulation and make it harder for the audience to hear each word clearly.",
+              "zh": "• Ethan 的声音非常响亮，夸张的表现手法用得很好。他讲得很自信，也很有表现力，过渡词用得也很好。他讲了 1 分 27 秒，时间把握得非常好。\n\n• Ethan，语速再放慢一点，让大家能听得更清楚。说得太快会影响咬字，听众就不容易听清每一个词。"
+            }
+          ]
         }
       ]
     },

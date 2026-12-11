@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T09:25:32.150923+00:00",
+  "updatedAt": "2026-12-11T08:06:49.702827+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1947,6 +1947,33 @@
             ],
             "prepareFor": "Three recorded answers"
           }
+        },
+        {
+          "id": "fri-afternoon-2026-12-11",
+          "date": "2026-12-11",
+          "time": "15:40–17:40",
+          "homework": null,
+          "classContent": [
+            "We practiced answering “How can we respect others?” We reviewed one way to organize an answer, Answer → Reason → Example → Message. Start with a specific answer, explain why, give an example, and finish with a message for the audience."
+          ],
+          "students": [
+            {
+              "name": "Wendy",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-11&student=wendy"
+            },
+            {
+              "name": "Evan",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-11&student=evan"
+            },
+            {
+              "name": "Ray",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-11&student=ray"
+            },
+            {
+              "name": "Ethan Xu",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-11&student=ethan"
+            }
+          ]
         }
       ]
     },
