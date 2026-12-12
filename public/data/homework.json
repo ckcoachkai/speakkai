@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T09:02:27.752581+00:00",
+  "updatedAt": "2026-12-12T11:01:06.810929+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -1072,6 +1072,35 @@
             {
               "name": "Hugo",
               "feedbackUrl": "/fb/?class=sat-introductory&date=2026-11-28&student=hugo"
+            }
+          ]
+        },
+        {
+          "id": "sat-introductory-2026-12-12",
+          "date": "2026-12-12",
+          "time": "16:30–18:30",
+          "homework": {
+            "title": "Impromptu speaking worksheet",
+            "steps": [
+              "Complete the second worksheet."
+            ],
+            "prepareFor": "Impromptu speaking practice"
+          },
+          "classContent": [
+            "• We worked on a more detailed structure for organizing an impromptu speech with five minutes of preparation. We used two worksheets. The first worksheet had two prompts. “What makes someone a great teammate?” and “What does courage look like at school?”\n\n• We practiced opening with a hook, answering the question, defining the key idea, and telling a short story. Then we introduced the problem, included dialogue between two characters, and offered a solution. After the solution, we shared a message, explained why it matters, and closed with a reverse hook that connects back to the opening. Whenever possible, think of a short story to help illustrate your answer.\n\n• Content is only half of the preparation. Use about two and a half minutes to organize what you want to say and the other two and a half minutes to plan how you’ll deliver it. Think about how you’ll move your hands, how you’ll speak, and what else you want to add to the presentation.\n\n• Keep the competition time limit in mind. If you have only one minute and 30 seconds, make sure you can condense your answer. If the format gives you more time, you can speak for longer and develop your ideas."
+          ],
+          "students": [
+            {
+              "name": "Stacey",
+              "feedbackUrl": "/fb/?class=sat-introductory&date=2026-12-12&student=stacey"
+            },
+            {
+              "name": "Hugo",
+              "feedbackUrl": "/fb/?class=sat-introductory&date=2026-12-12&student=hugo"
+            },
+            {
+              "name": "Steven",
+              "feedbackUrl": "/fb/?class=sat-introductory&date=2026-12-12&student=steven"
             }
           ]
         }
