@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T11:04:07.594648+00:00",
+  "updatedAt": "2026-12-12T07:04:00.197093+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -361,6 +361,29 @@
             {
               "name": "Kenny",
               "feedbackUrl": "/fb/?class=sat-original-oratory&date=2026-12-05&student=kenny"
+            }
+          ]
+        },
+        {
+          "id": "sat-original-oratory-2026-12-12",
+          "date": "2026-12-12",
+          "time": "13:00–15:00",
+          "homework": null,
+          "classContent": [
+            "We reviewed original-oratory speeches and looked at how to connect with listeners through first-person storytelling and sensory detail, examples from the speaker’s own life, and a realistic action the audience can take after the speech."
+          ],
+          "students": [
+            {
+              "name": "Kenny",
+              "feedbackUrl": "/fb/?class=sat-original-oratory&date=2026-12-12&student=kenny"
+            },
+            {
+              "name": "Kailyn",
+              "feedbackUrl": "/fb/?class=sat-original-oratory&date=2026-12-12&student=kailyn"
+            },
+            {
+              "name": "Winston",
+              "feedbackUrl": "/fb/?class=sat-original-oratory&date=2026-12-12&student=winston"
             }
           ]
         }
