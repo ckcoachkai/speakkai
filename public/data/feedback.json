@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T07:04:00.197093+00:00",
+  "updatedAt": "2026-12-12T09:02:27.752581+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -848,6 +848,43 @@
               "name": "Ivy",
               "en": "• Ivy’s script was about 800 words. The run-through came in at five minutes, which surprised me. I’d like her to cut some parts so the speech has more room to breathe.\n\n• I’d also like her to rearrange the logic. Right now, the effects come before the causes, and the impact section sounds a little like the ending even though she still has solutions to discuss. Put the causes before the effects, then lead the audience from the impact into the solutions before closing.\n\n• Finally, I’d like Ivy to do more pop culture name-throwing by bringing in familiar references the audience will recognize.",
               "zh": "• Ivy 的演讲稿大约有 800 个英文单词。这次试讲用了五分钟，比我预想的快。我希望她删减一些内容，给演讲留出更多停顿和展开的空间。\n\n• 我也希望她重新调整逻辑顺序。现在是先讲结果，再讲原因。影响这一段听起来有点像已经到了结尾，但后面其实还有解决方案。可以先讲原因，再讲结果，然后从影响过渡到解决方案，最后再收尾。\n\n• 最后，我希望 Ivy 多用一点“抛出流行文化的名字”这个技巧，加入一些听众一听就能认出来的流行文化引用。"
+            }
+          ]
+        },
+        {
+          "id": "sat-foundations-2026-12-12",
+          "date": "2026-12-12",
+          "time": "15:00–16:30",
+          "homework": null,
+          "status": "held",
+          "classContent": {
+            "en": "Today we focused on making speeches more relatable and building a stronger connection with the audience, especially the judges. This was one of the points raised in the judges’ feedback. We looked at how realistic examples can help listeners connect what they hear to situations they recognize.",
+            "zh": "今天我们重点练习如何让演讲更容易引起共鸣，并加强与听众的联系，尤其是与评委的联系。这是评委反馈中提到的一点。我们讨论了如何用贴近现实的例子，让听众把演讲内容和自己熟悉的情境联系起来。"
+          },
+          "students": [
+            {
+              "id": "ivy",
+              "name": "Ivy",
+              "en": "• Ivy memorized almost all of her speech very quickly. A few parts are still coming together, but overall her recall was very good.",
+              "zh": "• Ivy 很快就背下了几乎整篇演讲。还有少数地方需要再熟悉一下，但整体记得很好。"
+            },
+            {
+              "id": "neil",
+              "name": "Neil",
+              "en": "• Neil spoke second. I thought his speech flowed a bit better than before, and his pacing, articulation, and clarity were all much better.\n\n• The main thing still missing is emotion. I’d like him to work on the rhythm of his delivery and on his facial expressions so the audience can feel the emotion behind what he’s saying.\n\n• It would probably help to record an audio version for him to listen to and practice with. There’s still quite a bit he can improve in his overall presentation.",
+              "zh": "• Neil 是第二个发言的。我觉得他的演讲比之前流畅了一点，语速把握、咬字和表达清晰度也都比之前好了很多。\n\n• 现在最欠缺的还是情感。我希望他再练练说话的节奏和面部表情，让听众能感受到他话语里的情绪。\n\n• 给他录一段音频，让他听着练习，可能会有帮助。他的整体呈现还有不少可以提升的地方。"
+            },
+            {
+              "id": "kyle",
+              "name": "Kyle",
+              "en": "• Kyle gave his speech impromptu again, and I could tell from the overall structure. I’d like him to work on organizing his ideas so the audience can follow how one point leads to the next.\n\n• If he uses this version in competition, I think judges will point out the lack of specific details and depth. He needs to develop his points further by adding concrete details and explaining why each point matters.",
+              "zh": "• Kyle 这次又是即兴讲的，从演讲的整体结构能听出来。我希望他再梳理一下自己的思路，让听众听得出一个要点是怎么过渡到下一个要点的。\n\n• 如果他用这个版本去参赛，我觉得评委会指出内容缺少具体细节和深度。他需要多展开一些，加上具体细节，并解释每个要点为什么重要。"
+            },
+            {
+              "id": "william",
+              "name": "William",
+              "en": "• I liked William’s presentation more this week because it was easier to listen to. I thought he articulated his words more clearly, used fewer “ums” and “ahs,” and spoke a bit louder. Overall, I could hear an improvement in his delivery.",
+              "zh": "• 我更喜欢 William 这周的演讲呈现，因为听起来更轻松、更容易听清。我觉得他的咬字更清楚了，“嗯”“啊”之类的填充词也少了，声音还比之前大了一点。整体来说，我能听出他在表达上有进步。"
             }
           ]
         }

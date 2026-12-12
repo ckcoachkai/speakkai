@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T07:04:00.197093+00:00",
+  "updatedAt": "2026-12-12T09:02:27.752581+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -724,6 +724,33 @@
             {
               "name": "Ivy",
               "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-05&student=ivy"
+            }
+          ]
+        },
+        {
+          "id": "sat-foundations-2026-12-12",
+          "date": "2026-12-12",
+          "time": "15:00–16:30",
+          "homework": null,
+          "classContent": [
+            "Today we focused on making speeches more relatable and building a stronger connection with the audience, especially the judges. This was one of the points raised in the judges’ feedback. We looked at how realistic examples can help listeners connect what they hear to situations they recognize."
+          ],
+          "students": [
+            {
+              "name": "Ivy",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-12&student=ivy"
+            },
+            {
+              "name": "Neil",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-12&student=neil"
+            },
+            {
+              "name": "Kyle",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-12&student=kyle"
+            },
+            {
+              "name": "William",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-12&student=william"
             }
           ]
         }
