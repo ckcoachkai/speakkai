@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T11:01:06.810929+00:00",
+  "updatedAt": "2026-12-13T07:00:28.956064+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3402,6 +3402,46 @@
               "name": "Ethan",
               "en": "• Ethan can speak for longer when the topic really interests him. On other topics, some of his answers were a bit short, and I felt he sometimes wasn’t sure how to keep going. I’d like him to work on how to expand his answers, especially when the topic is less familiar or less interesting to him.",
               "zh": "• 遇到特别感兴趣的题目时，Ethan 能讲得更久。换成其他题目，他有些回答就偏短，我觉得他有时不知道怎样继续展开。我希望他练习把答案说得更充分，尤其是遇到不太熟悉或不那么感兴趣的题目时。"
+            }
+          ]
+        },
+        {
+          "id": "sun-1130-2026-12-13",
+          "date": "2026-12-13",
+          "time": "11:30–13:00",
+          "homework": {
+            "en": "• Berlingo and Yiyi should practice at least five questions per day from ESDP 2026 at https://speakkai.com/esdp2026/.\n• Ethan and Charles should aim for at least five questions over the week. Take five minutes to prepare each answer, then record a separate video for each response.\n• Everyone should complete both worksheets on the more advanced structures for answering impromptu questions. Use the structures to practice organizing and polishing your ideas during the five minutes of preparation.",
+            "zh": "• Berlingo 和 Yiyi 每天至少练习五道 ESDP 2026 的题目，练习页面是 https://speakkai.com/esdp2026/。\n• Ethan 和 Charles 这周争取至少练习五道题。每道题先用五分钟准备，再单独录一段视频回答。\n• 所有人都要完成两张关于进阶即兴答题结构的练习单。用这些结构来练习怎样在五分钟的准备时间内理顺思路、打磨表达。"
+          },
+          "status": "held",
+          "classContent": {
+            "en": "• During the first hour, we worked with Berlingo on more advanced structures for answering impromptu questions. The goal is to make better use of the full five minutes of preparation. Students sometimes feel they can start speaking right away. Once they start, though, it can become clear that they haven’t fully organized or polished their ideas. The two worksheets give everyone a structure to work through before they speak.",
+            "zh": "• 第一小时，我们和 Berlingo 一起练习了用更进阶的结构回答即兴问题。目标是把完整的五分钟准备时间用得更充分。有些同学觉得不用准备五分钟，可以马上开口。但真正开始说的时候，就会发现自己的思路还没有完全理顺，表达也还没有打磨好。这两张练习单给大家提供了一个结构，帮助大家在开口前整理好想说的内容。"
+          },
+          "students": [
+            {
+              "name": "Berlingo",
+              "id": "berlingo",
+              "en": "• Berlingo showed a good understanding of the questions we practiced, and he spoke for one minute and 30 seconds, which was good.\n\n• I’d still like him to pay attention to his body language. It isn’t always where it needs to be, and that can make his presentation a bit weaker. I’m also concerned that he may not understand some of the questions, so that’s something to watch as he practices.",
+              "zh": "• Berlingo 对我们练习的题目理解得很好，讲了一分三十秒，这一点做得不错。\n\n• 我还是希望他注意一下自己的肢体语言。他有时用得不太到位，这可能会让他的呈现稍弱一些。我也担心他有时可能会听不懂某些题目，所以练习时可以多留意这一点。"
+            },
+            {
+              "name": "Yiyi",
+              "id": "yiyi",
+              "en": "• My main concern is what happens when Yiyi gets a difficult question she may not understand. I’m worried she might stop herself from continuing. I’d like her to practice working through those harder questions and keeping her answer going.",
+              "zh": "• 我主要担心的是，当 Yiyi 遇到可能听不懂的难题时，她可能会停下来，没有继续说。我希望她多练习怎么应对这类难题，并把自己的回答继续讲下去。"
+            },
+            {
+              "name": "Charles",
+              "id": "charles",
+              "en": "• I’d like Charles to work on developing his answers so he can speak for longer.",
+              "zh": "• 我希望 Charles 多练习把自己的回答展开，这样就能讲得更久一些。"
+            },
+            {
+              "name": "Ethan",
+              "id": "ethan",
+              "en": "• I’d like Ethan to work on speaking for longer and staying within the same space while he speaks.",
+              "zh": "• 我希望 Ethan 练习把回答讲得更长一些，同时在讲话时保持在同一区域内。"
             }
           ]
         }

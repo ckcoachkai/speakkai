@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T11:01:06.810929+00:00",
+  "updatedAt": "2026-12-13T07:00:28.956064+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2819,6 +2819,41 @@
             {
               "name": "Ethan",
               "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-06&student=ethan"
+            }
+          ]
+        },
+        {
+          "id": "sun-1130-2026-12-13",
+          "date": "2026-12-13",
+          "time": "11:30–13:00",
+          "homework": {
+            "title": "Impromptu speaking questions and worksheets",
+            "steps": [
+              "• Berlingo and Yiyi should practice at least five questions per day from ESDP 2026 at https://speakkai.com/esdp2026/.",
+              "• Ethan and Charles should aim for at least five questions over the week. Take five minutes to prepare each answer, then record a separate video for each response.",
+              "• Everyone should complete both worksheets on the more advanced structures for answering impromptu questions. Use the structures to practice organizing and polishing your ideas during the five minutes of preparation."
+            ],
+            "prepareFor": "Impromptu speaking practice"
+          },
+          "classContent": [
+            "• During the first hour, we worked with Berlingo on more advanced structures for answering impromptu questions. The goal is to make better use of the full five minutes of preparation. Students sometimes feel they can start speaking right away. Once they start, though, it can become clear that they haven’t fully organized or polished their ideas. The two worksheets give everyone a structure to work through before they speak."
+          ],
+          "students": [
+            {
+              "name": "Berlingo",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-13&student=berlingo"
+            },
+            {
+              "name": "Yiyi",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-13&student=yiyi"
+            },
+            {
+              "name": "Charles",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-13&student=charles"
+            },
+            {
+              "name": "Ethan",
+              "feedbackUrl": "/fb/?class=sun-1130&date=2026-12-13&student=ethan"
             }
           ]
         }
