@@ -1,0 +1,142 @@
+{
+  "strategies": {
+    "story": {
+      "en": "What does it mean to you? Tell a story. Share the lesson.",
+      "zh": "你怎么理解？讲个自己的故事，再说说你学到了什么。"
+    },
+    "time": {
+      "en": "What was it like before? What about now? What might come next?",
+      "zh": "以前是什么样？现在呢？以后可能会怎样？"
+    },
+    "solve": {
+      "en": "Spot a problem. Why did it happen? How could you fix it?",
+      "zh": "找出一个难题。它是怎么来的？你会怎么解决？"
+    },
+    "opinion": {
+      "en": "Say what you think. Give a reason and an example.",
+      "zh": "说出你的看法，给出理由，再举个例子。"
+    },
+    "impact": {
+      "en": "What started it? What happened? Who felt it? What could help?",
+      "zh": "事情怎么开始的？后来怎样？影响了谁？有什么办法？"
+    },
+    "change": {
+      "en": "What did you think at first? What changed your mind?",
+      "zh": "一开始你怎么想？什么事让你有了新的看法？"
+    },
+    "symbol": {
+      "en": "Picture the words. What else could they mean? Try a real example.",
+      "zh": "先想象字面上的画面。还可能指什么？举个生活中的例子。"
+    },
+    "community": {
+      "en": "Start with your story. Who else feels this? What can we learn?",
+      "zh": "先讲你的经历。谁也有这种感受？大家能从中学到什么？"
+    },
+    "debate": {
+      "en": "When is it true? When might it be wrong? Give your view.",
+      "zh": "什么时候说得对？什么时候不一定对？说说你的看法。"
+    },
+    "compare": {
+      "en": "Try two points of view. How do they differ? What do you think?",
+      "zh": "换两个角度来看。想法有什么不同？你怎么看？"
+    },
+    "imagine": {
+      "en": "Imagine a new situation. What happens next? What does it show?",
+      "zh": "想象一种新情况。接下来会怎样？这说明了什么？"
+    },
+    "mistake": {
+      "en": "What went wrong? What did you notice? What would you try next?",
+      "zh": "哪里出了错？你发现了什么？下次你会怎么做？"
+    }
+  },
+  "subcategories": {
+    "emotions": {
+      "en": "Emotions and feelings",
+      "zh": "情绪与感受"
+    },
+    "character": {
+      "en": "Personality and character",
+      "zh": "性格与特质"
+    },
+    "values": {
+      "en": "Values and virtues",
+      "zh": "价值观与美德"
+    },
+    "abstract": {
+      "en": "Abstract ideas",
+      "zh": "抽象概念"
+    },
+    "friendship": {
+      "en": "Friendship and relationships",
+      "zh": "友情与人际关系"
+    },
+    "growth": {
+      "en": "Growth, learning and setbacks",
+      "zh": "成长、学习与挫折"
+    },
+    "social": {
+      "en": "Social habits and expectations",
+      "zh": "交往习惯与期待"
+    },
+    "objects": {
+      "en": "Everyday objects",
+      "zh": "日常物品"
+    },
+    "english": {
+      "en": "English idioms and expressions",
+      "zh": "英语习语与表达"
+    },
+    "chengyu": {
+      "en": "Chinese idioms in English",
+      "zh": "成语英译"
+    },
+    "vocabulary": {
+      "en": "Challenging words",
+      "zh": "挑战词汇"
+    },
+    "contrasts": {
+      "en": "Contrasts and short phrases",
+      "zh": "对比与短语"
+    },
+    "wisdom": {
+      "en": "Chinese sayings and philosophy",
+      "zh": "中国哲理与谚语"
+    },
+    "idiomstories": {
+      "en": "Chinese idiom stories",
+      "zh": "成语典故"
+    },
+    "proverbs": {
+      "en": "English proverbs",
+      "zh": "英语谚语"
+    },
+    "books": {
+      "en": "Children’s books and fables",
+      "zh": "儿童文学与寓言"
+    },
+    "animation": {
+      "en": "Animation and cartoons",
+      "zh": "动画电影与卡通"
+    },
+    "history": {
+      "en": "Historical and literary quotations",
+      "zh": "历史与文学名言"
+    },
+    "metaphors": {
+      "en": "Metaphors and analogies",
+      "zh": "比喻与类比"
+    },
+    "paradox": {
+      "en": "Surprising statements",
+      "zh": "引人思考的话"
+    },
+    "ethics": {
+      "en": "Philosophy and ethics",
+      "zh": "哲学与道德"
+    },
+    "original": {
+      "en": "Original competition analogies",
+      "zh": "原创赛题类比"
+    }
+  }
+}

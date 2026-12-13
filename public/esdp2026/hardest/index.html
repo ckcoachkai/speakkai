@@ -7,7 +7,7 @@
 <title>SpeakKai · Impromptu Practice</title>
 <meta name="robots" content="noindex,nofollow,noarchive">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='14' fill='%23da182b'/%3E%3Cpath stroke='white' stroke-width='4' stroke-linecap='round' d='M10 17v6m7-12v18m7-15v12m7-8v4'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/esdp2026/practice.css?v=a4d0852543">
+<link rel="stylesheet" href="/esdp2026/practice.css?v=d56a9e260c56">
 </head>
 <body data-view="ready">
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
@@ -31,17 +31,24 @@
 <g id="i-down"><path d="m6 9 6 6 6-6"/></g>
 <g id="i-x"><path d="m6 6 12 12M6 18 18 6"/></g>
 <g id="i-signal"><path d="M3 10v4m4.5-8v12M12 3v18m4.5-15v12M21 10v4"/></g>
+<g id="i-words"><path d="M2.5 18 7.6 5h1l5.2 13M4.5 13h7.3m9.7 1.1a3.7 3.7 0 1 0 0 1m0-4.2V18"/></g>
+<g id="i-quotes"><path fill="currentColor" stroke="none" d="M3 5h8v7c0 4-2 6.5-6.9 7.7l-.9-2.8c2.8-.9 4-2.1 4-4.1H3zm10 0h8v7c0 4-2 6.5-6.9 7.7l-.9-2.8c2.8-.9 4-2.1 4-4.1H13z"/></g>
+<g id="i-options"><path d="M3 7h4m5 0h9M3 17h10m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></g>
+<g id="i-bookmark"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/></g>
+<g id="i-flag"><path d="M5 21V4c5-5 9 4 15 0v10c-6 4-10-5-15 0"/></g>
+<g id="i-check"><path d="m4 12 5 5L20 6"/></g>
 </defs></svg>
 <div id="app">
 <header>
   <div id="languages" role="group" aria-label="Language / 语言">
-    <button data-lang="en">English</button><button data-lang="bi">Bilingual 双语</button><button data-lang="zh">Chinese</button>
+    <button data-lang="en">English</button><button data-lang="bi">Bilingual 双语</button><button data-lang="zh">Chinese 中文</button>
   </div>
   <div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M23 2C9 2 2 10 2 22c0 7 3 12 9 16l-1 7c0 2 1 2 3 1l9-5h3c14 0 21-8 21-20C46 10 38 2 23 2Z"/><path stroke="white" stroke-width="3.8" stroke-linecap="round" d="M12 19v6m8-12v18m8-15v12m8-9v6"/></svg><span>Speak<b>Kai</b></span></div>
-  <div class="tools">
+  <div class="tools" hidden>
     <button id="homeLink" class="icon" title="Choose a set"><i data-icon="home"></i></button>
     <button id="browse" title="Choose a question (Q)" aria-haspopup="dialog"><i data-icon="stack"></i><span id="deckName">Packet</span><span id="count"></span><i data-icon="down"></i></button>
     <button id="more"><span>+50</span><i data-icon="arrow"></i><span role="tooltip" id="moreTip">Additional 50 questions</span></button>
+    <button id="options" aria-haspopup="dialog" aria-controls="settings" aria-expanded="false"><i data-icon="options"></i><span>Options</span></button>
     <button id="sound" class="icon"></button>
     <button id="screen" class="icon"></button>
   </div>
@@ -53,15 +60,22 @@
     <div class="paths">
       <a id="allLink"><i data-icon="stack"></i><strong></strong><span></span><i data-icon="arrow"></i></a>
       <a id="hardLink"><i data-icon="star"></i><strong></strong><span></span><i data-icon="arrow"></i></a>
+      <a id="wordsLink"><i data-icon="words"></i><strong></strong><span></span><i data-icon="arrow"></i></a>
+      <a id="quotesLink"><i data-icon="quotes"></i><strong></strong><span></span><i data-icon="arrow"></i></a>
     </div>
     <div id="pickTimes"></div>
   </section>
-  <section id="welcome" class="hero">
+  <section id="loading" hidden aria-live="polite">
+    <p id="loadingStatus"></p>
+    <button class="primary" id="retry" hidden></button>
+  </section>
+  <section id="welcome" class="hero" hidden>
     <div class="intro">
       <div class="eyebrow"><span class="dash"></span><span id="modeTitle">Impromptu practice</span></div>
       <h1 id="heroTitle"></h1>
       <p id="heroDesc" hidden></p>
       <div id="lengths"><span><i data-icon="pencil"></i><b>5:00</b><span id="prepLabel"></span></span><i data-icon="arrow"></i><span><i data-icon="mic"></i><b>1:30</b><span id="speakLabel"></span></span></div>
+      <div id="welcomeProgress" class="counts"></div>
       <div class="hero-actions"><button id="start" class="primary"><i data-icon="play"></i><span>Start</span></button><button class="plain" id="welcomeSkip">Skip<i data-icon="skip"></i></button></div>
     </div>
     <div id="art" aria-hidden="true"><svg viewBox="0 0 560 520" xmlns="http://www.w3.org/2000/svg">
@@ -124,12 +138,20 @@
   </section>
   <section id="practice" hidden>
     <div class="copy">
-      <div class="topicline"><div class="eyebrow"><span class="dash"></span><span id="source"></span></div>
-      <button id="showHelp" aria-controls="help" aria-expanded="false" title="Show or hide hint (H)"><i data-icon="bulb"></i><span>Hint</span></button></div>
+      <div class="topicline"><div class="eyebrow"><span class="dash"></span><span id="source"></span><span id="topicLevel" hidden></span><span id="adapted" hidden></span></div>
+      <div class="topic-actions">
+        <button id="showHelp" aria-controls="tips help" aria-expanded="false" title="Show or hide hint (H)"><i data-icon="bulb"></i><span>Hint</span></button>
+        <button id="bookmark" class="icon" aria-pressed="false"><i data-icon="bookmark"></i></button>
+        <button id="misunderstood" class="icon" aria-pressed="false"><i data-icon="flag"></i></button>
+      </div></div>
       <h1 id="question"></h1>
-      <div id="tips">
-        <h2><i data-icon="bulb"></i><span id="planLabel">Plan your speech</span></h2>
-        <ol id="steps"><li></li><li></li><li></li></ol>
+      <div id="tips" hidden>
+        <h2><i data-icon="bulb"></i><span id="planLabel">Strategy Hint</span></h2>
+        <div class="reader">
+          <ol id="steps" tabindex="0"><li></li><li></li><li></li></ol>
+          <button id="readSteps" class="read-next" hidden><i data-icon="down"></i></button>
+        </div>
+        <button id="explain" aria-controls="help" aria-expanded="false"><span>Full Explanation</span><i data-icon="arrow"></i></button>
       </div>
     </div>
     <div id="timerBlock">
@@ -145,17 +167,22 @@
         </div>
       </div>
       <div id="hint"></div>
+      <div id="roundProgress" class="counts"></div>
     </div>
-    <aside id="help" hidden>
-      <h2><mark>中文意思</mark></h2>
-      <p id="meaning" lang="zh-Hans"></p>
-      <h2 id="ideaTitle">Three ways to answer</h2>
-      <ol id="ideas"><li></li><li></li><li></li></ol>
+    <aside id="help" aria-labelledby="explainTitle" hidden>
+      <div class="explain-head">
+        <h2 id="explainTitle"></h2>
+        <button id="backHint"><i data-icon="bulb"></i><span></span></button>
+      </div>
+      <div class="reader">
+        <div id="detail" tabindex="0" aria-live="polite"></div>
+        <button id="readDetail" class="read-next" hidden><i data-icon="down"></i></button>
+      </div>
     </aside>
   </section>
 </main>
 <footer>
-  <div id="keys"><span><kbd>Space</kbd> Start / pause</span><span><kbd>R</kbd> Reset</span><span><kbd>S</kbd> Skip</span><span><kbd>F</kbd> Full screen</span></div>
+  <div id="keys" hidden><span><kbd>Space</kbd> Start / pause</span><span><kbd>R</kbd> Reset</span><span><kbd>S</kbd> Skip</span><span><kbd>F</kbd> Full screen</span></div>
   <div id="controls" hidden>
     <button id="reset" class="secondary" title="Reset this question (R)"><i data-icon="reset"></i><span>Reset</span></button>
     <button id="pause" class="primary" title="Start or pause (Space)"><i data-icon="pause"></i><span>Pause</span></button>
@@ -173,8 +200,56 @@
     <p id="guide"></p>
   </div>
 </dialog>
+<dialog id="settings" aria-labelledby="settingsTitle">
+  <div class="drawer">
+    <div class="heading"><h2 id="settingsTitle"></h2><button id="closeSettings" class="icon"><i data-icon="x"></i></button></div>
+    <div id="settingsBody">
+      <section class="session">
+        <h3 id="sessionTitle"></h3>
+        <div class="meter"><span id="doneBar"></span><span id="skipBar"></span></div>
+        <p class="counts" id="settingsProgress"></p>
+        <button id="returnMain" hidden><i data-icon="arrow"></i><span></span></button>
+      </section>
+      <section id="reviews">
+        <h3 id="reviewLabel"></h3>
+        <button data-review="bookmarks"><i data-icon="bookmark"></i><span></span><b></b></button>
+        <button data-review="skipped"><i data-icon="skip"></i><span></span><b></b></button>
+        <button data-review="misunderstood"><i data-icon="flag"></i><span></span><b></b></button>
+      </section>
+      <div id="mainOptions">
+        <fieldset class="choices">
+          <legend id="orderLabel"></legend>
+          <div id="order">
+            <button data-order="sequential"></button>
+            <button data-order="shuffle"></button>
+          </div>
+        </fieldset>
+        <div id="filters" hidden>
+          <fieldset class="choices">
+            <legend id="levelLabel"></legend>
+            <div id="levels"></div>
+          </fieldset>
+          <fieldset class="choices">
+            <legend id="subLabel"></legend>
+            <div id="subcategories"></div>
+          </fieldset>
+        </div>
+      </div>
+      <button id="restart"><i data-icon="reset"></i><span></span></button>
+      <div id="confirmRestart" hidden>
+        <p id="confirmText"></p>
+        <button id="cancelRestart"></button>
+        <button id="doRestart"></button>
+      </div>
+    </div>
+    <div class="apply-row">
+      <p id="matches" role="status"></p>
+      <button id="apply" class="primary"></button>
+    </div>
+  </div>
+</dialog>
 <div id="announce" class="sr" role="status"></div>
-<div id="toast" hidden></div>
-<script src="/esdp2026/practice.js?v=a4d0852543"></script>
+<div id="toast" role="status" hidden></div>
+<script src="/esdp2026/practice.js?v=7321aa914db6"></script>
 </body>
 </html>
