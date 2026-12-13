@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T08:59:22.405041+00:00",
+  "updatedAt": "2026-12-13T11:07:19.836831+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3690,9 +3690,16 @@
           "id": "sun-1500-2026-12-13",
           "date": "2026-12-13",
           "time": "15:00–16:30",
-          "homework": null,
+          "homework": {
+            "title": "Why is free time important in our lives?",
+            "steps": [
+              "• Prepare one short speech answering “Why is free time important in our lives?”",
+              "• Think about how you could connect that speech to each of the four audiences. For university students, what example would feel relevant to their lives? For university professors, which idea could you explain more deeply or support with evidence? For speech judges, what story or delivery choice would help them feel why free time matters? For debate judges, how could you make your reasoning clearer and show the impact of having too little free time?"
+            ],
+            "prepareFor": "Audience connection and judging paradigms"
+          },
           "classContent": [
-            "• We practiced impromptu speaking. The feedback focused on supporting points with specific details and examples, explaining their impact, and giving the audience a message to take away."
+            "• We practiced impromptu speaking. The feedback focused on supporting points with specific details and examples, explaining their impact, and giving the audience a message to take away.\n\n• We also discussed judging paradigms. Different judges may weigh the same areas differently. In content, they may look at the substance of the story, logic, impact, relevance, and storyline. In delivery, they may look at presentation, presence, emphasis, hand gestures, facial expressions, and body language. They may also consider English ability, vocabulary, complexity, evidence, appearance, and overall polish.\n\n• A speech coach or speech judge may put presentation, presence, audience connection, and storyline first. They may also notice emphasis, gestures, facial expressions, body language, and whether the speech has a clear impact and emotional effect. Complexity and evidence may be lower priorities unless the round strongly values them.\n\n• A debate coach or debate judge may put logic, relevance, impact, and evidence first. They may also look for clear reasoning, an organized flow of arguments, and precise language. Appearance and performance flair may matter less.\n\n• A university professor may put logic, complexity, evidence, and strong vocabulary first. They may also notice relevance, depth, command of English, and how well the content is developed. Big gestures or flashy delivery may matter less.\n\n• A university student may put relatability, audience connection, storyline, and presentation first. They may also notice energy, clarity, impact, an authentic voice, and vocabulary that’s easy to understand. Heavy complexity may matter less if it makes the speech harder to stay engaged with.\n\n• The key idea is to adapt your content, delivery, and language to the person who is likely to judge you."
           ],
           "students": [
             {

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T08:59:22.405041+00:00",
+  "updatedAt": "2026-12-13T11:07:19.836831+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4467,11 +4467,14 @@
           "id": "sun-1500-2026-12-13",
           "date": "2026-12-13",
           "time": "15:00–16:30",
-          "homework": null,
+          "homework": {
+            "en": "• Prepare one short speech answering “Why is free time important in our lives?”\n• Think about how you could connect that speech to each of the four audiences. For university students, what example would feel relevant to their lives? For university professors, which idea could you explain more deeply or support with evidence? For speech judges, what story or delivery choice would help them feel why free time matters? For debate judges, how could you make your reasoning clearer and show the impact of having too little free time?",
+            "zh": "• 准备一段简短的演讲，回答“为什么空闲时间对我们的生活很重要？”\n• 想一想怎样让同一段演讲分别与四类听众建立联系。面对大学生，哪个例子会让他们觉得和自己的生活有关？面对大学教授，哪个观点可以解释得更深入，或者用证据来支持？面对演讲评委，什么样的故事或呈现方式能让他们感受到空闲时间的重要性？面对辩论评委，怎样把推理讲得更清楚，并说明空闲时间太少会有什么影响？"
+          },
           "status": "held",
           "classContent": {
-            "en": "• We practiced impromptu speaking. The feedback focused on supporting points with specific details and examples, explaining their impact, and giving the audience a message to take away.",
-            "zh": "• 我们练习了即兴演讲。点评的重点是用具体细节和例子支持自己的观点，说明这些观点的影响，并在结尾给听众留下一个明确的信息。"
+            "en": "• We practiced impromptu speaking. The feedback focused on supporting points with specific details and examples, explaining their impact, and giving the audience a message to take away.\n\n• We also discussed judging paradigms. Different judges may weigh the same areas differently. In content, they may look at the substance of the story, logic, impact, relevance, and storyline. In delivery, they may look at presentation, presence, emphasis, hand gestures, facial expressions, and body language. They may also consider English ability, vocabulary, complexity, evidence, appearance, and overall polish.\n\n• A speech coach or speech judge may put presentation, presence, audience connection, and storyline first. They may also notice emphasis, gestures, facial expressions, body language, and whether the speech has a clear impact and emotional effect. Complexity and evidence may be lower priorities unless the round strongly values them.\n\n• A debate coach or debate judge may put logic, relevance, impact, and evidence first. They may also look for clear reasoning, an organized flow of arguments, and precise language. Appearance and performance flair may matter less.\n\n• A university professor may put logic, complexity, evidence, and strong vocabulary first. They may also notice relevance, depth, command of English, and how well the content is developed. Big gestures or flashy delivery may matter less.\n\n• A university student may put relatability, audience connection, storyline, and presentation first. They may also notice energy, clarity, impact, an authentic voice, and vocabulary that’s easy to understand. Heavy complexity may matter less if it makes the speech harder to stay engaged with.\n\n• The key idea is to adapt your content, delivery, and language to the person who is likely to judge you.",
+            "zh": "• 我们练习了即兴演讲。点评的重点是用具体细节和例子支持自己的观点，说明这些观点的影响，并在结尾给听众留下一个明确的信息。\n\n• 我们还讨论了不同评委的评判侧重点。不同的评委可能会对同样的方面赋予不同的权重。内容方面，他们可能会看故事的内容、逻辑、影响、相关性和故事主线。呈现方面，他们可能会看舞台表现、台风、重音、手势、面部表情和肢体语言。他们还可能关注英语能力、词汇、复杂程度、证据、仪表和整体完成度。\n\n• 演讲教练或演讲评委可能首先看舞台呈现、台风、与听众的联系和故事主线。他们也可能关注重音、手势、面部表情、肢体语言，以及演讲有没有清楚的影响、能不能打动听众。复杂程度和证据的优先级可能较低，除非该轮比赛特别重视这些方面。\n\n• 辩论教练或辩论评委可能首先看逻辑、相关性、影响和证据。他们也可能看推理清不清楚、论点组织是否有条理、用语是否准确。仪表和表演感的比重可能较低。\n\n• 大学教授可能首先看逻辑、内容的复杂程度、证据和词汇运用。他们也可能关注相关性、深度、英语掌握程度，以及内容展开得是否充分。大幅度的手势或抢眼的呈现方式可能没那么重要。\n\n• 大学生可能首先看内容是否贴近自己、能不能与听众产生共鸣，以及故事主线和呈现。他们也可能关注活力、清晰度、影响力、表达是否真实自然，以及词汇是否容易理解。如果过于复杂会影响听众的投入程度，复杂性可能就没那么重要。\n\n• 关键是根据可能遇到的评委，调整你的内容、呈现和用语。"
           },
           "students": [
             {
