@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T07:00:28.956064+00:00",
+  "updatedAt": "2026-12-13T08:59:22.405041+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4460,6 +4460,31 @@
               "name": "Max",
               "en": "• If competition isn’t Max’s main focus and he’s working more on his English, I’d like him to focus on using a wider range of vocabulary and articulating his words more clearly while expressing his ideas.",
               "zh": "• 如果比赛不是 Max 的主要目标，而他更想练好英语，我希望他在表达自己的想法时，多用一些不同的词，也把字说得更清楚。"
+            }
+          ]
+        },
+        {
+          "id": "sun-1500-2026-12-13",
+          "date": "2026-12-13",
+          "time": "15:00–16:30",
+          "homework": null,
+          "status": "held",
+          "classContent": {
+            "en": "• We practiced impromptu speaking. The feedback focused on supporting points with specific details and examples, explaining their impact, and giving the audience a message to take away.",
+            "zh": "• 我们练习了即兴演讲。点评的重点是用具体细节和例子支持自己的观点，说明这些观点的影响，并在结尾给听众留下一个明确的信息。"
+          },
+          "students": [
+            {
+              "id": "celia",
+              "name": "Celia",
+              "en": "• Celia gave her answer with very little preparation and spoke for two minutes, which was good timing. Her voice was also quite loud.\n\n• I’d like her to vary her voice more, use more facial expressions, and make her hand gestures a little stronger.\n\n• Her answer just ended. If possible, I’d like her to close with a message so the audience knows what she wants them to take away.",
+              "zh": "• Celia 没怎么准备就给出了自己的回答，讲了两分钟，时间把握得很好。她的声音也比较响亮。\n\n• 我希望她说话时多一些声音上的变化，多用一些面部表情，手势也可以再有力一点。\n\n• 她的回答讲到最后就直接结束了。如果可以，我希望她在结尾说出自己想传达的信息，让听众知道她希望大家记住什么。"
+            },
+            {
+              "id": "august",
+              "name": "August",
+              "en": "• August put quite a bit of effort into her answer, and it came together well. She included specific details and examples, which was what I was looking for.\n\n• She had quite a bit to cover. I think her answer would be stronger if she chose three main points and went deeper into each one. That would give her more time to explain her reasoning and show how her examples support it.",
+              "zh": "• August 在这个回答上花了不少心思，整体组织得很好。她给出了具体细节和例子，这正是我希望听到的。\n\n• 她想讲的内容比较多。我觉得如果她选出三个主要观点，再把每一个讲得更深入，回答会更有说服力。这样她就有更多时间解释自己的推理，也能说明例子是怎么支持观点的。"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T07:00:28.956064+00:00",
+  "updatedAt": "2026-12-13T08:59:22.405041+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3683,6 +3683,25 @@
             {
               "name": "Max",
               "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-06&student=max"
+            }
+          ]
+        },
+        {
+          "id": "sun-1500-2026-12-13",
+          "date": "2026-12-13",
+          "time": "15:00–16:30",
+          "homework": null,
+          "classContent": [
+            "• We practiced impromptu speaking. The feedback focused on supporting points with specific details and examples, explaining their impact, and giving the audience a message to take away."
+          ],
+          "students": [
+            {
+              "name": "Celia",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=celia"
+            },
+            {
+              "name": "August",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=august"
             }
           ]
         }
