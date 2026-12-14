@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T11:07:19.836831+00:00",
+  "updatedAt": "2026-12-14T06:40:12.858388+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -368,9 +368,15 @@
           "id": "sat-original-oratory-2026-12-12",
           "date": "2026-12-12",
           "time": "13:00–15:00",
-          "homework": null,
+          "homework": {
+            "title": "Revise your original oratory speech",
+            "steps": [
+              "Winston should connect sports betting to gambling more broadly and think about why the excitement of taking a chance matters to his audience. Kailyn should go deeper into her own experience and rewrite more of the speech in the first person, using the first-paragraph example we worked through in class. Kenny should add a couple of concrete examples of unwritten rules, drawing on pop culture and his own life."
+            ],
+            "prepareFor": "Revise your original oratory speech"
+          },
           "classContent": [
-            "We reviewed original-oratory speeches and looked at how to connect with listeners through first-person storytelling and sensory detail, examples from the speaker’s own life, and a realistic action the audience can take after the speech."
+            "We reviewed original-oratory speeches and looked at how to connect with listeners through first-person storytelling and sensory detail, examples from the speaker’s own life, and a realistic action the audience can take after the speech.\n\nWe continued reviewing the students’ original oratory speeches in depth to identify what each one still needed. The revisions are individual to each speech."
           ],
           "students": [
             {
@@ -733,7 +739,7 @@
           "time": "15:00–16:30",
           "homework": null,
           "classContent": [
-            "Today we focused on making speeches more relatable and building a stronger connection with the audience, especially the judges. This was one of the points raised in the judges’ feedback. We looked at how realistic examples can help listeners connect what they hear to situations they recognize."
+            "Today we focused on making speeches more relatable and building a stronger connection with the audience, especially the judges. This was one of the points raised in the judges’ feedback. We looked at how realistic examples can help listeners connect what they hear to situations they recognize.\n\nWe discussed judging paradigms and the different kinds of judges students may encounter. We put more emphasis on making speeches relatable, connecting with the audience and judges, and showing the impact of each topic."
           ],
           "students": [
             {
@@ -1455,12 +1461,22 @@
             {
               "name": "Jarvis",
               "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-12-10&student=jarvis"
+            },
+            {
+              "name": "Elsa",
+              "feedbackUrl": "/fb/?class=thu-afternoon&date=2026-12-10&student=elsa"
             }
           ],
           "classContent": [
-            "We reviewed students’ speech delivery. Remi spoke first, and Remi and Jarvis each spoke for 2 minutes 30 seconds. The feedback covered pacing and rhythm, clarity, vocal emphasis and variety, facial expressions, and how to vary hand gestures.\n\nElsa also gave a speech."
+            "We reviewed students’ speech delivery. Remi spoke first, and Remi and Jarvis each spoke for 2 minutes 30 seconds. The feedback covered pacing and rhythm, clarity, vocal emphasis and variety, facial expressions, and how to vary hand gestures.\n\nElsa also gave a speech.\n\nWe went through Remi, Jarvis, and Elsa’s speeches, briefly discussed what different judges prioritize, and worked through impromptu speaking strategies to improve their performance."
           ],
-          "homework": null
+          "homework": {
+            "title": "ESDP 2026 speaking practice",
+            "steps": [
+              "If possible, use the ESDP 2026 practice page at https://speakkai.com/esdp2026/. Try two or three impromptu questions. If you can, record yourself answering about two of them while speaking to the camera."
+            ],
+            "prepareFor": "ESDP 2026 speaking practice"
+          }
         }
       ]
     },
@@ -2031,9 +2047,15 @@
           "id": "fri-afternoon-2026-12-11",
           "date": "2026-12-11",
           "time": "15:40–17:40",
-          "homework": null,
+          "homework": {
+            "title": "Brainstorm a speech topic",
+            "steps": [
+              "If you were going to give a longer speech, brainstorm a topic you’d like to choose and sketch a rough draft of what you might talk about. Start with your personal connection to the topic."
+            ],
+            "prepareFor": "Brainstorm a speech topic"
+          },
           "classContent": [
-            "We practiced answering “How can we respect others?” We reviewed one way to organize an answer, Answer → Reason → Example → Message. Start with a specific answer, explain why, give an example, and finish with a message for the audience."
+            "We practiced answering “How can we respect others?” We reviewed one way to organize an answer, Answer → Reason → Example → Message. Start with a specific answer, explain why, give an example, and finish with a message for the audience.\n\nWe began brainstorming how to choose a WSCA speech topic. We looked at societal impact, personal connection, relevance, audience connection, and a personal story. This was especially to help Ethan Xu work out how to craft a speech."
           ],
           "students": [
             {
@@ -2417,9 +2439,15 @@
           "id": "fri-later-2026-12-11",
           "date": "2026-12-11",
           "time": "18:00–20:00",
-          "homework": null,
+          "homework": {
+            "title": "ESDP finals practice",
+            "steps": [
+              "If possible, practice three to five questions from the ESDP 2026 practice page at https://speakkai.com/esdp2026/ and record a video of yourself answering the questions."
+            ],
+            "prepareFor": "ESDP finals practice"
+          },
           "classContent": [
-            "In the first round of impromptu speaking, we looked at how to use the speaking time to share specific details, reduce repetition and leave room for a final message for the audience."
+            "In the first round of impromptu speaking, we looked at how to use the speaking time to share specific details, reduce repetition and leave room for a final message for the audience.\n\nWe focused on ESDP finals practice. Stephen joined Molly and Zoe for extra practice."
           ],
           "students": [
             {
@@ -2429,6 +2457,10 @@
             {
               "name": "Zoe",
               "feedbackUrl": "/fb/?class=fri-later&date=2026-12-11&student=zoey"
+            },
+            {
+              "name": "Stephen",
+              "feedbackUrl": "/fb/?class=fri-later&date=2026-12-11&student=stephen"
             }
           ]
         }
@@ -3709,6 +3741,22 @@
             {
               "name": "August",
               "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=august"
+            },
+            {
+              "name": "James",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=james"
+            },
+            {
+              "name": "Leo",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=leo"
+            },
+            {
+              "name": "Eva",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=eva"
+            },
+            {
+              "name": "Max",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=max"
             }
           ]
         }
