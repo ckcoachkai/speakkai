@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "series": [
     {
       "id": "nhsdlc",
@@ -678,7 +678,7 @@
       "end": "2026-12-06",
       "region": "mainland",
       "place": "Hangzhou",
-      "format": "Public Forum, Junior World Schools Debate, Expository Speaking and Impromptu Speaking",
+      "format": "Public Forum, Junior World Schools Debate and Expository Speaking",
       "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42683",
       "note": "Tabroom records the Hangzhou round on December 5–6.",
       "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42683"
@@ -1071,10 +1071,10 @@
       "start": "2026-12-19",
       "end": "2026-12-20",
       "region": "mainland",
-      "place": "Shanghai",
+      "place": "Shanghai · ENREACH for junior events",
       "format": "Extemporaneous Debate (junior), Expository Speech, Public Forum Debate",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1818",
-      "deadline": "Portal signup cutoff December 9, 2026.",
+      "deadline": "Registration closed December 9, 2026.",
       "divisions": [
         {
           "title": "Extemporaneous Debate (junior)",
@@ -1098,9 +1098,7 @@
           "deadline": "2026-12-09"
         }
       ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1818",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      "note": "ENREACH hosts the December 19 junior events. The portal lists the December 20 Public Forum venue as pending."
     },
     {
       "id": "nhsdlc-online-v",
@@ -1131,7 +1129,7 @@
       "place": "Beijing · Beijing Huijia Private School",
       "format": "Public Forum Debate, Extemporaneous Debate (secondary), Original Oratory, Expository Speech, Extemporaneous Debate (junior)",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1765",
-      "deadline": "Portal signup cutoff December 7, 2026.",
+      "deadline": "Registration closed December 7–13, 2026, depending on the division.",
       "divisions": [
         {
           "title": "Public Forum Debate",
@@ -1145,14 +1143,14 @@
           "start": "2026-12-19",
           "end": "2026-12-20",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1767",
-          "deadline": "2026-12-07"
+          "deadline": "2026-12-13"
         },
         {
           "title": "Original Oratory",
           "start": "2026-12-19",
           "end": "2026-12-19",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1769",
-          "deadline": "2026-12-07"
+          "deadline": "2026-12-13"
         },
         {
           "title": "Expository Speech",
@@ -1169,9 +1167,6 @@
           "deadline": "2026-12-07"
         }
       ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1765",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register.",
       "note": "The Public Forum entry lists the middle-school division."
     },
     {
@@ -1186,12 +1181,12 @@
       "format": "Business project video",
       "source": "https://img.webloom.cn/Img/home/21-3c9a2aacf7a26a81b44ea1bd81b3febc-20260929140217381.webp",
       "signup": "https://www.webloom.cn/#/CBPA",
-      "signupLabel": "Open CBPA on Bloom",
-      "deadline": "Bloom lists December 11, 2026 at 11:59 p.m. China time as the signup cutoff. The video is due December 20.",
+      "signupLabel": "Open CBPA submission portal",
+      "deadline": "Bloom lists December 13, 2026 at 11:59 p.m. China time as the final signup cutoff. The video is due December 20.",
       "eligibility": "Classic English Business Presentation is for grades 9–12. Teams of 3–4. Other tracks have different grade and language rules.",
       "details": "The preliminary stage uses an online project submission. A separate written academic assessment is listed for December 27.",
       "rules": "https://en.businessprofessionalsofamerica.org.cn/rules",
-      "signupNote": "The current Bloom cutoff supersedes the December 6 date on the earlier timeline."
+      "signupNote": "Use Bloom to submit the project if you registered."
     },
     {
       "id": "wsda-catoelts",
@@ -1204,10 +1199,7 @@
       "place": "Shanghai",
       "format": "Expository Speech",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1807",
-      "deadline": "Portal signup cutoff December 7, 2026.",
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1807",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      "deadline": "Registration closed December 7, 2026."
     },
     {
       "id": "wsda-dialogy",
@@ -1220,7 +1212,7 @@
       "place": "Shanghai · Dialogy Gubei Center",
       "format": "Expository Speech, Extemporaneous Debate (junior)",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1811",
-      "deadline": "Portal signup cutoff December 9, 2026.",
+      "deadline": "Registration closed December 9, 2026.",
       "divisions": [
         {
           "title": "Expository Speech",
@@ -1236,10 +1228,7 @@
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1812",
           "deadline": "2026-12-09"
         }
-      ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1811",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      ]
     },
     {
       "id": "toc-fall-final",
@@ -1783,6 +1772,40 @@
       "details": "The organizer lists a HK$490 entry fee and requires memorized recitation. If choosing your own material, follow the submission rules."
     },
     {
+      "series": "nhsdlc",
+      "source": "https://open.seedasdan.com/academy/data/nhsdlc/sessions",
+      "signup": "https://nhsdlc.org/en/news-en/#baoming",
+      "signupLabel": "NHSDLC registration instructions",
+      "signupNote": "Check the organizer’s registration instructions or contact dlc@seedasdan.org for availability and the cutoff.",
+      "rules": "https://nhsdlc.org/en/fall-en/",
+      "id": "nhsdlc-2027-chengdu-debate",
+      "title": "NHSDLC Chengdu City Round · Debate",
+      "short": "NHSDLC Chengdu debate",
+      "start": "2027-01-27",
+      "end": "2027-01-28",
+      "region": "mainland",
+      "place": "Chengdu · Griffin International Academy",
+      "format": "Public Forum and Junior World Schools Debate",
+      "eligibility": "Public Forum lists middle-school, middle-school novice and open divisions."
+    },
+    {
+      "series": "nhsdlc",
+      "source": "https://open.seedasdan.com/academy/data/nhsdlc/sessions",
+      "signup": "https://nhsdlc.org/en/news-en/#baoming",
+      "signupLabel": "NHSDLC registration instructions",
+      "signupNote": "Check the organizer’s registration instructions or contact dlc@seedasdan.org for availability and the cutoff.",
+      "rules": "https://nhsdlc.org/en/fall-en/",
+      "id": "nhsdlc-2027-chengdu-speech",
+      "title": "NHSDLC Chengdu City Round · Public Speaking",
+      "short": "NHSDLC Chengdu speech",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "region": "mainland",
+      "place": "Chengdu · Griffin International Academy",
+      "format": "Expository Speech, Declamation, Original Oratory and English Poetry",
+      "eligibility": "Elementary grades 1–3 and 4–6 can enter Expository Speech, Declamation or Original Oratory. Middle and high school can enter Original Oratory. English Poetry has age bands from 3–4 through 6–7."
+    },
+    {
       "id": "nhsdlc-elite",
       "series": "nhsdlc",
       "title": "Elite Invitational",
@@ -2052,6 +2075,23 @@
       "signupNote": "Open the division you want in the WSDA portal to check eligibility and register."
     },
     {
+      "series": "nhsdlc",
+      "source": "https://open.seedasdan.com/academy/data/nhsdlc/sessions",
+      "signup": "https://nhsdlc.org/en/news-en/#baoming",
+      "signupLabel": "NHSDLC registration instructions",
+      "signupNote": "Check the organizer’s registration instructions or contact dlc@seedasdan.org for availability and the cutoff.",
+      "rules": "https://nhsdlc.org/en/fall-en/",
+      "id": "nhsdlc-2027-columbia-asia-pf",
+      "title": "NHSDLC Columbia Asia Debate Invitational",
+      "short": "NHSDLC Columbia Asia",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "region": "online",
+      "place": "Online",
+      "format": "Public Forum Debate",
+      "eligibility": "The organizer lists varsity and varsity novice divisions."
+    },
+    {
       "id": "toc-digital-3",
       "series": "toc-us",
       "title": "Kentucky TOC Digital Series #3",
@@ -2211,10 +2251,10 @@
       "place": "Chongqing · Harrow Lide School Chongqing",
       "format": "Team debate, collaborative writing & academic challenges",
       "source": "https://beta.scholarscup.org/calendar/2027-chongqing/",
-      "status": "Provisional",
-      "note": "The organizer marks this round as tentative. Check its calendar for confirmation.",
       "eligibility": "Junior and Senior divisions. Check the organizer for round-specific age rules.",
-      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl."
+      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl.",
+      "signup": "https://registration.scholarscup.org/?round=2027-chongqing",
+      "signupLabel": "Register with World Scholar’s Cup"
     },
     {
       "id": "hkfyg-final",
@@ -2304,10 +2344,10 @@
       "place": "Qingdao · Qingdao Academy",
       "format": "Team debate, collaborative writing & academic challenges",
       "source": "https://beta.scholarscup.org/calendar/2027-qingdao/",
-      "status": "Provisional",
-      "note": "The organizer marks this round as tentative. Check its calendar for confirmation.",
       "eligibility": "Junior and Senior divisions. Check the organizer for round-specific age rules.",
-      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl."
+      "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl.",
+      "signup": "https://registration.scholarscup.org/?round=2027-qingdao",
+      "signupLabel": "Register with World Scholar’s Cup"
     },
     {
       "id": "wsc-2027-suzhou",
