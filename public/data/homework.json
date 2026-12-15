@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T10:59:11.160896+00:00",
+  "updatedAt": "2026-12-15T13:03:16.212906+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -5145,6 +5145,29 @@
             {
               "name": "Sean",
               "feedbackUrl": "/fb/?class=tue-later&date=2026-12-08&student=sean"
+            }
+          ]
+        },
+        {
+          "id": "tue-later-2026-12-15",
+          "date": "2026-12-15",
+          "time": "17:40–19:40",
+          "homework": null,
+          "classContent": [
+            "The class worked on writing a two-minute story about something that happened in class. It took the group over an hour to put the story together. I’m considering whether extra writing practice during winter break might help students turn their ideas into a draft more quickly. One possible goal would be to work toward writing more than 200 words in an hour."
+          ],
+          "students": [
+            {
+              "name": "Nelson",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-15&student=nelson"
+            },
+            {
+              "name": "Sean",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-15&student=sean"
+            },
+            {
+              "name": "Jayden",
+              "feedbackUrl": "/fb/?class=tue-later&date=2026-12-15&student=jayden"
             }
           ]
         }
