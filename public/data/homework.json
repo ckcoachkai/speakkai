@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T06:40:12.858388+00:00",
+  "updatedAt": "2026-12-15T10:59:11.160896+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -4727,6 +4727,16 @@
               "name": "Ethan Liu",
               "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-08&student=ethan-liu"
             }
+          ]
+        },
+        {
+          "id": "tue-afternoon-2026-12-15",
+          "date": "2026-12-15",
+          "time": "15:30–17:30",
+          "students": [],
+          "homework": null,
+          "classContent": [
+            "Rubik’s Cubes are no longer allowed during class. Students kept playing with them, which disrupted the lesson."
           ]
         }
       ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T06:40:12.858388+00:00",
+  "updatedAt": "2026-12-15T10:59:11.160896+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -5715,6 +5715,18 @@
               "zh": "• Ethan 讲了 3 分 44 秒，语速非常快。如果他想参加 WSDA，就需要删减演讲内容，好把语速放慢。我最初估计要删掉大约 30%。考虑到他讲得这么快也已经接近四分钟，我估计可能要删掉接近 40%，才能留出放慢语速的空间。\n\n• 另一个选择是参加小学组 TOC。我印象中时限是五分钟。如果他参加的项目确实限时五分钟，他就可以放慢语速，同时保留现在的全部内容。\n\n• 我三次请 Ethan 放下他在课堂上玩的一根金属管，他还是继续玩。他应该在被提醒时把金属管放下，并在上课期间把它收起来。"
             }
           ]
+        },
+        {
+          "id": "tue-afternoon-2026-12-15",
+          "date": "2026-12-15",
+          "time": "15:30–17:30",
+          "students": [],
+          "homework": null,
+          "status": "held",
+          "classContent": {
+            "en": "Rubik’s Cubes are no longer allowed during class. Students kept playing with them, which disrupted the lesson.",
+            "zh": "课堂上不再允许玩魔方。同学们一直在玩魔方，影响了上课。"
+          }
         }
       ]
     },
