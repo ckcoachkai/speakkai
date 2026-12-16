@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T13:03:16.212906+00:00",
+  "updatedAt": "2026-12-16T07:04:47.621102+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3757,6 +3757,10 @@
             {
               "name": "Max",
               "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=max"
+            },
+            {
+              "name": "Cici",
+              "feedbackUrl": "/fb/?class=sun-1500&date=2026-12-13&student=cici"
             }
           ]
         }
