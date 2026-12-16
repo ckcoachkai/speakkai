@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T07:04:47.621102+00:00",
+  "updatedAt": "2026-12-16T07:48:18.499114+00:00",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -3303,6 +3303,44 @@
               "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-06&student=april"
             }
           ]
+        },
+        {
+          "id": "sun-1330-2026-12-13",
+          "date": "2026-12-13",
+          "time": "13:30–15:00",
+          "students": [
+            {
+              "name": "Arthur",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-13&student=arthur"
+            },
+            {
+              "name": "Ning",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-13&student=ning"
+            },
+            {
+              "name": "April",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-13&student=april"
+            },
+            {
+              "name": "Audrey",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-13&student=audrey"
+            },
+            {
+              "name": "Teresa",
+              "feedbackUrl": "/fb/?class=sun-1330&date=2026-12-13&student=teresa"
+            }
+          ],
+          "classContent": [
+            "We introduced four tools to organize and strengthen an impromptu answer. An acronym such as SMART uses a set of letters, one for each key point, so you can remember what to say. Framing introduces a person, idea, or issue in a particular way at the start, such as good, bad, helpful, harmful, important, or misunderstood. This shapes the answer and how the audience sees it. Filtering means choosing respectful words that fit the judge, audience, and situation, avoiding wording that might sound offensive or create a negative reaction. Re-emphasizing means returning to your main point. If you go off on a tangent, restate the earlier point and connect back to it to stay focused in a longer response."
+          ],
+          "homework": {
+            "title": "Three-minute acronym speech · 三分钟缩略词演讲",
+            "steps": [
+              "Answer “If you could let AI help you make many of the decisions in your life that call for logical thinking, would you choose to do so?” Take a yes or no position and use an acronym to organize a three-minute speech. Record a video of the speech and submit it as homework.",
+              "回答“如果可以让人工智能帮你做生活中许多需要逻辑思考的决定，你会愿意吗？”明确回答愿意或不愿意，用首字母缩略词组织一段三分钟的演讲。将演讲录成视频并提交作业。"
+            ],
+            "prepareFor": "Record and submit your three-minute speech · 录制并提交三分钟演讲"
+          }
         }
       ]
     },
@@ -4271,6 +4309,45 @@
               "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-07&student=john"
             }
           ]
+        },
+        {
+          "id": "mon-afternoon-2026-12-14",
+          "date": "2026-12-14",
+          "time": "15:30–17:30",
+          "students": [
+            {
+              "name": "Royce",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-14&student=royce"
+            },
+            {
+              "name": "William",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-14&student=william"
+            },
+            {
+              "name": "Zario",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-14&student=zario"
+            },
+            {
+              "name": "Sean",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-14&student=sean"
+            },
+            {
+              "name": "Kiran",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-14&student=kieran"
+            },
+            {
+              "name": "John",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-14&student=john"
+            },
+            {
+              "name": "Cynthia",
+              "feedbackUrl": "/fb/?class=mon-afternoon&date=2026-12-14&student=cynthia"
+            }
+          ],
+          "classContent": [
+            "Students practiced answering whether AI is good or bad. They used examples from making videos and games, doing schoolwork, checking claims, and deciding when to rely on a tool or think through a task independently."
+          ],
+          "homework": null
         }
       ]
     },
@@ -4737,10 +4814,31 @@
           "id": "tue-afternoon-2026-12-15",
           "date": "2026-12-15",
           "time": "15:30–17:30",
-          "students": [],
+          "students": [
+            {
+              "name": "Patrick",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-15&student=patrick"
+            },
+            {
+              "name": "Ethan Liu",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-15&student=ethan-liu"
+            },
+            {
+              "name": "Ethan Jia",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-15&student=ethan-jia"
+            },
+            {
+              "name": "Harry",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-15&student=harry"
+            },
+            {
+              "name": "Alyssa",
+              "feedbackUrl": "/fb/?class=tue-afternoon&date=2026-12-15&student=alyssa"
+            }
+          ],
           "homework": null,
           "classContent": [
-            "Rubik’s Cubes are no longer allowed during class. Students kept playing with them, which disrupted the lesson."
+            "Rubik’s Cubes are no longer allowed during class. Students kept playing with them, which disrupted the lesson.\n\nStudents practiced answering whether AI is good or bad. Their examples included schoolwork, coding, AI-generated videos, and sharing personal information. We asked for specific examples from school, society, or the news when an answer needed more detail."
           ]
         }
       ]
@@ -5158,7 +5256,7 @@
           "time": "17:40–19:40",
           "homework": null,
           "classContent": [
-            "The class worked on writing a two-minute story about something that happened in class. It took the group over an hour to put the story together. I’m considering whether extra writing practice during winter break might help students turn their ideas into a draft more quickly. One possible goal would be to work toward writing more than 200 words in an hour."
+            "The class worked on writing a two-minute story about something that happened in class. It took the group over an hour to put the story together. I’m considering whether extra writing practice during winter break might help students turn their ideas into a draft more quickly. One possible goal would be to work toward writing more than 200 words in an hour.\n\nStudents also practiced answering whether AI is good or bad. They used examples from making an animation, solving homework problems, and deciding how much work to hand over to AI."
           ],
           "students": [
             {
