@@ -1,7 +1,7 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 // Keep self-themed pages independent of the shared editorial palette.
-const protectedRoute = route => /(^|\/)(cat[^/]*|logopitch|logo-pitch)(\/|$)/i.test(route) || /^(ck|health|games|gumball|maze|wardogs)(\/|$)/i.test(route);
+const protectedRoute = route => /(^|\/)(cat[^/]*|logopitch|logo-pitch)(\/|$)/i.test(route) || /^(ck|health|games|kids-in-the-forest|gumball|maze|wardogs)(\/|$)/i.test(route);
 let themed = 0, protectedCount = 0;
 async function visit(dir) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
