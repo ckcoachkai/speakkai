@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T07:48:18.499114+00:00",
+  "updatedAt": "2026-12-18T11:07:02.513931Z",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2073,6 +2073,36 @@
             {
               "name": "Ethan Xu",
               "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-11&student=ethan"
+            }
+          ]
+        },
+        {
+          "id": "fri-afternoon-2026-12-18",
+          "date": "2026-12-18",
+          "time": "15:40–17:40",
+          "homework": {
+            "title": "Practice your own speech",
+            "steps": [
+              "Practice your own speech."
+            ],
+            "prepareFor": "Speech practice"
+          },
+          "classContent": [
+            "Today everyone worked on their own speech. We went through three parts of each story. What happened, and what problem did you face? How did you solve it, or what could you have done differently? What did you learn, and how can the audience use that message in their own lives?",
+            "We also worked on presentation. We practiced miming the actions in our stories to make our hand gestures more realistic and our body language more descriptive, so the audience could picture what was happening."
+          ],
+          "students": [
+            {
+              "name": "Ray",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-18&student=ray"
+            },
+            {
+              "name": "Evan",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-18&student=evan"
+            },
+            {
+              "name": "Wendy",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-18&student=wendy"
             }
           ]
         }
