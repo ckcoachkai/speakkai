@@ -7,7 +7,7 @@
 <title>SpeakKai · Impromptu Practice</title>
 <meta name="robots" content="noindex,nofollow,noarchive">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='14' fill='%23da182b'/%3E%3Cpath stroke='white' stroke-width='4' stroke-linecap='round' d='M10 17v6m7-12v18m7-15v12m7-8v4'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/esdp2026/practice.css?v=d56a9e260c56">
+<link rel="stylesheet" href="/esdp2026/practice.css?v=88cd29e04a85">
 </head>
 <body data-view="ready">
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
@@ -74,7 +74,7 @@
       <div class="eyebrow"><span class="dash"></span><span id="modeTitle">Impromptu practice</span></div>
       <h1 id="heroTitle"></h1>
       <p id="heroDesc" hidden></p>
-      <div id="lengths"><span><i data-icon="pencil"></i><b>5:00</b><span id="prepLabel"></span></span><i data-icon="arrow"></i><span><i data-icon="mic"></i><b>1:30</b><span id="speakLabel"></span></span></div>
+      <div id="lengths"><button id="startPrep"><b>5:00</b><span id="prepLabel"></span></button><i data-icon="arrow"></i><button id="startSpeak"><b>1:30</b><span id="speakLabel"></span></button></div>
       <div id="welcomeProgress" class="counts"></div>
       <div class="hero-actions"><button id="start" class="primary"><i data-icon="play"></i><span>Start</span></button><button class="plain" id="welcomeSkip">Skip<i data-icon="skip"></i></button></div>
     </div>
@@ -188,6 +188,10 @@
     <button id="pause" class="primary" title="Start or pause (Space)"><i data-icon="pause"></i><span>Pause</span></button>
     <button id="stop" class="secondary" title="Stop and hold for feedback (T)"><i data-icon="stop"></i><span>Stop</span></button>
     <button id="skip" class="secondary" title="Skip to next question (S)"><span>Skip</span><i data-icon="skip"></i></button>
+    <div id="phases">
+      <button id="goPrep" class="secondary"></button>
+      <button id="goSpeak" class="secondary"></button>
+    </div>
   </div>
 </footer>
 </div>
@@ -250,6 +254,6 @@
 </dialog>
 <div id="announce" class="sr" role="status"></div>
 <div id="toast" role="status" hidden></div>
-<script src="/esdp2026/practice.js?v=7321aa914db6"></script>
+<script src="/esdp2026/practice.js?v=a4085f548892"></script>
 </body>
 </html>

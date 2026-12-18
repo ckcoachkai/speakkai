@@ -74,8 +74,8 @@ function translate() {
   document.title='ESDP 2026 · '+(menu?tr('Impromptu Practice','即兴演讲练习'):tr(...modes[part].slice(1,3)))+' | SpeakKai';
   if(menu) return;
   title($('homeLink'),tr('Choose a set','选择题库'));
-  $('prepLabel').textContent=tr('prep','准备');
-  $('speakLabel').textContent=tr('speak','演讲');
+  $('goPrep').textContent=$('prepLabel').textContent=tr('Prep','准备');
+  $('goSpeak').textContent=$('speakLabel').textContent=tr('Speak','演讲');
   $('planLabel').textContent=tr('Strategy Hint','思路提示');
   $('explain').firstElementChild.textContent=$('explainTitle').textContent=tr('Full Explanation','详细解释');
   $('backHint').lastElementChild.textContent=tr('Strategies','返回思路');
@@ -667,6 +667,10 @@ function draw() {
       expanded && item.q.length<=16?'word':'short';
     $('phase').textContent=(!running && started)?tr('Paused','暂停'):({prep:tr('Prepare','准备'),cue:tr('Stand up','起立'),change:tr('Sit down','请坐'),speak:tr('Speak','演讲'),stopped:tr('Stopped','已停止')})[state];
     icon($('phaseIcon'),!running && started?'pause':state==='prep'?'pencil':transition()?'signal':state==='stopped'?'stop':'mic');
+    for(const [id,phase] of [['goPrep','prep'],['goSpeak','speak']]){
+      $(id).disabled=state===phase && running;
+      $(id).setAttribute('aria-pressed',state===phase);
+    }
     $('stop').hidden=state!=='speak'&&state!=='change';
     $('pause').hidden=state==='stopped';
     const next=state==='speak'||state==='stopped';
@@ -726,8 +730,9 @@ function resume(){
   deadline=performance.now()+remaining;
   signal();draw();tick();
 }
-function prep(auto){
-  cancel();helpStage=0;started=false;state='prep';remaining=durations.prep;
+function prep(auto){beginPhase('prep',auto)}
+function beginPhase(phase,auto){
+  cancel();helpStage=0;started=false;state=phase;remaining=durations[phase];
   if(auto)resume();else draw();
 }
 function finish() {
@@ -1015,6 +1020,8 @@ $('backHint').onclick=()=>hintTo(1);
 $('bookmark').onclick=()=>mark('bookmarks');
 $('misunderstood').onclick=()=>mark('misunderstood');
 $('start').onclick=start;
+$('startPrep').onclick=$('goPrep').onclick=()=>prep(true);
+$('startSpeak').onclick=$('goSpeak').onclick=()=>beginPhase('speak',true);
 $('pause').onclick=toggle;
 $('reset').onclick=reset;
 $('skip').onclick=$('welcomeSkip').onclick=skip;

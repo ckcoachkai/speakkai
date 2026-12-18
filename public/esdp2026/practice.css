@@ -1143,3 +1143,33 @@ body:has(dialog[open]){overflow:hidden}
 #detail summary{font-weight:650;color:var(--purple-deep);cursor:pointer}
 #detail details[open] summary{margin-bottom:.35em}
 #detail #task{font-weight:560}
+
+/* Direct starts and same-question timer selection */
+#lengths button,#app #controls #phases button {
+  background:#fff;color:#000;border:1px solid #000;box-shadow:none;
+  min-width:0;padding:0 .75em;gap:.35em;
+}
+#lengths button{border-radius:12px;min-height:44px}
+#lengths button b{color:#000}
+#phases{display:flex;gap:6px}
+#app #controls #phases button[aria-pressed=true] {
+  box-shadow:inset 0 0 0 1px #000;text-decoration:underline;text-underline-offset:.18em;opacity:1;
+}
+#phases button:disabled{cursor:default}
+@media(max-width:1250px){
+  #app #controls{width:100%;justify-content:center;gap:1vw}
+  #app #controls button.secondary,#app #controls button.primary{min-width:0;padding:0 .5em;font-size:clamp(14px,1.8vw,20px)}
+  #app #controls button i{display:none}
+}
+@media(max-width:700px) and (orientation:portrait){
+  #app #controls{flex-wrap:wrap;gap:6px;max-width:500px}
+  #phases{flex-basis:100%}
+  #app #controls button.secondary,#app #controls button.primary,#app #controls #phases button{
+    flex:1;height:clamp(40px,5.5vh,52px);font-size:clamp(14px,3.8vw,18px);padding:0 2px;
+  }
+}
+@media(max-width:800px) and (orientation:landscape){
+  #app #controls button.secondary,#app #controls button.primary,#app #controls #phases button{padding:0 .4em;font-size:13px;white-space:normal}
+}
+@media(max-width:400px){#lengths button{padding:0 .4em}}
+[data-lang=bi] #controls button{word-break:keep-all}
