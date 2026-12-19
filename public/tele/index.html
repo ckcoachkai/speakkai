@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Teleprompter | SpeakKai</title>
+<!-- Standalone reader with its own typography. Exclude editorial-theme.css -->
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px Arial,sans-serif;color:#111;background:white;--yellow:#ffdf40}
+button,select,textarea,input{font:inherit;color:inherit;accent-color:#111}
+button,select{background:white;border:1px solid #ccc;border-radius:11px;min-height:46px;padding:0 15px;font-weight:600;cursor:pointer;touch-action:manipulation}
+button:hover{border-color:#111}button:active{transform:scale(.97)}button[aria-pressed=true]{background:#111;color:white}
+.primary{background:var(--yellow);border-color:transparent;color:black}
+main{width:min(1140px,94%);margin:auto;padding:4vh 0}
+header,.row,footer{display:flex;align-items:center;gap:10px;justify-content:space-between}
+header{border-bottom:2px solid;padding-bottom:20px}
+b{font-size:25px;letter-spacing:-1.4px}b span{background:var(--yellow);padding:2px 4px;border-radius:5px}
+h1{font-size:clamp(30px,4vw,54px);letter-spacing:-.055em;margin:4vh 0 3vh}
+article{display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:4vw}
+section{display:flex;flex-direction:column;gap:14px;min-width:0}
+select{width:100%;text-overflow:ellipsis;padding:0 8px;font-size:17px}
+textarea{width:100%;min-height:260px;flex:1;resize:vertical;padding:20px;border-radius:14px;border:1px solid #bbb;line-height:1.55;font-size:20px}
+aside{display:grid;gap:16px;align-content:start}
+label{font-weight:600}output{float:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:28px;margin:4px 0 0}
+input[type=checkbox]{width:22px;height:22px;vertical-align:middle;margin:0 8px 0 0}
+.row button{flex:1}small,footer{font-size:14px;color:#555}
+#start{font-size:20px;min-height:60px;margin-top:4px}
+footer{margin-top:20px;flex-wrap:wrap}
+#reader{position:fixed;inset:0;background:white;color:black;overflow:hidden;user-select:none;-webkit-user-select:none}
+#reader.dark{background:black;color:white}
+#stage{position:absolute;inset:0;touch-action:none;cursor:pointer}
+#copy{position:absolute;top:0;left:0;right:0;margin:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-weight:700;line-height:1.35;will-change:transform}
+#guide{position:absolute;left:0;right:0;top:34%;height:0}
+#guide:before,#guide:after{content:"";position:absolute;top:-14px;border:14px solid transparent;border-left:20px solid var(--yellow);left:1%}
+#guide:after{left:auto;right:1%;transform:rotate(180deg)}
+#count{position:absolute;inset:0;background:white;color:black;font:bold 50vmin Arial;text-align:center;align-content:center}
+.dark #count{background:black;color:white}
+nav{position:absolute;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:white;color:black;border:1px solid #bbb;box-shadow:0 5px 24px #0002;padding:9px;border-radius:18px;display:flex;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap;width:max-content;max-width:98%}
+nav button{min-width:44px;padding:0 11px}nav span{font-size:14px;font-weight:bold;text-align:center;min-width:58px}
+#seek{flex:1 1 100%;margin:0;height:22px}
+[hidden]{display:none!important}
+@media(max-width:760px){article{grid-template-columns:1fr;gap:20px}main{padding:18px 0}h1{margin:18px 0}textarea{height:30vh;min-height:165px;flex:auto}aside{gap:10px}header{padding-bottom:14px}#start{position:sticky;bottom:5px}nav{gap:3px;padding:5px}nav button{padding:0 7px}footer{margin-bottom:35px}}
+</style></head><body>
+<main>
+<header><b>Speak<span>Kai</span></b><button id="preview">Preview ↗</button></header>
+<h1>Teleprompter</h1>
+<article><section>
+<select id="choice" aria-label="Select speech">
+<option>1. Yu Gong Moves the Mountains (愚公移山)</option>
+<option>2. Lord Ye Loves Dragons (叶公好龙)</option>
+<option>3. The Courage to Rise Again (东山再起)</option>
+<option>4. The Old Man Who Lost His Horse (塞翁失马)</option>
+<option>My own script</option></select>
+<textarea id="script" aria-label="Speech text" placeholder="Paste or type your script here…"></textarea>
+<div class="row"><small id="stats"></small><button id="restore">Restore original</button></div>
+</section><aside>
+<label>Speed <output id="rateOut"></output><input id="rate" type="range" min="20" max="300" step="5" value="130"></label>
+<label>Text size <output id="sizeOut"></output><input id="size" type="range" min="18" max="150" value="60"></label>
+<label>Text width <output id="widthOut"></output><input id="width" type="range" min="35" max="88" value="80"></label>
+<div class="row"><button id="mirror" aria-pressed="false">↔ Mirror</button><button id="flip" aria-pressed="false">↕ Flip</button></div>
+<div class="row"><button id="night" aria-pressed="false">Dark mode</button><button id="center" aria-pressed="false">Center</button></div>
+<label><input type="checkbox" id="delay" checked>5-second countdown</label>
+<label><input type="checkbox" id="cue" checked>Reading guide</label>
+<label><input type="checkbox" id="full" checked>Full screen</label>
+<button class="primary" id="start">▶ &nbsp; Start reading</button>
+</aside></article>
+<footer><span id="save">Edits stay in this browser.</span><span>Tap to pause or resume · Drag to scroll · ↑ ↓ speed · Esc exit</span></footer>
+</main>
+<div id="reader" hidden>
+<div id="stage"><div id="guide"></div><div id="copy"></div><div id="count" hidden></div></div>
+<nav id="bar"><input type="range" id="seek" min="0" max="10000" value="0" aria-label="Script position">
+<button id="exit">Exit</button><button id="reset" aria-label="Restart">↺</button><button class="primary" id="play">Play</button>
+<button id="slower" aria-label="Slower">−</button><span id="pace"></span><button id="faster" aria-label="Faster">+</button>
+<button id="smaller">A−</button><button id="larger">A+</button><span id="time"></span></nav>
+</div>
+<script>
+const originals=[
+`Two mountains outside your door. /1/ One basket in your hand. /1/ Would you start digging? Yu Gong did. /1/ A friend from another country hearing his story might ask, “Why didn’t he just move his house?”
+
+“He could,” I’d say. /1/ “But his neighbors would still have to walk around those mountains.”
+
+In Chinese, Yu Gong Yi Shan means “the foolish old man moves mountains.” /1/ Yu Gong and his family carried away the earth, basket by basket.
+
+A neighbor laughed. “At your age? /1/ You’ll need a thousand lifetimes!”
+
+Yu Gong set down his basket. /1/ “My children will have children,” he said. “And how much taller will those mountains get?”
+
+The neighbor saw one old man. /1/ One old man saw his children and grandchildren still digging.
+
+In the legend, the gods admired his perseverance and moved the mountains away. /1/ When Yu Gong picked up that first basket, he had no idea help would come.
+
+I love that four Chinese characters can hold a story this big. /1/ Imagine building a footbridge near a school. /1/ Fifty years later, a child you’ll never meet crosses it on the way home.
+
+That child may never know who carried the first basket of stones. /1/ They’ll just know there’s a safe way home.`,
+`“Dad, I’m going to be a famous football star!”
+
+Every night, I told my dad this. I loved hearing fans shout, “GO, Oscar!”
+
+Two thousand years ago in China, Lord Ye loved dragons. Dragons covered his walls, pillars, even his cups.
+
+One day, a dragon poked its head through his window, and Lord Ye... /1/
+
+Ran for his life!
+
+“Ahhh! A dragon!”
+
+That’s 叶公好龙 (yè gōng hào lóng): loving the idea of something but not its reality.
+
+Was I like Lord Ye? /1/
+
+Maybe.
+
+During a football match, I injured my foot.
+
+The doctor said, “Oscar, rest for two months.”
+
+Two months felt like two hundred years!
+
+My parents said, “Oscar, stop playing football. It’s dangerous!”
+
+I was scared too. What if I never ran fast again?
+
+Did I love football or just being a star?
+
+While my teammates played, I struggled through rehabilitation. Some days, finishing one exercise was a victory.
+
+I returned. We won the championship in Minhang.
+
+But playing again mattered more than winning. /1/
+
+I’m proud that China’s ancient wisdom still guides us today.
+
+We see trophies, not training.
+
+We hear applause, not frustration.
+
+Whatever our dreams, let’s ask ourselves:
+
+If nobody cheered, would we still love doing it? /1/
+
+Even if nobody chants my name again, I’ll keep playing.
+
+Because I don’t just love the dream. /1/
+
+I love football.`,
+`What do Steve Jobs, an ancient Chinese politician, and an ordinary student like me have in common?
+
+Probably nothing. But at the 2nd glance, one reformed the tech industry, one secured an ancient Chinese kingdom, and one is still ... trying to survive mathematics examinations!
+
+Surprisingly, the resistance of working towards success, facing challenges, and eventually achieving a breakthrough stays the same. This idea is beautifully demonstrated in a Chinese idiom 东山再起.
+
+What’s the story behind it?
+
+And how could you use it?
+
+“东山” means “Eastern Mountain”, while “再起” means “to rise again”. Xie An was a talented scholar during the Eastern Jin Dynasty who lived in seclusion at Dongshan before returning to serve the government and helping secure victory at the Battle of Fei River.
+
+Over time, the idiom came to describe anyone who rises to success again after a setback. Steve Jobs, who was forced to leave Apple, the company he created, but later found new success through NeXT and Pixar. Then, in 1997, he returned to Apple and led the launch of groundbreaking products that completely reshaped modern technology.
+
+How to use 东山再起 in our daily lives then? Well, my previous maths performance was not outstanding, but I worked hard and finally got full marks! That reflects the spirit of 东山再起: our past performance does not define our future.
+
+东山再起 is a traditional four-character expression deeply rooted in Chinese history and culture. And just as individuals can rise again, our country is still rising despite challenges and difficulties.
+
+Maybe one day, you’ll have your own 东山再起 story to tell! Find the courage and rise again!`,
+`“My horse ran away!” /1/ “What terrible luck!” cried the neighbors.
+
+“Maybe,” said the old man. /1/
+
+If a friend from another country asked me about Sai Weng Shi Ma, I’d start there. /1/ The name means “the old man at the border lost his horse.”
+
+Months later, his horse returned with another horse, a magnificent one. “How lucky you are!” /1/ “Maybe.”
+
+Then his son fell off a horse and broke his leg. “Poor boy!” /1/ When war came, the young men went away to fight. His son stayed home because of his injury.
+
+Now I understand the old man’s “Maybe.” /1/ We don’t know how this ends yet.
+
+Last month, I got a B on a math test. I wanted to give it a funeral. /1/
+
+Then I thought, “Maybe.” I circled my mistakes and asked my teacher for help. Next test, I got an A. /1/ That B had shown me which questions to ask.
+
+I love that an ancient Chinese story can help us hear the difference between “I got this question wrong” /1/ and “I’m bad at math.” One mistake can become a label. /1/ A label can follow someone for years.
+
+If a younger student says, “I’ll never be good at math,” I know what I’d say. /1/ “One test can’t tell you that. /1/ Let’s try the first question together.”`,''];
+
+const $=id=>document.getElementById(id), editor=$('script'), choice=$('choice'), reader=$('reader'), copy=$('copy'), stage=$('stage'), bar=$('bar');
+const on=id=>$(id).getAttribute('aria-pressed')==='true';
+const drafts=originals.slice(),key='speakkai.tele.v1';
+let words,seconds,pos=0,distance,origin,running=false,deadline=0,last,frame,lock;
+const fields=['rate','size','width','delay','cue','full','mirror','flip','night','center'];
+function prop(el){return el.type==='checkbox'?'checked':el.tagName==='BUTTON'?'ariaPressed':'value'}
+try{
+ const saved=JSON.parse(localStorage.getItem(key)||'{}');
+ if(saved.drafts) Object.assign(drafts,saved.drafts);
+ choice.selectedIndex=saved.index||0;
+ for(const id of fields)if(id in saved)$(id)[prop($(id))]=saved[id];
+ if(!saved.size&&innerWidth<600)$('size').value=36;
+}catch{}
+function save(){
+ const data={index:choice.selectedIndex,drafts:{}};
+ drafts.forEach((v,i)=>{if(v!==originals[i])data.drafts[i]=v});
+ for(const id of fields)data[id]=$(id)[prop($(id))];
+ try{localStorage.setItem(key,JSON.stringify(data))}catch{$('save').textContent='Storage unavailable. Keep a copy of your script.'}
+}
+function clock(s){return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')}
+function update(){
+ const text=editor.value.trim();
+ words=(text.replace(/\/\d+\//g,'').match(/\p{Script=Han}|(?:(?!\p{Script=Han})[\p{L}\p{N}’'\-])+/gu)||[]).length;
+ seconds=Math.max(1,words*60/$('rate').value);
+ $('stats').textContent=words+' words · ~'+clock(text?Math.round(seconds):0);
+ $('rateOut').textContent=$('pace').textContent=$('rate').value+' wpm';
+ $('sizeOut').textContent=$('size').value+' px';
+ $('widthOut').textContent=$('width').value+'%';
+ $('start').disabled=$('preview').disabled=!text;
+}
+function select(){
+ editor.value=drafts[choice.selectedIndex];editor.scrollTop=0;
+ $('restore').textContent=choice.selectedIndex===4?'Clear':'Restore original';update()
+}
+select();choice.onchange=()=>{select();save()};
+editor.oninput=()=>{drafts[choice.selectedIndex]=editor.value;update();save()};
+$('restore').onclick=()=>{if(editor.value!==originals[choice.selectedIndex]&&confirm('Discard edits to this script?')){editor.value=originals[choice.selectedIndex];editor.oninput()}};
+for(const id of fields){
+ const el=$(id);
+ if(el.tagName==='BUTTON')el.onclick=()=>{el.setAttribute('aria-pressed',String(!on(id)));save()};
+ else el.oninput=()=>{update();save()};
+}
+function draw(){
+ copy.style.transform='translate3d(0,'+(origin-pos*distance)+'px,0)';
+ $('seek').value=pos*10000;
+ $('time').textContent='−'+clock(Math.ceil(seconds*(1-pos)));
+}
+function layout(){
+ if(reader.hidden)return;
+ copy.style.fontSize=$('size').value+'px';copy.style.width=$('width').value+'%';
+ copy.style.textAlign=on('center')?'center':'left';
+ const line=parseFloat(getComputedStyle(copy).lineHeight);
+ origin=stage.clientHeight*.34-line/2;distance=Math.max(0,copy.offsetHeight-line);
+ draw()
+}
+new ResizeObserver(layout).observe(stage);
+function pause(){
+ cancelAnimationFrame(frame);running=false;deadline=0;$('count').hidden=true;bar.hidden=false;
+ $('play').textContent=pos>=1?'Replay':'Play';
+}
+function tick(){
+ const now=performance.now();
+ if(deadline>now){$('count').textContent=Math.ceil((deadline-now)/1000)}
+ else{
+ if(deadline){deadline=0;$('count').hidden=true;last=now}
+ pos=Math.min(1,pos+(now-last)/(1000*seconds));last=now;draw();
+ if(pos>=1){pause();return}
+ }
+ frame=requestAnimationFrame(tick)
+}
+function play(){
+ if(running){pause();return}
+ if(pos>=1)pos=0;
+ running=true;bar.hidden=true;last=performance.now();
+ if(!pos&&$('delay').checked){deadline=last+5000;$('count').hidden=false}
+ tick()
+}
+async function awake(){
+ try{if(!lock&&!reader.hidden){lock=await navigator.wakeLock.request('screen');if(reader.hidden){lock.release();lock=null}}}catch{}
+}
+function openReader(auto){
+ if(!editor.value.trim())return;
+ document.activeElement.blur();reader.hidden=false;document.body.style.overflow='hidden';
+ reader.classList.toggle('dark',on('night'));$('guide').hidden=!$('cue').checked;
+ stage.style.transform='scale('+(on('mirror')?-1:1)+','+(on('flip')?-1:1)+')';
+ copy.textContent=editor.value.trim();pos=0;pause();layout();awake();
+ if($('full').checked){
+ try{const enter=reader.requestFullscreen||reader.webkitRequestFullscreen;enter?.call(reader)?.catch(()=>{})}catch{}
+ }
+ if(auto)play()
+}
+function closeReader(){
+ pause();reader.hidden=true;document.body.style.overflow='';
+ lock?.release();lock=null;
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ else if(document.webkitFullscreenElement)document.webkitExitFullscreen()
+}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&!reader.hidden)closeReader()});
+document.onvisibilitychange=()=>{if(document.hidden)pause();else{lock=null;awake()}};
+$('start').onclick=()=>openReader(true);$('preview').onclick=()=>openReader(false);
+$('exit').onclick=closeReader;$('play').onclick=play;
+function seek(p){pause();pos=Math.max(0,Math.min(1,p));draw();$('play').textContent=pos>=1?'Replay':'Play'}
+$('reset').onclick=()=>seek(0);$('seek').oninput=e=>seek(e.target.value/10000);
+function adjust(id,n){$(id).value=Number($(id).value)+n;update();layout();save()}
+$('slower').onclick=()=>adjust('rate',-5);$('faster').onclick=()=>adjust('rate',5);
+$('larger').onclick=()=>adjust('size',4);$('smaller').onclick=()=>adjust('size',-4);
+let drag;
+stage.onpointerdown=e=>{if(!e.isPrimary)return;stage.setPointerCapture(e.pointerId);drag={y:e.clientY,p:pos}};
+stage.onpointermove=e=>{
+ if(!drag||!e.isPrimary)return;
+ const dy=drag.y-e.clientY;
+ if(drag.moved||Math.abs(dy)>6){drag.moved=true;seek(drag.p+dy*(on('flip')?-1:1)/Math.max(1,distance))}
+};
+stage.onpointerup=e=>{if(e.isPrimary){if(drag&&!drag.moved)play();drag=null}};
+stage.onpointercancel=()=>drag=null;
+stage.onwheel=e=>{e.preventDefault();seek(pos+e.deltaY/Math.max(1,distance))};
+document.onkeydown=e=>{
+ if(reader.hidden||e.ctrlKey||e.metaKey)return;
+ const action={Space:play,Escape:closeReader,Home:()=>seek(0),ArrowUp:()=>adjust('rate',5),ArrowDown:()=>adjust('rate',-5),ArrowLeft:()=>seek(pos-5/seconds),ArrowRight:()=>seek(pos+5/seconds),Equal:()=>adjust('size',4),Minus:()=>adjust('size',-4)}[e.code];
+ if(action){e.preventDefault();if(!e.repeat||e.code!=='Space')action()}
+}
+</script></body></html>
