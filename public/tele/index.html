@@ -40,6 +40,17 @@ nav button{min-width:44px;padding:0 11px}nav span{font-size:14px;font-weight:bol
 #seek{flex:1 1 100%;margin:0;height:22px}
 [hidden]{display:none!important}
 @media(max-width:760px){article{grid-template-columns:1fr;gap:20px}main{padding:18px 0}h1{margin:18px 0}textarea{height:30vh;min-height:165px;flex:auto}aside{gap:10px}header{padding-bottom:14px}#start{position:sticky;bottom:5px}nav{gap:3px;padding:5px}nav button{padding:0 7px}footer{margin-bottom:35px}}
+#seconds{width:92px}
+#record{background:black;color:white;min-height:52px;font-size:18px}
+#cameraPanel,dialog{background:white;color:black;border:1px solid #bbb;border-radius:16px;padding:16px;width:min(92vw,420px);text-align:center}
+#cameraPanel{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-height:98%;overflow:auto}
+dialog::backdrop{background:#0009}
+video{width:100%;max-height:48vh;background:black;border-radius:10px}
+#camera{transform:scaleX(-1)}
+#stop{position:absolute;right:10px;top:max(8px,env(safe-area-inset-top));background:var(--yellow);color:black}
+#download{display:inline-block;padding:14px;background:var(--yellow);color:black;border-radius:10px;font-weight:bold}
+#notice{margin:0}
+@media(max-height:500px){video{max-height:33vh}#cameraPanel,dialog{padding:8px}p{margin:6px 0}}
 </style></head><body>
 <main>
 <header><b>Speak<span>Kai</span></b><button id="preview">Preview ↗</button></header>
@@ -59,10 +70,16 @@ nav button{min-width:44px;padding:0 11px}nav span{font-size:14px;font-weight:bol
 <label>Text width <output id="widthOut"></output><input id="width" type="range" min="35" max="88" value="80"></label>
 <div class="row"><button id="mirror" aria-pressed="false">↔ Mirror</button><button id="flip" aria-pressed="false">↕ Flip</button></div>
 <div class="row"><button id="night" aria-pressed="false">Dark mode</button><button id="center" aria-pressed="false">Center</button></div>
-<label><input type="checkbox" id="delay" checked>5-second countdown</label>
+<div class="row"><label><input type="checkbox" id="delay" checked>Reading countdown</label>
+<select id="seconds" aria-label="Start delay"><option value="5">5 sec</option><option value="10">10 sec</option><option value="15">15 sec</option></select></div>
+<label><input type="checkbox" id="sound" checked>Countdown beeps</label>
 <label><input type="checkbox" id="cue" checked>Reading guide</label>
 <label><input type="checkbox" id="full" checked>Full screen</label>
 <button class="primary" id="start">▶ &nbsp; Start reading</button>
+<button id="record">● Record video</button>
+<small>Recording always uses the selected delay. Video and audio stay on this device.</small>
+<p id="notice" role="status"></p>
+<button hidden id="review">Review last take</button>
 </aside></article>
 <footer><span id="save">Edits stay in this browser.</span><span>Tap to pause or resume · Drag to scroll · ↑ ↓ speed · Esc exit</span></footer>
 </main>
@@ -72,7 +89,18 @@ nav button{min-width:44px;padding:0 11px}nav span{font-size:14px;font-weight:bol
 <button id="exit">Exit</button><button id="reset" aria-label="Restart">↺</button><button class="primary" id="play">Play</button>
 <button id="slower" aria-label="Slower">−</button><span id="pace"></span><button id="faster" aria-label="Faster">+</button>
 <button id="smaller">A−</button><button id="larger">A+</button><span id="time"></span></nav>
+<div id="cameraPanel" hidden>
+<video id="camera" autoplay muted playsinline></video>
+<p id="hint">Allow camera and microphone access to preview.</p>
+<div class="row"><button id="cancelCamera">Cancel</button><button class="primary" id="begin" disabled>Start</button></div>
 </div>
+<button id="stop" hidden>Cancel</button>
+</div>
+<dialog id="take">
+<video id="result" controls playsinline></video>
+<p id="summary"></p>
+<div class="row"><button id="done">Close</button><a id="download">Save video</a><button id="share" hidden>Share</button></div>
+</dialog>
 <script>
 const originals=[
 `Two mountains outside your door. /1/ One basket in your hand. /1/ Would you start digging? Yu Gong did. /1/ A friend from another country hearing his story might ask, “Why didn’t he just move his house?”
@@ -186,7 +214,7 @@ const $=id=>document.getElementById(id), editor=$('script'), choice=$('choice'),
 const on=id=>$(id).getAttribute('aria-pressed')==='true';
 const drafts=originals.slice(),key='speakkai.tele.v1';
 let words,seconds,pos=0,distance,origin,running=false,deadline=0,last,frame,lock;
-const fields=['rate','size','width','delay','cue','full','mirror','flip','night','center'];
+const fields=['rate','size','width','delay','seconds','sound','cue','full','mirror','flip','night','center'];
 function prop(el){return el.type==='checkbox'?'checked':el.tagName==='BUTTON'?'ariaPressed':'value'}
 try{
  const saved=JSON.parse(localStorage.getItem(key)||'{}');
@@ -210,7 +238,8 @@ function update(){
  $('rateOut').textContent=$('pace').textContent=$('rate').value+' wpm';
  $('sizeOut').textContent=$('size').value+' px';
  $('widthOut').textContent=$('width').value+'%';
- $('start').disabled=$('preview').disabled=!text;
+ $('record').textContent='● Record video · '+$('seconds').value+'s';
+ $('record').disabled=$('start').disabled=$('preview').disabled=!text;
 }
 function select(){
  editor.value=drafts[choice.selectedIndex];editor.scrollTop=0;
@@ -242,21 +271,52 @@ function pause(){
  cancelAnimationFrame(frame);running=false;deadline=0;$('count').hidden=true;bar.hidden=false;
  $('play').textContent=pos>=1?'Replay':'Play';
 }
+let audio,previousCount;
+function beep(n){
+ if(!audio||audio.state!=='running')return;
+ const tone=audio.createOscillator(),gain=audio.createGain(),t=audio.currentTime;
+ tone.frequency.value=n===1?1040:740;
+ gain.gain.setValueAtTime(0,t);
+ gain.gain.linearRampToValueAtTime(.14,t+.008);
+ gain.gain.exponentialRampToValueAtTime(.0001,t+.15);
+ tone.connect(gain).connect(audio.destination);
+ tone.start(t);tone.stop(t+.16)
+}
 function tick(){
  const now=performance.now();
- if(deadline>now){$('count').textContent=Math.ceil((deadline-now)/1000)}
+ if(deadline>now){
+  const n=Math.ceil((deadline-now)/1000);
+  $('count').textContent=n;
+  if(n!==previousCount&&$('sound').checked&&deadline-now>300){
+   try{beep(n)}catch{}
+  }
+  previousCount=n
+ }
  else{
- if(deadline){deadline=0;$('count').hidden=true;last=now}
+ if(deadline){
+ if(session?.phase==='countdown'&&!startCapture())return;
+ deadline=0;$('count').hidden=true;last=now}
  pos=Math.min(1,pos+(now-last)/(1000*seconds));last=now;draw();
  if(pos>=1){pause();return}
  }
  frame=requestAnimationFrame(tick)
 }
 function play(){
+ if(session?.phase==='preview'||session?.phase==='finishing')return;
+ if(session?.phase==='countdown'&&running)return;
  if(running){pause();return}
  if(pos>=1)pos=0;
  running=true;bar.hidden=true;last=performance.now();
- if(!pos&&$('delay').checked){deadline=last+5000;$('count').hidden=false}
+ if(!pos&&(session?session.phase==='countdown':$('delay').checked)){
+  previousCount=0;
+  if($('sound').checked)try{
+   audio??=new (window.AudioContext||window.webkitAudioContext)();
+   if(audio.state!=='running')audio.resume().then(()=>{
+    if(deadline-performance.now()>300&&previousCount===Number($('seconds').value))beep(previousCount)
+   }).catch(()=>{})
+  }catch{}
+  deadline=last+1000*Number($('seconds').value);$('count').hidden=false
+ }
  tick()
 }
 async function awake(){
@@ -274,16 +334,17 @@ function openReader(auto){
  if(auto)play()
 }
 function closeReader(){
+ if(session){stopCapture();return}
  pause();reader.hidden=true;document.body.style.overflow='';
  lock?.release();lock=null;
  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
  else if(document.webkitFullscreenElement)document.webkitExitFullscreen()
 }
 document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&!reader.hidden)closeReader()});
-document.onvisibilitychange=()=>{if(document.hidden)pause();else{lock=null;awake()}};
+document.onvisibilitychange=()=>{if(document.hidden){if(session)stopCapture();else pause()}else{lock=null;awake()}};
 $('start').onclick=()=>openReader(true);$('preview').onclick=()=>openReader(false);
 $('exit').onclick=closeReader;$('play').onclick=play;
-function seek(p){pause();pos=Math.max(0,Math.min(1,p));draw();$('play').textContent=pos>=1?'Replay':'Play'}
+function seek(p){if(session&&session.phase!=='recording')return;pause();pos=Math.max(0,Math.min(1,p));draw();$('play').textContent=pos>=1?'Replay':'Play'}
 $('reset').onclick=()=>seek(0);$('seek').oninput=e=>seek(e.target.value/10000);
 function adjust(id,n){$(id).value=Number($(id).value)+n;update();layout();save()}
 $('slower').onclick=()=>adjust('rate',-5);$('faster').onclick=()=>adjust('rate',5);
@@ -303,4 +364,98 @@ document.onkeydown=e=>{
  const action={Space:play,Escape:closeReader,Home:()=>seek(0),ArrowUp:()=>adjust('rate',5),ArrowDown:()=>adjust('rate',-5),ArrowLeft:()=>seek(pos-5/seconds),ArrowRight:()=>seek(pos+5/seconds),Equal:()=>adjust('size',4),Minus:()=>adjust('size',-4)}[e.code];
  if(action){e.preventDefault();if(!e.repeat||e.code!=='Space')action()}
 }
+let session=null, lastFile=null;
+function release(stream){stream?.getTracks().forEach(track=>track.stop())}
+function finish(s,message){
+ if(session!==s)return;
+ session=null;
+ release(s.stream);
+ $('camera').srcObject=null;
+ $('cameraPanel').hidden=$('stop').hidden=true;
+ closeReader();
+ $('notice').textContent=message;
+}
+function stopCapture(){
+ const s=session;
+ if(!s||s.phase==='finishing')return;
+ if(s.phase!=='recording'){finish(s,'');return}
+ pause();
+ s.phase='finishing';
+ $('stop').textContent='Saving…';
+ if(s.recorder.state!=='inactive')s.recorder.stop();
+ release(s.stream)
+}
+$('stop').onclick=$('cancelCamera').onclick=stopCapture;
+$('record').onclick=async()=>{
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){
+  $('notice').textContent='Recording unavailable. Open this page over HTTPS in Safari or Chrome.';return
+ }
+ const s=session={phase:'preview'};
+ $('notice').textContent='';
+ openReader(false);bar.hidden=true;
+ $('cameraPanel').hidden=false;
+ $('begin').disabled=true;
+ $('begin').textContent='Start in '+$('seconds').value+'s';
+ $('hint').textContent='Allow camera and microphone access to preview.';
+ try{
+  const stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'},audio:true});
+  if(session!==s){release(stream);return}
+  s.stream=stream;
+  for(const track of stream.getTracks())track.onended=()=>{
+   if(session!==s)return;
+   if(s.phase==='recording'){s.interrupted=true;stopCapture()}
+   else if(s.phase!=='finishing')finish(s,'Camera or microphone disconnected.')
+  };
+  $('camera').srcObject=stream;
+  await $('camera').play();
+  if(session!==s)return;
+  $('hint').textContent='Check your framing. Only the camera and microphone will be recorded.';
+  $('begin').disabled=false
+ }catch(e){
+  finish(s,e.name==='NotAllowedError'?'Allow camera and microphone access in browser settings, then try again.':'Camera unavailable. Close other camera apps and try again.')
+ }
+};
+$('begin').onclick=()=>{
+ if(session?.phase!=='preview')return;
+ session.phase='countdown';
+ $('cameraPanel').hidden=true;
+ $('stop').hidden=false;
+ $('stop').textContent='Cancel';
+ play()
+};
+function startCapture(){
+ const s=session,chunks=[];
+ try{
+  const recorder=s.recorder=new MediaRecorder(s.stream);
+  recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+  recorder.onerror=()=>{s.interrupted=true;if(session===s)stopCapture()};
+  recorder.onstop=()=>{
+   if(session!==s)return;
+   if(!chunks.length){finish(s,'No video was captured. Try another browser.');return}
+   const type=(chunks[0].type||recorder.mimeType).split(';')[0];
+   const file=new File(chunks,['SpeakKai-'+Date.now()+(type.includes('mp4')?'.mp4':'.webm')],{type});
+   finish(s,'');
+   if(lastFile)URL.revokeObjectURL($('download').href);
+   lastFile=file;
+   $('result').src=$('download').href=URL.createObjectURL(file);
+   $('download').download=file.name;
+   $('summary').textContent=(s.interrupted?'Recording interrupted. ':'')+'Save this take before recording another or leaving the page.';
+   $('share').hidden=!navigator.canShare?.({files:[file]});
+   $('review').hidden=false;
+   $('take').showModal()
+  };
+  recorder.start(1000);
+  s.phase='recording';
+  $('stop').textContent='■ Stop recording';
+  return true
+ }catch{finish(s,'Could not start recording. Try another browser.');return false}
+}
+$('review').onclick=()=>$('take').showModal();
+$('done').onclick=()=>$('take').close();
+$('take').onclose=()=>$('result').pause();
+$('share').onclick=async()=>{
+ try{await navigator.share({files:[lastFile]})}
+ catch(e){if(e.name!=='AbortError')$('summary').textContent='Sharing unavailable. Use Save video instead.'}
+};
+window.addEventListener('pagehide',stopCapture);
 </script></body></html>
