@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:49:26.212Z",
+  "updatedAt": "2026-12-20T11:57:44.814825Z",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -890,6 +890,31 @@
               "zh": "• 我更喜欢 William 这周的演讲呈现，因为听起来更轻松、更容易听清。我觉得他的咬字更清楚了，“嗯”“啊”之类的填充词也少了，声音还比之前大了一点。整体来说，我能听出他在表达上有进步。\n\nWilliam 的咬字和清晰度比以前好多了。接下来，我希望他调整演讲稿的措辞，并加入适合不同听众和评委的例子。这个话题在其他人的生活里到底怎样体现？他现在讲得更清楚，也会更容易把这些例子讲明白。\n\n• 录像练习中，William 关于父母压力的开场问题让听众很容易进入话题。另一次排练中，他用“再努力一点”这句要求把压力具体说了出来。把这句原话提前，可以让听众在听比较抽象的解释之前，先记住一个具体时刻。"
             }
           ]
+        },
+        {
+          "id": "sat-foundations-2026-12-19",
+          "date": "2026-12-19",
+          "time": "15:00–16:30",
+          "homework": null,
+          "status": "held",
+          "classContent": {
+            "en": "Students imagined a color for the wind and explained their choices. They also rehearsed prepared speeches about expectations, pressure and what it means to improve.",
+            "zh": "同学们想象风的颜色，并解释自己的选择。大家还排练了准备好的演讲，探讨期待、压力以及怎样才算真正的进步。"
+          },
+          "students": [
+            {
+              "id": "ivy",
+              "name": "Ivy",
+              "en": "• Your answer about purple wind gave us a clear choice straight away. I especially liked the moment when you described what the wind carries from the soil and nearby farms. That gave us a way to experience something we cannot see. In your prepared speech, the comparison with glasses made a complicated idea easy to understand, and the question “Are you okay?” gave listeners something they could actually say.\n\n• In the wind answer, the connection between purple and nature needed one more step. You could start with what you smell on the breeze, describe the purple image it brings to mind and explain why that makes you want to protect nature. Give the message its own sentence before anyone prompts you. In your prepared speech, look up from the page and wait a beat after the question. Your simplest lines are worth giving us time to think about.",
+              "zh": "• 你一开口就告诉大家，风是紫色的。我特别喜欢你讲到风把泥土和附近农田的气味带过来的那一段。风看不见，你却让听众有办法感受到它。在准备好的演讲中，你用眼镜作比喻，把一个复杂的想法讲得很容易懂。那句“你还好吗？”也让听众知道，自己可以怎样开口关心别人。\n\n• 在即兴回答中，紫色和大自然之间还差一步。你可以先说风送来了什么气味，再描述脑海中出现的紫色画面，接着讲清楚为什么这个画面让你想保护大自然。试着在别人提醒之前，自己用一句话说出最想让大家记住的意思。在准备好的演讲里，问完那句话，可以把目光从稿纸上移开，看着听众停一拍。你说得最简单的那几句话，很值得大家多想一想。"
+            },
+            {
+              "id": "william",
+              "name": "William",
+              "en": "• Green for life and blue for loneliness gave your wind answer two very different moods. Your prepared speech became much stronger when you opened with “Stop pressuring me.” We heard the frustration before you explained it. You then turned to the judges and asked them to remember their own childhood. That is a good way to bring adults into a student’s experience.\n\n• In the impromptu answer, you spent part of the opening telling us the colors were important. Show us why sooner. What would we see moving in a green wind? What would you hear when the wind turns blue? In the prepared speech, lower the page for the opening exchange and give the parent and the child a beat between turns. The closing request for guidance brings the argument back to the family. Let us see your face when you make that request.",
+              "zh": "• 你用绿色表现生机，用蓝色表现孤独，让同一阵风有了两种很不一样的情绪。准备好的演讲一开始就说“别再催我了”，效果很好。你还没解释，我们就已经听出了那份着急。接着你请评委回想自己的童年，这样一来，成年人也能走进学生的处境。\n\n• 即兴回答的开头，你花了一些时间重复这两种颜色对你很重要。可以更早让我们看到原因。绿色的风吹过时，什么东西动了起来？风变蓝的时候，你又听到了什么？在准备好的演讲里，开场对话时把稿纸放低一点。家长和孩子轮流说话时，中间停一拍。结尾你提出希望家长教孩子怎么做，又把话题带回了家庭。说出这个请求时，让我们看到你的表情。"
+            }
+          ]
         }
       ]
     },
@@ -1280,6 +1305,31 @@
               "name": "Steven",
               "en": "• Steven’s answers were a little short. I’d like him to get more comfortable with the structure and use it to expand his answers so he can speak for longer.\n\n• From the recorded practice — Steven gave pairs of opposites, downstairs and upstairs and then the playground and the library, so the audience could anticipate the joke. The mall story had a clear consequence. Showing what happened after he went the other way at school would give that answer an ending too.",
               "zh": "• Steven 的回答有点短。我希望他更熟悉这个结构，再用它把自己的答案展开，练习讲得更久一些。\n\n• 录像练习中，Steven 用楼下和楼上、操场和图书馆这两组对比，让听众能预感到笑点。商场的故事有清楚的后果。学校的故事也可以讲讲往反方向走之后发生了什么，让回答有一个结局。"
+            }
+          ]
+        },
+        {
+          "id": "sat-introductory-2026-12-19",
+          "date": "2026-12-19",
+          "time": "16:30–18:30",
+          "homework": null,
+          "status": "held",
+          "classContent": {
+            "en": "Students practiced impromptu speaking about the smell of time, everyday mishaps and helping one another. They worked on connecting a story to a message for the audience.",
+            "zh": "同学们围绕时间的味道、生活中的小意外和互相帮助进行即兴演讲，练习怎样从故事中引出想对听众说的话。"
+          },
+          "students": [
+            {
+              "id": "stacey",
+              "name": "Stacey",
+              "en": "• When you said that time smelled like old books, I could already picture the scene. Then you opened a dusty book in your story, and we understood where your answer came from. I also liked the library example. You told us how many books you had to carry, what your friend did and how you felt about the help.\n\n• Listen to the difference between your two endings. In the first speech you asked us again what time smells like. In the library speech you left us with something we could do for another person. Try bringing that same sense of purpose to the book story. What did opening that book make you remember? Tell us in one sentence, pause and then say thank you. Your small, everyday stories already give you a good place to find a message.",
+              "zh": "• 你说时间闻起来像旧书，我一下子就想到了那个画面。接着你讲自己翻开一本落满灰尘的书，我们就明白这个答案是怎么来的了。我也很喜欢图书馆的例子。你说清楚了原来要搬多少本书、朋友做了什么，还说出了自己得到帮助时的感受。\n\n• 听一听这两次结尾有什么不同。第一次，你又问了大家一遍时间是什么味道。讲图书馆的故事时，你却让我们知道，自己可以为别人做一件什么事。旧书的故事也可以这样收尾。翻开那本书，让你想起了什么？用一句话告诉我们，停一下，再说谢谢。你已经很会从日常生活中找故事了，最想传达的意思常常就藏在这些小事里。"
+            },
+            {
+              "id": "hugo",
+              "name": "Hugo",
+              "en": "• Your strongest line in the speech about time came when you explained that even money cannot buy back a second that has passed. That gave the audience a reason to remember your unusual opening. You also have a good ear for comedy. When the doctor saw the same patient come back and asked why he was there again, the repeated visit made the line funny.\n\n• Sometimes a second joke arrives before we understand what the first one has to do with the question. In the teamwork speech, the clearest part was when one person brought the tools and another did the repair. Stay with that example for one more sentence. What would have taken longer if you had been alone? Keep the funny opening, pause for the reaction, then make that connection. You already know how to get our attention. Now give us one idea to take away.",
+              "zh": "• 讲时间的时候，你最有力量的一句话是，已经过去的一秒钟，花钱也买不回来。这就让大家明白了，为什么要记住你那个出人意料的开头。你也很会把握喜剧效果。医生看到同一个病人又回来了，问怎么又是你，正因为有了第二次看病，这句话才特别好笑。\n\n• 有时第一个笑点和题目有什么关系，我们还没听明白，第二个笑点就来了。讲合作时，最清楚的一段是一个人拿工具，另一个人动手修理。可以在这里多说一句。如果只有你一个人，哪一步会花更长时间？保留有趣的开头，等听众笑完，再把例子和观点连起来。你已经很会吸引大家的注意力了，接下来，让大家带走一个清楚的想法。"
             }
           ]
         }

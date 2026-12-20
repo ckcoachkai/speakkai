@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T11:49:26.212Z",
+  "updatedAt": "2026-12-20T11:57:44.814825Z",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -759,6 +759,25 @@
               "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-12&student=william"
             }
           ]
+        },
+        {
+          "id": "sat-foundations-2026-12-19",
+          "date": "2026-12-19",
+          "time": "15:00–16:30",
+          "homework": null,
+          "classContent": [
+            "Students imagined a color for the wind and explained their choices. They also rehearsed prepared speeches about expectations, pressure and what it means to improve."
+          ],
+          "students": [
+            {
+              "name": "Ivy",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-19&student=ivy"
+            },
+            {
+              "name": "William",
+              "feedbackUrl": "/fb/?class=sat-foundations&date=2026-12-19&student=william"
+            }
+          ]
         }
       ]
     },
@@ -1107,6 +1126,25 @@
             {
               "name": "Steven",
               "feedbackUrl": "/fb/?class=sat-introductory&date=2026-12-12&student=steven"
+            }
+          ]
+        },
+        {
+          "id": "sat-introductory-2026-12-19",
+          "date": "2026-12-19",
+          "time": "16:30–18:30",
+          "homework": null,
+          "classContent": [
+            "Students practiced impromptu speaking about the smell of time, everyday mishaps and helping one another. They worked on connecting a story to a message for the audience."
+          ],
+          "students": [
+            {
+              "name": "Stacey",
+              "feedbackUrl": "/fb/?class=sat-introductory&date=2026-12-19&student=stacey"
+            },
+            {
+              "name": "Hugo",
+              "feedbackUrl": "/fb/?class=sat-introductory&date=2026-12-19&student=hugo"
             }
           ]
         }
