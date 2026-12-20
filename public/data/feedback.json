@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T11:07:02.513931Z",
+  "updatedAt": "2026-12-20T11:49:26.212Z",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -5265,10 +5265,10 @@
               "zh": "• William 明确表达了人工智能能提供帮助的立场，也给出了具体例子，比如不会编程也能做游戏，不会弹钢琴也能创作音乐。他还区分了借助工具理解题目和直接拿到答案。可以减少重复用词，在不同例子之间停顿一下，把这个区别讲得更清楚。这些例子已经给了听众好几个理解他观点的角度。"
             },
             {
-              "id": "zario",
-              "name": "Zario",
-              "en": "• Zario built a clear three-part answer around AI making things up, doing the thinking for students, and producing convincing fake pictures or voices. His example of a fake image being passed from one friend to another showed how the problem could spread. He can slow down on the instruction to verify an example before sharing it and carry that action into his last line. His concrete example makes the broader warning easy to picture.",
-              "zh": "• Zario 从三个方面组织回答，讲到人工智能可能编造信息、代替学生思考，以及生成看起来很真的假图片或假声音。他用一张假图片被朋友转来转去的例子，说明问题怎么扩散。可以在讲到转发前要核实的时候放慢一点，并在最后一句再次点明这个行动。这个具体例子让听众很容易想象他提醒的风险。"
+              "id": "ariel",
+              "name": "Ariel",
+              "en": "• Ariel built a clear three-part answer around AI making things up, doing the thinking for students, and producing convincing fake pictures or voices. Her example of a fake image being passed from one friend to another showed how the problem could spread. She can slow down on the instruction to verify an example before sharing it and carry that action into her last line. Her concrete example makes the broader warning easy to picture.",
+              "zh": "• Ariel 从三个方面组织回答，讲到人工智能可能编造信息、代替学生思考，以及生成看起来很真的假图片或假声音。她用一张假图片被朋友转来转去的例子，说明问题怎么扩散。可以在讲到转发前要核实的时候放慢一点，并在最后一句再次点明这个行动。这个具体例子让听众很容易想象她提醒的风险。"
             },
             {
               "id": "sean",
@@ -5296,10 +5296,13 @@
             }
           ],
           "classContent": {
-            "en": "Students practiced answering whether AI is good or bad. They used examples from making videos and games, doing schoolwork, checking claims, and deciding when to rely on a tool or think through a task independently.",
-            "zh": "同学们练习回答“人工智能是好是坏？”他们用制作视频和游戏、做作业、核实说法等例子，讨论什么时候可以借助工具，什么时候应该自己理清思路。"
+            "en": "Students practiced answering whether AI is good or bad. They used examples from making videos and games, doing schoolwork, checking claims, and deciding when to rely on a tool or think through a task independently.\n\nWe wanted to have a bit of fun at the end of the semester, so the students created a story together and presented it as a group. We then shared the video. Sometimes we can have a lot of fun creating a speech together!",
+            "zh": "同学们练习回答“人工智能是好是坏？”他们用制作视频和游戏、做作业、核实说法等例子，讨论什么时候可以借助工具，什么时候应该自己理清思路。\n\n学期快结束了，我们想让最后这部分轻松有趣一点。大家一起编了一个故事，以小组的形式讲给大家听，之后我们也把视频发了出去。有时候，大家一起创作演讲也可以特别好玩！"
           },
-          "homework": null
+          "homework": {
+            "en": "Congratulations on finishing the semester! There’s no homework. If you’d like, you can watch your group’s video and try telling the story yourself.\n\nIf you feel like brainstorming ideas for a speech, what’s happening in the world right now that you’d like to share? What impact does it have on society? What makes you a credible person to speak about it?",
+            "zh": "恭喜大家完成了这学期的学习！这次没有作业。如果愿意，可以看看自己小组的视频，也可以试着自己讲一遍这个故事。\n\n如果想为演讲找些灵感，可以想一想，最近世界各地发生了哪些你想分享的事情？这件事对社会有什么影响？你来讲这个话题，为什么能让听众信服？"
+          }
         }
       ]
     },
