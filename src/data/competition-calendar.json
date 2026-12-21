@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "series": [
     {
       "id": "nhsdlc",
@@ -68,7 +68,7 @@
       "zh": "世界学者杯",
       "category": "multi",
       "source": "https://beta.scholarscup.org/calendar/",
-      "watch": "The organizer lists 2027 China regional rounds. A 2027 Global Round in mainland China, Hong Kong or Macao is still to be verified."
+      "watch": "The organizer lists 2027 China regional rounds and tentative August 6–11 dates for the Chongqing Global Round."
     },
     {
       "id": "stanford",
@@ -266,7 +266,7 @@
       "name": "NSDA Springboard",
       "category": "debate",
       "source": "https://www.tabroom.com/index/circuit/calendar.mhtml?circuit_id=222",
-      "watch": "January Springboard scrimmage registration opens December 1 on Tabroom. Entries go through the student's school and coach. Check each invitation for formats and China-local start times."
+      "watch": "Tabroom lists registration for January through March online scrimmages. Entries go through the student’s school or coach."
     },
     {
       "id": "learning-to-be-heard",
@@ -286,8 +286,10 @@
       "name": "NSDA U.S. Nationals",
       "category": "debate",
       "source": "https://www.thinkaloud.cn/%E4%BC%9A%E5%91%98%E4%BD%93%E7%B3%BB/",
-      "watch": "WSDA’s published rules describe a mainland selection pathway for the U.S. National Tournament. The 2027 mainland selection application and deadline are awaiting public confirmation.",
-      "details": "Contact WSDA at wsda@thinkaloud.cn for current mainland selection requirements."
+      "watch": "The published WSDA Winternational guide lists its World Schools Debate division as a mainland pathway to the 2027 U.S. National Tournament.",
+      "details": "The February 19–21 World Schools Debate division lists January 1 and 24 signup deadlines. High-school champions and runners-up must be in grades 9–12 in June 2027. Qualifying middle-school debaters must be in grades 6–8 then. Ask WSDA at wsda@thinkaloud.cn for the signup route and current requirements.",
+      "signup": "https://www.jingsailian.com/zonghe/1666116.html",
+      "signupLabel": "Read the WSDA Winternational entry guide"
     },
     {
       "id": "oxford-schools",
@@ -302,6 +304,12 @@
       "category": "speech",
       "source": "https://www.hongkongstories.com/student-story-slam",
       "watch": "The organizer says entries for 2027 open in January. The event is for Hong Kong secondary students. The deadline and live final date are pending."
+    },
+    {
+      "id": "open-floor-debate",
+      "name": "Open Floor Debate",
+      "category": "debate",
+      "source": "https://capstonedebate.com/debate-calendar/?competition=junior-charity-debate-open-2027"
     }
   ],
   "events": [
@@ -1252,14 +1260,15 @@
       "start": "2026-12-26",
       "end": "2026-12-27",
       "region": "mainland",
-      "place": "Shenzhen · Sendelta International Academy",
+      "place": "Shenzhen · Concord College of Sino Canada (Nanshan)",
       "format": "Public Forum, Junior World Schools & public speaking",
-      "source": "https://nhsdlc.org/en/news-en/#baoming",
+      "source": "https://open.seedasdan.com/academy/data/nhsdlc/sessions",
       "signup": "https://nhsdlc.org/en/news-en/#baoming",
       "signupLabel": "NHSDLC registration instructions",
       "signupNote": "Find your round, choose Sign Up and scan the official QR code with WeChat. Confirm current availability with NHSDLC.",
       "rules": "https://nhsdlc.org/en/fall-en/",
-      "eligibility": "Junior World Schools is for ages 7–13, with 3–5 students per team. Public Forum eligibility varies by division."
+      "eligibility": "Junior World Schools is for ages 7–13, with 3–5 students per team. Public Forum eligibility varies by division.",
+      "note": "NHSDLC’s current schedule lists Concord College of Sino Canada in Nanshan for debate and public speaking on December 26–27."
     },
     {
       "id": "wsda-jinan",
@@ -1269,10 +1278,10 @@
       "start": "2026-12-26",
       "end": "2026-12-27",
       "region": "mainland",
-      "place": "Jinan",
+      "place": "Jinan · Ramada Jinan for junior events",
       "format": "Original Oratory, Extemporaneous Debate (junior), Expository Speech",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1785",
-      "deadline": "Portal signup cutoff December 14, 2026.",
+      "deadline": "Registration closed December 14, 2026.",
       "divisions": [
         {
           "title": "Original Oratory",
@@ -1296,9 +1305,7 @@
           "deadline": "2026-12-14"
         }
       ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1785",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      "note": "Ramada Jinan hosts the December 27 junior events. The portal lists the venue for December 26 Original Oratory as pending."
     },
     {
       "id": "wsda-shanghai",
@@ -1308,11 +1315,11 @@
       "start": "2026-12-26",
       "end": "2026-12-27",
       "region": "mainland",
-      "place": "Shanghai · Adcote School for most divisions",
+      "place": "Shanghai · Adcote School",
       "format": "Public Forum Debate, Extemporaneous Debate (secondary), Original Oratory, Impromptu Speech, Interpretation",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1752",
-      "deadline": "Portal signup cutoff December 14, 2026.",
-      "note": "Adcote School, Shanghai hosts Public Forum, Extemporaneous Debate, Original Oratory and Interpretation. The portal lists the Impromptu Speech venue as pending. The Shanghai junior round is January 9–10.",
+      "deadline": "Registration closed December 14, 2026.",
+      "note": "Adcote School hosts all five divisions, including Impromptu Speech on December 27. The Shanghai junior round is January 9–10.",
       "divisions": [
         {
           "title": "Public Forum Debate",
@@ -1324,7 +1331,7 @@
         {
           "title": "Extemporaneous Debate (secondary)",
           "start": "2026-12-26",
-          "end": "2026-12-27",
+          "end": "2026-12-26",
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1757",
           "deadline": "2026-12-14"
         },
@@ -1349,10 +1356,7 @@
           "source": "https://mp.ebaoming.cn/eventDetail?eventId=1755",
           "deadline": "2026-12-14"
         }
-      ],
-      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1752",
-      "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check availability and register."
+      ]
     },
     {
       "id": "nhsdlc-wuhan",
@@ -1362,14 +1366,13 @@
       "start": "2026-12-26",
       "end": "2026-12-27",
       "region": "mainland",
-      "place": "Wuhan · Cogdel Cranleigh High School",
+      "place": "Wuhan · previously listed at Cogdel Cranleigh High School",
       "format": "Public Forum, Junior World Schools & public speaking",
-      "source": "https://nhsdlc.org/en/news-en/#baoming",
-      "signup": "https://nhsdlc.org/en/news-en/#baoming",
-      "signupLabel": "NHSDLC registration instructions",
-      "signupNote": "Find your round, choose Sign Up and scan the official QR code with WeChat. Confirm current availability with NHSDLC.",
+      "source": "https://open.seedasdan.com/academy/data/nhsdlc/sessions",
       "rules": "https://nhsdlc.org/en/fall-en/",
-      "eligibility": "Junior World Schools is for ages 7–13, with 3–5 students per team. Public Forum eligibility varies by division."
+      "eligibility": "Junior World Schools is for ages 7–13, with 3–5 students per team. Public Forum eligibility varies by division.",
+      "status": "Provisional",
+      "note": "The previously listed December 26–27 round is absent from NHSDLC’s current schedule. Confirm the date and venue with NHSDLC before making plans."
     },
     {
       "id": "nhsdlc-shanghai-speech",
@@ -1462,6 +1465,39 @@
       "signupNote": "Open the division you want in the WSDA portal to check availability and register."
     },
     {
+      "id": "wsda-2027-mpc-speech",
+      "series": "wsda",
+      "title": "8th MPC Speech Competition",
+      "short": "MPC Speech",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "region": "mainland",
+      "place": "China · city and venue pending",
+      "format": "Expository Speech and Original Oratory",
+      "eligibility": "Grades 1–3 and 4–6 for Expository Speech. Grades 7–12 for Original Oratory.",
+      "details": "Listed in the WSDA portal as 第八届蘑菇杯. Open the entry for your speech division to register.",
+      "source": "https://mp.ebaoming.cn/eventDetail?eventId=1833",
+      "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1833",
+      "signupLabel": "Register for Expository Speech",
+      "deadline": "Portal signup cutoff December 31, 2026.",
+      "divisions": [
+        {
+          "title": "Expository Speech · grades 1–3 and 4–6",
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "deadline": "2026-12-31",
+          "source": "https://mp.ebaoming.cn/eventDetail?eventId=1833"
+        },
+        {
+          "title": "Original Oratory · grades 7–12",
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "deadline": "2026-12-31",
+          "source": "https://mp.ebaoming.cn/eventDetail?eventId=1834"
+        }
+      ]
+    },
+    {
       "id": "fltrp-finals",
       "series": "fltrp",
       "title": "FLTRP Cup regional finals window",
@@ -1546,7 +1582,7 @@
       "start": "2027-01-09",
       "end": "2027-01-10",
       "region": "mainland",
-      "place": "Shanghai",
+      "place": "Shanghai · Adcote School",
       "format": "Extemporaneous Debate (junior), Expository Speech",
       "source": "https://mp.ebaoming.cn/eventDetail?eventId=1760",
       "deadline": "Portal signup cutoff December 28, 2026.",
@@ -1590,6 +1626,44 @@
       "details": "Submit a video up to one minute long and one or two written sentences explaining your idea. Selected entrants can earn full or partial scholarships to TED Summer School."
     },
     {
+      "id": "nsda-springboard-scrimmage-10",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 10",
+      "short": "NSDA Springboard 10",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Live speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on January 12, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42322",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42322",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42322"
+    },
+    {
+      "id": "nsda-springboard-scrimmage-11",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 11",
+      "short": "NSDA Springboard 11",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Recorded speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on January 14, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42326",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42326",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42326"
+    },
+    {
       "id": "edu-asow",
       "series": "edu",
       "title": "Asia Schools Open Winter",
@@ -1603,6 +1677,24 @@
       "note": "Ages 13–18.",
       "signup": "https://edudrift.com/online-competitions/asow/#pricing",
       "signupLabel": "Choose an entry"
+    },
+    {
+      "id": "open-floor-junior-charity-2027",
+      "series": "open-floor-debate",
+      "title": "Junior Charity Debate Open 2027",
+      "short": "Junior Charity Debate",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "region": "online",
+      "place": "Online · Zoom and Discord",
+      "zone": "China time",
+      "format": "Modified Junior World Schools Debate",
+      "eligibility": "Elementary grades 4–6 and middle school grades 7–9. The organizer has a separate novice classification.",
+      "deadline": "Organizer registration closes January 3, 2027 at 11:59 p.m. China time.",
+      "details": "Open Floor Debate runs the event in support of the Singapore Cancer Society. The tournament has four impromptu preliminary rounds. The organizer’s form lists SGD 90 per debater.",
+      "source": "https://capstonedebate.com/debate-calendar/?competition=junior-charity-debate-open-2027",
+      "signup": "https://form.jotform.com/262811486005050",
+      "signupLabel": "Register a team with Open Floor Debate"
     },
     {
       "id": "wsda-online-january-2",
@@ -1772,6 +1864,25 @@
       "details": "The organizer lists a HK$490 entry fee and requires memorized recitation. If choosing your own material, follow the submission rules."
     },
     {
+      "id": "nsda-springboard-scrimmage-12",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 12",
+      "short": "NSDA Springboard 12",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Live speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on January 26, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42333",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42333",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42333"
+    },
+    {
       "series": "nhsdlc",
       "source": "https://open.seedasdan.com/academy/data/nhsdlc/sessions",
       "signup": "https://nhsdlc.org/en/news-en/#baoming",
@@ -1804,6 +1915,25 @@
       "place": "Chengdu · Griffin International Academy",
       "format": "Expository Speech, Declamation, Original Oratory and English Poetry",
       "eligibility": "Elementary grades 1–3 and 4–6 can enter Expository Speech, Declamation or Original Oratory. Middle and high school can enter Original Oratory. English Poetry has age bands from 3–4 through 6–7."
+    },
+    {
+      "id": "nsda-springboard-scrimmage-13",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 13",
+      "short": "NSDA Springboard 13",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Recorded speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on January 28, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42334",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42334",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42334"
     },
     {
       "id": "nhsdlc-elite",
@@ -1945,6 +2075,25 @@
       "rules": "https://nhsdlc.org/en/fall-en/"
     },
     {
+      "id": "nsda-springboard-scrimmage-14",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 14",
+      "short": "NSDA Springboard 14",
+      "start": "2027-02-16",
+      "end": "2027-02-16",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Recorded speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on February 16, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42335",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42335",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42335"
+    },
+    {
       "id": "esu-youth-macao",
       "series": "esu-y",
       "title": "ESU Youth Public Speaking Competition Asian Round",
@@ -1956,6 +2105,25 @@
       "format": "English public speaking",
       "source": "https://www.seedcomp.asia/esuypsc-en/",
       "note": "Ages 6–16. The Asian Round is for qualifying medalists from the first round."
+    },
+    {
+      "id": "nsda-springboard-scrimmage-15",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 15",
+      "short": "NSDA Springboard 15",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Live speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on February 18, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42336",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42336",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42336"
     },
     {
       "id": "wsda-winternational-2027-secondary",
@@ -1995,7 +2163,9 @@
       ],
       "signup": "https://mp.ebaoming.cn/eventDetail?eventId=1829",
       "signupLabel": "WSDA registration and details",
-      "signupNote": "Open the division you want in the WSDA portal to check eligibility and register."
+      "signupNote": "Open the division you want in the WSDA portal to check eligibility and register.",
+      "note": "The published entry guide also lists World Schools Debate on February 19–21 with an NSDA Nationals qualification pathway. Ask WSDA for the World Schools signup route.",
+      "rules": "https://www.jingsailian.com/zonghe/1666116.html"
     },
     {
       "id": "esu-int-macao",
@@ -2075,6 +2245,44 @@
       "signupNote": "Open the division you want in the WSDA portal to check eligibility and register."
     },
     {
+      "id": "nsda-springboard-scrimmage-16",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 16",
+      "short": "NSDA Springboard 16",
+      "start": "2027-02-23",
+      "end": "2027-02-23",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Recorded speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on February 23, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42337",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42337",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42337"
+    },
+    {
+      "id": "nsda-springboard-scrimmage-17",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 17",
+      "short": "NSDA Springboard 17",
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Live speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on February 25, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42338",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42338",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42338"
+    },
+    {
       "series": "nhsdlc",
       "source": "https://open.seedasdan.com/academy/data/nhsdlc/sessions",
       "signup": "https://nhsdlc.org/en/news-en/#baoming",
@@ -2090,6 +2298,25 @@
       "place": "Online",
       "format": "Public Forum Debate",
       "eligibility": "The organizer lists varsity and varsity novice divisions."
+    },
+    {
+      "id": "nsda-springboard-scrimmage-18",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 18",
+      "short": "NSDA Springboard 18",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Recorded speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on March 4, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42339",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42339",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42339"
     },
     {
       "id": "toc-digital-3",
@@ -2136,6 +2363,25 @@
       "note": "Hong Kong full-time secondary students in S1–S6 or equivalent. Preliminary entry is through a school or individually."
     },
     {
+      "id": "nsda-springboard-scrimmage-19",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 19",
+      "short": "NSDA Springboard 19",
+      "start": "2027-03-11",
+      "end": "2027-03-11",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Live speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on March 11, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42340",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42340",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42340"
+    },
+    {
       "id": "wsc-2027-nanjing",
       "series": "wsc",
       "title": "Nanjing Round",
@@ -2150,6 +2396,44 @@
       "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl.",
       "signup": "https://registration.scholarscup.org/?round=2027-nanjing",
       "signupLabel": "Register with World Scholar’s Cup"
+    },
+    {
+      "id": "nsda-springboard-scrimmage-20",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 20",
+      "short": "NSDA Springboard 20",
+      "start": "2027-03-16",
+      "end": "2027-03-16",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Recorded speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on March 16, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42341",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42341",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42341"
+    },
+    {
+      "id": "nsda-springboard-scrimmage-21",
+      "series": "nsda-springboard",
+      "title": "NSDA Springboard Scrimmage 21",
+      "short": "NSDA Springboard 21",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "region": "online",
+      "place": "Online · NSDA Campus",
+      "zone": "U.S. Central time",
+      "format": "Live speech, debate & Congress",
+      "deadline": "Tabroom lists registration closing at noon U.S. Central time on March 18, 2027. Check the invitation for any earlier deadlines.",
+      "eligibility": "The program has Open and Rising Stars divisions. Entries go through a school or coach. Ask NSDA to confirm eligibility for your school and division.",
+      "note": "The calendar uses the U.S. organizer date. Check the event schedule for the start time in China.",
+      "source": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42342",
+      "signup": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42342",
+      "signupLabel": "Register on Tabroom",
+      "rules": "https://www.tabroom.com/index/tourn/events.mhtml?tourn_id=42342"
     },
     {
       "id": "hkfyg-district",
@@ -2396,6 +2680,21 @@
       "details": "The program combines team debate, collaborative writing, the Scholar’s Challenge and the Scholar’s Bowl.",
       "signup": "https://registration.scholarscup.org/?round=2027-dalian",
       "signupLabel": "Register with World Scholar’s Cup"
+    },
+    {
+      "id": "wsc-2027-chongqing-global",
+      "series": "wsc",
+      "title": "Chongqing Global Round",
+      "short": "WSC Chongqing Global",
+      "start": "2027-08-06",
+      "end": "2027-08-11",
+      "region": "mainland",
+      "place": "Chongqing · venue pending",
+      "status": "Provisional",
+      "format": "Team debate, collaborative writing & academic challenges",
+      "note": "World Scholar’s Cup lists these dates as tentative in its calendar. Venue and registration details are pending.",
+      "eligibility": "Junior and Senior divisions. Global Round qualification is required.",
+      "source": "https://scholarscup.org/calendar/2027-chongqing-global/"
     },
     {
       "id": "future-voices-provincial",
