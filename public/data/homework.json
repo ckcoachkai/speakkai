@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T11:57:44.814825Z",
+  "updatedAt": "2026-12-22T11:15:06.644Z",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2119,11 +2119,12 @@
           "date": "2026-12-18",
           "time": "15:40–17:40",
           "homework": {
-            "title": "Practice your own speech",
+            "title": "Rehearse your WSAT speech · 练习 WSAT 演讲",
             "steps": [
-              "Practice your own speech."
+              "Practice the speech you’ve prepared on your WSAT topic. As you rehearse, notice which parts you like and which parts you’re less happy with. Be ready to deliver your speech in our next class.",
+              "请练习自己围绕 WSAT 主题准备的演讲。练习时，想一想哪些部分你很喜欢，哪些部分你还不太满意。请做好准备，下节课上台演讲。"
             ],
-            "prepareFor": "Speech practice"
+            "prepareFor": "Deliver your speech next class · 下节课上台演讲"
           },
           "classContent": [
             "Today everyone worked on their own speech. We went through three parts of each story. What happened, and what problem did you face? How did you solve it, or what could you have done differently? What did you learn, and how can the audience use that message in their own lives?",
@@ -2529,6 +2530,36 @@
             {
               "name": "Stephen",
               "feedbackUrl": "/fb/?class=fri-later&date=2026-12-11&student=stephen"
+            }
+          ]
+        },
+        {
+          "id": "fri-later-2026-12-18",
+          "date": "2026-12-18",
+          "time": "18:00–20:00",
+          "homework": {
+            "title": "Impromptu speaking worksheets · 即兴演讲练习单",
+            "steps": [
+              "If you have time, try to finish the printed ESTP worksheets I handed out in class for impromptu speaking practice.",
+              "如果有时间，请尽量完成我在课上发给大家的纸质 ESTP 即兴演讲练习单。"
+            ],
+            "prepareFor": "ESDP finals practice · ESDP 决赛练习"
+          },
+          "classContent": [
+            "Steven joined Molly and Zoe for impromptu speaking practice. We focused on answering questions on the spot to help Steven prepare for the ESDP finals."
+          ],
+          "students": [
+            {
+              "name": "Steven",
+              "feedbackUrl": "/fb/?class=fri-later&date=2026-12-18&student=stephen"
+            },
+            {
+              "name": "Molly",
+              "feedbackUrl": "/fb/?class=fri-later&date=2026-12-18&student=molly"
+            },
+            {
+              "name": "Zoe",
+              "feedbackUrl": "/fb/?class=fri-later&date=2026-12-18&student=zoey"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T13:13:08.493Z",
+  "updatedAt": "2026-12-22T11:15:06.644Z",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2544,8 +2544,8 @@
           "date": "2026-12-18",
           "time": "15:40–17:40",
           "homework": {
-            "en": "Practice your own speech.",
-            "zh": "练习自己的演讲。"
+            "en": "Practice the speech you’ve prepared on your WSAT topic. As you rehearse, notice which parts you like and which parts you’re less happy with. Be ready to deliver your speech in our next class.",
+            "zh": "请练习自己围绕 WSAT 主题准备的演讲。练习时，想一想哪些部分你很喜欢，哪些部分你还不太满意。请做好准备，下节课上台演讲。"
           },
           "status": "held",
           "classContent": {
@@ -3043,6 +3043,40 @@
               "name": "Stephen",
               "en": "• Stephen joined us for extra practice and took the first turn. He spoke for about 45 seconds before he couldn’t figure out what to say next. For approximately the final 30 seconds, he stood without speaking.\n\n• I’d like him to work on expanding his answer and continuing to develop his ideas when he runs out of things to say. Being able to keep going will help him use more of his speaking time.\n\n• Taking that first turn gave him a starting point for practice. Let’s build on it by developing the answer a little further each time.\n\n• From the recorded practice — In a recorded soccer answer, Stephen explained how playing with friends affects his mood, which gives listeners who don’t play soccer a reason to care. Instead of repeating the feeling, a single moment on the field would help us see what changed. That connection to his own life is worth developing.",
               "zh": "• Stephen 来加练，第一轮第一个上台。他讲了大约 45 秒，之后想不出接下来要说什么。最后大约 30 秒，他一直站着，没有继续说。\n\n• 我希望他练习怎样把答案展开，以及在想不到下一句时，怎样继续发展自己的想法。能接着说下去，就能更充分地利用发言时间。\n\n• 这次第一个上台，给了他一个可以继续练习的起点。接下来可以在这个基础上，每次把答案再往下讲一点。\n\n• 录像练习中，在一段关于足球的录像回答里，Stephen 解释了和朋友踢球怎样影响自己的心情，让不踢足球的听众也有理由关心这个话题。可以少重复这种感受，多讲一个球场上的具体片段，让大家看到发生了什么变化。这种与自己生活的联系值得继续写下去。"
+            }
+          ]
+        },
+        {
+          "id": "fri-later-2026-12-18",
+          "date": "2026-12-18",
+          "time": "18:00–20:00",
+          "status": "held",
+          "classContent": {
+            "en": "Steven joined Molly and Zoe for impromptu speaking practice. We focused on answering questions on the spot to help Steven prepare for the ESDP finals.",
+            "zh": "Steven 和 Molly、Zoe 一起练习了即兴演讲。这节课我们重点练习了如何现场回答问题，帮助 Steven 为 ESDP 决赛做准备。"
+          },
+          "homework": {
+            "en": "If you have time, try to finish the printed ESTP worksheets I handed out in class for impromptu speaking practice.",
+            "zh": "如果有时间，请尽量完成我在课上发给大家的纸质 ESTP 即兴演讲练习单。"
+          },
+          "students": [
+            {
+              "id": "stephen",
+              "name": "Steven",
+              "en": null,
+              "zh": null
+            },
+            {
+              "id": "molly",
+              "name": "Molly",
+              "en": null,
+              "zh": null
+            },
+            {
+              "id": "zoey",
+              "name": "Zoe",
+              "en": null,
+              "zh": null
             }
           ]
         }
