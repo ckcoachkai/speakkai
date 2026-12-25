@@ -647,7 +647,25 @@ body:not(.home) #level::before,body:not(.home) #level button[aria-pressed=true]:
 
 </style>
   
-</head>
+<style>
+.gear{width:42px;height:42px;border-radius:50%;color:#121212;flex:none}
+.gear:hover,.gear:focus-visible{background:#eee}
+.foot{position:relative;padding-inline:42px}
+.foot .gear{position:absolute;right:0;top:50%;transform:translateY(-50%)}
+#settings{width:min(410px,94vw);padding:clamp(16px,5vw,26px);overflow:auto;max-height:92dvh}
+#settings form{font:600 16px/1.3 var(--headline)}
+#settings h2{font-size:26px;letter-spacing:-.04em;margin:0}
+#settings label{display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:54px;border-top:1px solid #dedede}
+#settings select{color:#111;background:#fff;border:1.5px solid #111;border-radius:10px;padding:7px 8px;font:inherit;width:46%;min-height:39px}
+#settings input{width:23px;height:23px;accent-color:#111;margin-right:6px}
+#settings .dialog-head{padding:0;margin-bottom:12px}
+#settings p{font:400 14px/1.4 system-ui;color:#555;margin:4px 0 16px}
+#settings .save{font:inherit;color:white;background:black;padding:13px 30px;border-radius:24px}
+#settings .reset{font:inherit;text-decoration:underline;text-underline-offset:4px}
+#settings .actions-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#dismiss{width:40px;height:40px}
+@media(max-width:370px){.home #launch-meta{gap:6px}#settings form{font-size:15px}}
+</style></head>
 <body data-phase="ready" class="home">
   <a id="edition" href="index.html?edition=2" aria-label="Open Speak60 V2 with one million questions" title="One million questions"><span>V2</span><b>1M</b></a>
   <main>
@@ -676,7 +694,7 @@ body:not(.home) #level::before,body:not(.home) #level button[aria-pressed=true]:
           </div>
         </div>
       </div>
-      <div id="launch-meta"><button class="help" id="intro-help" aria-haspopup="dialog">Help</button><span class="length"><i data-icon="timer"></i>60 seconds</span></div>
+      <div id="launch-meta"><button class="help" id="intro-help" aria-haspopup="dialog">Help</button><span class="length"><i data-icon="timer"></i><span id="lengthText">60 seconds</span></span><button class="gear" title="Settings" aria-label="Settings" aria-haspopup="dialog"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M10 2h4l.7 2.7 2 .9 2.5-1.3 2.2 3.6-2 2 .2 2.4 2.2 1.8-1.9 3.8-2.8-.8-2.1 1.5-.6 3.1h-4.6l-.7-3-2.2-1.4-2.7.9-2-3.9 2.2-2 .1-2.2-2-2L4.7 4.4l2.6 1.2 2-.9Z"/><circle cx="12" cy="12" r="3.6"/></svg></button></div>
       <div class="toolbar">
         <button id="categories" title="Change categories" aria-haspopup="dialog"><i data-icon="grid"></i><span id="category-name">All categories</span><i data-icon="chevron"></i></button>
         <nav id="level" aria-label="Difficulty">
@@ -715,7 +733,7 @@ body:not(.home) #level::before,body:not(.home) #level button[aria-pressed=true]:
           </div>
         </div>
       </section>
-      <section class="clock-area" aria-label="One-minute speech timer">
+      <section class="clock-area" aria-label="Speech timer">
         <div class="clock">
           <div class="wave" aria-hidden="true"></div>
           <div class="clock-readout"><span id="ready-label" hidden>Get ready</span><time id="clock" role="timer" aria-label="One minute remaining" datetime="PT60S">01:00</time></div>
@@ -726,18 +744,30 @@ body:not(.home) #level::before,body:not(.home) #level button[aria-pressed=true]:
           <button class="secondary action" id="next"><i data-icon="shuffle"></i><span>New prompt</span></button>
         </div>
       </section>
-      <div class="foot">
-        <button id="restart" hidden><i data-icon="history"></i> Reset minute</button>
+      <div class="foot"><button class="gear" title="Settings" aria-label="Settings" aria-haspopup="dialog"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M10 2h4l.7 2.7 2 .9 2.5-1.3 2.2 3.6-2 2 .2 2.4 2.2 1.8-1.9 3.8-2.8-.8-2.1 1.5-.6 3.1h-4.6l-.7-3-2.2-1.4-2.7.9-2-3.9 2.2-2 .1-2.2-2-2L4.7 4.4l2.6 1.2 2-.9Z"/><circle cx="12" cy="12" r="3.6"/></svg></button>
+        <button id="restart" hidden><i data-icon="history"></i> Restart timer</button>
         <div class="status" id="status" role="status"></div>
       </div>
     </div>
   </main>
-  <dialog id="intro" aria-labelledby="intro-title">
+  <dialog id="settings" aria-labelledby="settings-title">
+<form id="options">
+<div class="dialog-head"><h2 id="settings-title">Settings</h2><button type="button" id="dismiss" aria-label="Cancel"><i data-icon="close"></i></button></div>
+<label>Spin duration<select name="spin"></select></label>
+<label>Spin speed<select name="speed"></select></label>
+<label>Prep time<select name="prep"></select></label>
+<label>Speaking time<select name="speech"></select></label>
+<label>Auto-start timer<input name="auto" type="checkbox"></label>
+<label>Sound effects<input name="sound" type="checkbox"></label>
+<p>Timing changes apply to the next round.</p>
+<div class="actions-row"><button type="button" class="reset" id="defaults">Reset defaults</button><button type="submit" class="save">Save</button></div>
+</form></dialog>
+<dialog id="intro" aria-labelledby="intro-title">
     <div class="dialog-head"><h2 id="intro-title">How to play</h2><button id="close-intro" aria-label="Close help"><i data-icon="close"></i></button></div>
     <p class="level-intro">Simple uses short questions for grades 1–6. Hard has the original prompts. Switching levels during a round starts a new prompt.</p>
     <p lang="zh-Hans">简单版适合小学一至六年级，进阶版保留原来的题目。中途切换难度会重新抽题。</p>
-    <p>Tap Categories and check one or more boxes. Tap Done to keep your choices. Press PUSH to draw a prompt. You get 5 seconds to think and 60 seconds to speak.</p>
-    <p lang="zh-Hans">点击类别，勾选一个或多个类别，点击 Done 保存。按 PUSH 抽题。准备 5 秒，再说 60 秒。</p>
+    <p>Tap Categories and check one or more boxes. Tap Done to keep your choices. Press PUSH to draw a prompt. Use Settings to change the spin, prep time and speaking time.</p>
+    <p lang="zh-Hans">点击类别，勾选一个或多个类别，点击 Done 保存。按 PUSH 抽题。点击设置可调整抽题、准备和演讲时间。</p>
     <p>Stuck? Tap Help to pause and read both languages. Tap Go to continue.</p>
     <p lang="zh-Hans">没看懂？按 Help 暂停并查看中英文解释。准备好后按 Go 继续。</p>
     <button class="primary action" id="intro-go"><i data-icon="play"></i>Go</button>
@@ -813,6 +843,7 @@ function schedule(events){
    const run=()=>{
     if(!valid()||left() < -450)return;
     const clip=media[key];
+    clip.loop=key==='drum';
     clip.currentTime=key==='drum'?Math.min(Math.max(0,-left()/1000),clip.duration||0):0;
     clip.play().catch(()=>{if(valid())report?.('Sound unavailable. Check your device volume.')});
    };
@@ -827,7 +858,7 @@ function schedule(events){
    if(ctx.state!=='running'){fallback();return}
    if(key==='tick'&&left() < -450)return;
    const node=ctx.createBufferSource();
-   node.buffer=buffer;node.connect(ctx.destination);nodes.add(node);
+   node.loop=key==='drum';node.buffer=buffer;node.connect(ctx.destination);nodes.add(node);
    node.onended=()=>{nodes.delete(node);node.disconnect()};
    node.start(ctx.currentTime+Math.max(0,left())/1000,key==='drum'?Math.max(0,-left())/1000:0);
   }).catch(fallback);
@@ -843,7 +874,7 @@ const result=document.getElementById('result');
 const colors=['#ff443b','#397bff','#ffdd27','#19c875'];
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
 // A rapid continuous scroll, with a longer last step for the landing.
-const duration=1200;
+
 let landing=Math.floor(Math.random()*colors.length);
 function colorPrompt(){
  // Pick once, before drawing. The colored result is the last card in the reel.
@@ -882,18 +913,23 @@ function fitCards(cards){
  cards.forEach((card,i)=>{if(sizes[i])card.style.fontSize=sizes[i]+'px'});
 }
 
-function reveal(pool,chosen,onFinish){
+function reveal(pool,chosen,settings,onFinish){
+ const duration=settings.spin*1000;
+ if(!duration){onFinish();return}
  const still=reduced.matches||typeof reel.animate!=='function';
  const available=pool.filter(c=>c.id!==chosen.id);
- const count=Math.min(still?4:16,available.length);
+ if(!available.length){onFinish();return}
+ const count=still?Math.min(4,settings.spin,available.length):settings.speed*settings.spin;
+ let deck=[];
  const cues=Array.from({length:count},(_,i)=>{
    if(still)return duration*i/count;
    const t=i/count;
    return duration*(.79*t+.21*t**6);
  });
  const cards=cues.map((_,i)=>{
-   const index=Math.floor(Math.random()*available.length);
-   const [card]=available.splice(index,1);
+   if(!deck.length)deck=available.slice();
+   const index=Math.floor(Math.random()*deck.length);
+   const [card]=deck.splice(index,1);
    // Four continuous color bands keep the faster text from flashing rapidly.
    const band=Math.floor(i*colors.length/count);
    return candidate(card,colors[(landing+band)%colors.length]);
@@ -926,16 +962,16 @@ function reveal(pool,chosen,onFinish){
    const frames=[];
    for(const [i,ms] of cues.entries()){
      const next=cues[i+1]??duration;
-     const transition=(next-ms)*(i===cards.length-1 ? .94 : .83);
+     const transition=next-ms;
      frames.push({transform:position(i),offset:ms/duration},
-       {transform:position(i),offset:(next-transition)/duration,easing:i===cards.length-1?'cubic-bezier(.18,.42,.12,1)':'cubic-bezier(.32,.05,.42,1)'});
+       {transform:position(i),offset:(next-transition)/duration,easing:i===cards.length-1?'cubic-bezier(.18,.42,.12,1)':'linear'});
    }
    frames.push({transform:position(cards.length),offset:1});
    animation=reel.animate(frames,{duration,fill:'both'});
    animation.onfinish=complete;
    timers.push(setTimeout(complete,duration+200));
  }
- play('drum');
+ if(!still)play('drum');
 }
 
 return {colorPrompt,reveal,skipReveal};
@@ -978,8 +1014,8 @@ document.querySelectorAll('i[data-icon]').forEach(el=>el.outerHTML=icon(el.datas
 
 return {icon};
 })();
-modules["timing.mjs"] = (()=>{
-const SPEECH=60000, ROUND=SPEECH+5000;
+modules["timing.mjs"] = ({speech,prep})=>{
+const SPEECH=speech*1000, ROUND=SPEECH+prep*1000;
 // Show all five seconds. Sound only the last three of each countdown.
 const points=[SPEECH+3000,SPEECH+2000,SPEECH+1000,3000,2000,1000,0];
 function cues(ms){
@@ -988,11 +1024,11 @@ function cues(ms){
 }
 function clockReadout(ms){
  const prep=ms>SPEECH,seconds=Math.ceil((prep?ms-SPEECH:ms)/1000);
- return {prep,seconds,label:prep?String(seconds):seconds===60?'01:00':'00:'+String(seconds).padStart(2,'0')};
+ return {prep,seconds,label:prep?String(seconds):String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')};
 }
 
 return {ROUND,SPEECH,clockReadout,cues};
-})();
+};
 modules["million.js"] = (()=>{
 // Stable question numbers. Each deck contains 100 subjects, 50 or 100 contexts
 // and 10 questions. Only materialize the cards a speaker actually sees.
@@ -1099,7 +1135,16 @@ modules["app.js"] = (()=>{
 const {colorPrompt,reveal,skipReveal} = modules["reveal.js"];
 const {unlock,play,schedule,quiet,setAudio} = modules["audio.js"];
 const {icon} = modules["icons.js"];
-const {SPEECH,ROUND,cues,clockReadout} = modules["timing.mjs"];
+const defaults={spin:5,speed:20,prep:5,speech:60,auto:true,sound:true};
+const choices={spin:[0,1,2,3,4,5,6,7,8,9,10],speed:[13,20,26],prep:[0,3,5,10,15,30,60],speech:[15,30,45,60,90,120,180,300]};
+const settings={...defaults},key='speak60.settings.v1';
+try{
+ const saved=JSON.parse(localStorage.getItem(key));
+ for(const k of Object.keys(defaults)){
+   if(choices[k]?choices[k].includes(saved?.[k]):typeof saved?.[k]==='boolean')settings[k]=saved[k];
+ }
+}catch{}
+let {SPEECH,ROUND,cues,clockReadout}=modules["timing.mjs"](settings);
 let toastTimer;
 const $=id=>document.getElementById(id), body=document.body;
 const params=new URLSearchParams(location.search);
@@ -1202,7 +1247,34 @@ function push(){
 }
 $('launch').onclick=push;
 function toast(t){clearTimeout(toastTimer);$('toast').textContent=t;$('toast').classList.add('show');toastTimer=setTimeout(()=>$('toast').classList.remove('show'),1800)}
-setAudio(true,toast);
+const dialog=$('settings'),fields=$('options').elements;
+for(const [k,values] of Object.entries(choices)){
+ for(const n of values)fields[k].add(new Option(k==='speed'?({13:'Classic',20:'Fast',26:'Turbo'})[n]:n?n+' sec':'Off',n));
+}
+function fillSettings(values){
+ for(const k of Object.keys(defaults))fields[k][choices[k]?'value':'checked']=values[k];
+ fields.speed.disabled=!Number(fields.spin.value);
+}
+function applySettings(){
+ setAudio(settings.sound,toast);
+ $('lengthText').textContent=settings.speech+' seconds';
+}
+applySettings();
+fields.spin.onchange=()=>fields.speed.disabled=!Number(fields.spin.value);
+$('defaults').onclick=()=>fillSettings(defaults);
+$('dismiss').onclick=()=>dialog.close();
+for(const gear of document.querySelectorAll('.gear'))gear.onclick=()=>{
+ if(launchPending)return;
+ skipReveal();
+ if(active())toggle();
+ fillSettings(settings);dialog.showModal();
+};
+$('options').onsubmit=e=>{
+ e.preventDefault();
+ for(const k of Object.keys(defaults))settings[k]=choices[k]?Number(fields[k].value):fields[k].checked;
+ applySettings();dialog.close();
+ try{localStorage.setItem(key,JSON.stringify(settings))}catch{toast('Settings saved for this visit only.')}
+};
 // Size against the actual rendered width and height, including sublines.
 function maximize(min,max,set,ok){
  set(max);
@@ -1345,8 +1417,8 @@ function draw(){
  const next=nextCard();
  state('drawing');present(next);
  const previews=preview(next);
- reveal(previews,next,()=>{
-   begin();
+ reveal(previews,next,settings,()=>{
+   if(settings.auto)begin();else state('ready');
    if(!usingPointer)$('start').focus({preventScroll:true});
  });
 }
@@ -1381,7 +1453,7 @@ function state(s){
    ready:['play','Start timer',''],
    preparing:['pause','Pause',''],
    running:['pause','Pause',''],
-   help:['play','Go',remaining?'Paused · Take your time':'Go starts a new minute'],
+   help:['play','Go',remaining?'Paused · Take your time':'Go starts a new round'],
    paused:['play','Resume',''],
    done:['play','Try again','Time’s up!']
  }[s];
@@ -1390,7 +1462,7 @@ function state(s){
  $('restart').hidden=s!=='paused';
  $('status').textContent=msg;updateClock();
 }
-function reset(){clearInterval(timer);quiet();remaining=ROUND;flip(false);state('ready')}
+function reset(){({SPEECH,ROUND,cues,clockReadout}=modules["timing.mjs"](settings));clearInterval(timer);quiet();remaining=ROUND;flip(false);state('ready')}
 function tick(){
  if(!active())return;
  remaining=Math.max(0,deadline-performance.now());
@@ -1400,7 +1472,7 @@ function tick(){
 }
 function begin(){
  if(!current||atHome())return;
- if(!remaining)remaining=ROUND;
+ if(!remaining)reset();
  if(phase==='help')flip(false);
  clearInterval(timer);
  deadline=performance.now()+remaining;
@@ -1499,7 +1571,7 @@ let usingPointer=false;
 document.addEventListener('pointerdown',()=>{usingPointer=true});
 document.addEventListener('keydown',e=>{
  if(e.key==='Tab')usingPointer=false;
- if(panel.open||intro.open||e.altKey||e.metaKey||e.ctrlKey||e.repeat||!ready||launchPending)return;
+ if(dialog.open||panel.open||intro.open||e.altKey||e.metaKey||e.ctrlKey||e.repeat||!ready||launchPending)return;
  if(e.key.toLowerCase()==='n'){e.preventDefault();atHome()?push():draw();return}
  if(e.code==='Space'&&(usingPointer||e.target.tagName!=='BUTTON'||e.target.id==='start')){
    e.preventDefault();atHome()?push():toggle();
