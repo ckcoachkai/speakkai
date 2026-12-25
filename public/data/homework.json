@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T11:15:06.644Z",
+  "updatedAt": "2026-12-25T11:04:35.248Z",
   "timeZone": "Asia/Shanghai",
   "classes": [
     {
@@ -2142,6 +2142,21 @@
             {
               "name": "Wendy",
               "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-18&student=wendy"
+            }
+          ]
+        },
+        {
+          "id": "fri-afternoon-2026-12-25",
+          "date": "2026-12-25",
+          "time": "15:40–17:40",
+          "homework": null,
+          "classContent": [
+            "I demonstrated six ways to use our hands in a speech. We started with a relaxed resting position, including a variation for speaking online. I opened my palms to welcome the audience and showed how a short forward movement can emphasize a point. When I said, “When I went to Paris…,” I extended one arm to show the location.\n\nFor “good vs bad,” I reached up high for good and down low for bad. For “A or B,” I held out both palms at the same height, with one choice on each side. “Pizza or an apple?”"
+          ],
+          "students": [
+            {
+              "name": "Ethan Xu",
+              "feedbackUrl": "/fb/?class=fri-afternoon&date=2026-12-25&student=ethan"
             }
           ]
         }
