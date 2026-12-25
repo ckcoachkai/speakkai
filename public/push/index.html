@@ -919,14 +919,14 @@ function reveal(pool,chosen,settings,onFinish){
  const still=reduced.matches||typeof reel.animate!=='function';
  const available=pool.filter(c=>c.id!==chosen.id);
  if(!available.length){onFinish();return}
- const count=still?Math.min(4,settings.spin,available.length):settings.speed*settings.spin;
+ // The old curve took 0.79 / speed seconds per card at launch.
+ // Keep saved speed choices and double that initial rate throughout the cruise.
+ const rate=2*settings.speed/.79;
+ const brake=500;
+ const cruise=rate*(duration-brake)/1000;
+ const count=still?Math.min(4,settings.spin,available.length):Math.round(cruise+rate*brake/2000);
  let deck=[];
- const cues=Array.from({length:count},(_,i)=>{
-   if(still)return duration*i/count;
-   const t=i/count;
-   return duration*(.79*t+.21*t**6);
- });
- const cards=cues.map((_,i)=>{
+ const cards=Array.from({length:count},(_,i)=>{
    if(!deck.length)deck=available.slice();
    const index=Math.floor(Math.random()*deck.length);
    const [card]=deck.splice(index,1);
@@ -953,20 +953,19 @@ function reveal(pool,chosen,settings,onFinish){
  finish=complete;
  const position=i=>'translateY(-'+i*100+'%)';
  if(still){
-   // Keep four real color previews even with motion disabled.
-   cues.forEach((time,i)=>{
-     if(i)timers.push(setTimeout(()=>{reel.style.transform=position(i)},time));
-   });
+   for(let i=1;i<count;i++){
+     timers.push(setTimeout(()=>{reel.style.transform=position(i)},duration*i/count));
+   }
    timers.push(setTimeout(complete,duration));
  }else{
-   const frames=[];
-   for(const [i,ms] of cues.entries()){
-     const next=cues[i+1]??duration;
-     const transition=next-ms;
-     frames.push({transform:position(i),offset:ms/duration},
-       {transform:position(i),offset:(next-transition)/duration,easing:i===cards.length-1?'cubic-bezier(.18,.42,.12,1)':'linear'});
-   }
-   frames.push({transform:position(cards.length),offset:1});
+   // Match the incoming velocity at the join, then ease to rest on the result.
+   const slope=rate*brake/1000/(count-cruise);
+   const frames=[
+     {transform:position(0),offset:0,easing:'linear'},
+     {transform:position(cruise),offset:1-brake/duration,
+      easing:'cubic-bezier(0.333333,'+slope/3+',0.666667,1)'},
+     {transform:position(count),offset:1}
+   ];
    animation=reel.animate(frames,{duration,fill:'both'});
    animation.onfinish=complete;
    timers.push(setTimeout(complete,duration+200));
