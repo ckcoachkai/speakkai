@@ -262,3 +262,106 @@ header,.nav,.brand,.head,.line,.transport,.flow,#save .flow,footer{min-width:0}
  #turnHint{bottom:5px;right:8px;border-radius:6px;padding:3px 4px;background:#101319e8}
  .face #orbit{min-height:260px}
 }
+
+/* The coach stays next to the speaker. Its two cues have different
+   shapes as well as colors, and never pulse or cover the whole image. */
+.source{container-type:inline-size}
+#coachBar{
+ display:flex;align-items:center;gap:clamp(4px,1.2cqw,12px);flex-wrap:wrap;
+ padding:5px clamp(8px,2cqw,16px);background:#1b2028;border-block:1px solid #303641;
+ font-size:14px;line-height:1.2
+}
+#coachBar>strong{font-size:14px;font-weight:650;margin-right:auto}
+#coachBar label,#coachBar button{
+ display:inline-flex;gap:6px;align-items:center;justify-content:center;min-height:38px;
+ min-width:36px;border-radius:8px;padding:5px 9px;border:1px solid transparent;
+ background:transparent;font-weight:550;cursor:pointer;user-select:none
+}
+#coachBar label:hover,#coachBar button:hover{background:#2b3340}
+#coachBar input{margin:0;flex:none;height:16px;width:16px}
+#coachBar label:has(input:not(:checked)),#cueSound[aria-pressed=false]{color:#b3bac6}
+#coachBar label:has(input:not(:checked)) small{visibility:hidden}
+#coachBar small{font:550 12px var(--mono);color:#c0cee5}
+#coachBar button{border-color:#434b59;font-size:13px;min-width:40px}
+#coachBar button[aria-pressed=true]{color:#d9e8ff;background:#263349;border-color:#425e86}
+#coachBar button svg{width:18px;height:18px}
+#cueAudioNote,#testNote{font-size:13px;color:var(--gold);padding:6px 12px}
+#testNote{min-height:30px;padding:4px 0;margin-bottom:0}
+#coachFrame{
+ position:absolute;right:8px;top:10px;max-width:58%;padding:4px 8px;
+ border-radius:6px;background:#0a0c10d9;color:#f1f3f9;font-size:clamp(12px,2cqw,15px);
+ font-weight:500;pointer-events:none
+}
+#coachView{
+ position:absolute;inset:auto 0 0;display:flex;align-items:flex-end;justify-content:center;
+ gap:clamp(5px,1cqw,11px);padding:clamp(7px,2cqw,20px);
+ pointer-events:none
+}
+.handCall{--cue:#ff615c}
+.faceCall{--cue:#ffda66}
+.cueCall{
+ display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(7px,1.5cqw,14px);min-width:0;
+ padding:clamp(6px,1.1cqw,14px) clamp(12px,2.2cqw,24px);border:2px solid var(--cue);
+ background:#090a0ef5;color:#fff;box-shadow:0 3px 15px #0005;
+ border-radius:clamp(11px,2cqw,21px);font-size:clamp(21px,4.6cqw,44px);
+ line-height:1.08;letter-spacing:-.025em
+}
+.cueCall svg{width:clamp(40px,9.6cqw,86px);height:clamp(40px,9.6cqw,86px);color:var(--cue)}
+.cueCall strong,.cueCall small{display:block;text-wrap:balance}
+.cueCall small{font-size:clamp(11px,1.8cqw,16px);letter-spacing:0;color:var(--cue);margin-bottom:3px}
+.cueCall small:empty{display:none}
+#coachView:has(#cueHands:not([hidden])):has(#cueFace:not([hidden])) .cueCall{
+ padding:clamp(6px,1cqw,10px) clamp(7px,1.6cqw,14px);font-size:clamp(15px,3.1cqw,31px);
+ gap:clamp(5px,1.1cqw,11px);flex:0 1 auto;max-width:52%
+}
+#coachView:has(#cueHands:not([hidden])):has(#cueFace:not([hidden])) svg{
+ width:clamp(28px,7cqw,66px);height:clamp(28px,7cqw,66px)
+}
+#coachDialog{width:min(480px,94vw);max-height:90vh;max-height:90dvh}
+#coachDialog .line{flex-wrap:wrap}
+#coachDialog .line button,#coachDialog select{min-height:41px}
+#coachDialog p{font-size:14px}
+#coachDialog>p:last-child{font-size:13px;margin-bottom:0}
+.coachExample{border:1px solid #404550;border-radius:12px;background:#13161b;padding:14px;margin-top:12px}
+.coachExample h3{display:flex;align-items:center;gap:8px;color:var(--fg);margin:0;font-size:17px}
+.coachExample h3 svg{color:var(--cue);width:25px;height:25px}
+.coachExample.testing{border-color:var(--cue);box-shadow:0 0 0 1px var(--cue)}
+.coachExample.testing h3{color:var(--cue)}
+.coachExample .line>*{flex:1;min-width:0}
+.coachExample select{font-size:14px}
+@container (max-width:575px){
+ #coachBar{justify-content:space-between;gap:3px;font-size:13px}
+ #coachBar label{padding:5px;gap:5px}
+ #coachBar>strong{display:none}
+ #coachBar label:first-of-type{margin-left:0}
+ #coachBar #cueSound{margin-left:auto}
+ #coachBar button{margin-left:2px}
+}
+@container (max-width:400px){
+ #coachBar{padding:4px 7px}
+ #coachBar label{padding:5px 4px}
+ #coachBar button{padding:5px 8px}
+ #coachBar small{font-size:11px}
+ #intro{padding:12px 20px;gap:6px}
+ #intro p{font-size:12px;max-width:95%}
+}
+@container (max-width:315px){
+ #cueSound span{display:none}
+ #coachBar{gap:2px;padding:4px 6px}
+ #coachBar label{gap:4px;padding:4px 2px}
+ #coachBar button{min-width:36px;padding:4px}
+ .cueCall{font-size:19px}
+}
+@media(max-width:440px){
+ #coachDialog{padding:14px}
+ #coachDialog .line{gap:6px}
+ .coachExample{padding:12px}
+ .coachExample select,.coachExample button{font-size:13px;padding-left:7px}
+ .coachExample button{padding-right:7px}
+}
+@media(max-width:360px){
+ .coachExample .line>*{flex:1 1 100%}
+}
+.coachLog{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 22px;border-top:1px solid #303641;padding-top:12px}
+.coachLog b{width:100%}
+.log .coachLog p{margin-top:0}
