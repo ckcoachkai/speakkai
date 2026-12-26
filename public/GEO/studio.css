@@ -137,3 +137,128 @@ dialog p{color:#c6cbd4;line-height:1.55;margin:6px 0 14px}
 @media(max-width:445px){.flow{gap:4px}.flow button{padding:6px 8px;font-size:12px;gap:5px}.options{justify-content:space-between}.flow.options{gap:1px}.opt input{width:14px;height:14px}#micLabel span{font-size:12px}.flow svg{width:15px}.controlbar{gap:4px}.controlbar button,.controlbar select{font-size:12px;padding-inline:6px}.controlbar select{padding-right:20px}.controlbar button{gap:5px}.brand{gap:6px}.brand img{width:26px;height:26px}h1{font-size:18px}#quality{font-size:11px}#intro p{font-size:12px}.log{grid-template-columns:1fr}#regions{grid-template-columns:repeat(2,1fr)}.track:not(:only-child) small{font-size:11px}.track:not(:only-child) b{font-size:12px}.opt{padding:4px 2px}.flow{flex-wrap:wrap}footer{font-size:12px}.line>span{font-size:11px}}
 @media(max-width:355px){#start svg,#load svg{display:none}.controlbar{flex-wrap:wrap}.nav .tabs button{padding-inline:6px}h1{font-size:16px}.brand img{display:none}.head{flex-wrap:wrap}.track:not(:only-child) canvas:last-child{display:none}.opt{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Live practice controls stay reachable on smaller screens and with zoom. */
+.local-note{font-size:13px;color:#d4d7df;line-height:1.35}
+#info .line:first-child,#movie .line:first-child{position:sticky;top:-20px;z-index:1;background:#191c22;padding:10px 0}
+#info button,#movie button,#confirm button{min-height:40px}
+#info #tested{flex:1 1 160px}
+#info[open],#movie[open],#confirm[open]{overflow:auto}
+#question{line-height:1.2}
+#reason{margin-top:12px}
+body:has(dialog[open]){overflow:hidden}
+#render{scroll-margin-top:8px}
+#progress{max-width:100%}
+#save,#render,.options,.controlbar,#save .flow,.head{min-width:0}
+#save .flow,.controlbar,.options{flex-wrap:wrap}
+#save a,.render a{padding:8px 11px}
+#seek{min-height:30px;min-width:54px;touch-action:pan-y}
+#time,#position,.timer{font-variant-numeric:tabular-nums;white-space:nowrap}
+#mesh:focus-visible{outline-offset:-3px}
+#views button{min-height:34px}
+#languages button{min-width:39px}
+#video,#still{background:#08090b}
+#quality:empty{display:none}
+#info .line:first-child h2,#movie .line:first-child h2{line-height:1.16}
+header,.nav,.brand,.head,.line,.transport,.flow,#save .flow,footer{min-width:0}
+#guide p,.notice,#tested,#movieText,.foot{overflow-wrap:anywhere}
+#guide p,#movieText{font-size:15px}
+#info .line:last-child{border-top:1px solid var(--line);padding-top:12px;margin-top:6px}
+#trackNote{text-align:right}
+@media(max-width:920px){
+ .source .head{flex-wrap:wrap;row-gap:2px}
+ .source .head h2{white-space:nowrap}
+ .source .head #time{margin-left:auto}
+ .source .head #quality{white-space:normal;overflow-wrap:anywhere;margin-left:auto}
+ .transport{flex-wrap:wrap;padding:8px 9px 0}
+ .transport button,.strip button,.tabs button,button.sub{min-height:36px}
+ .controlbar button,.controlbar select{min-height:38px}
+ .transport #seek{flex:1 1 65px}
+ .opt{min-height:36px}
+ .stage .controlbar{padding:9px;gap:5px}
+ #limit{min-width:0}
+ #save .flow{flex-wrap:wrap}
+ .insights .head select{min-height:33px}
+ .tracks .line{gap:5px}
+ #people .track{white-space:normal}
+ #people .track b,#people .track small{line-height:1.25;overflow-wrap:anywhere}
+}
+@media(max-width:765px){
+ .strip .flow{flex-wrap:wrap}
+ .nav .tabs button{min-width:40px}
+ .controlbar{justify-content:space-between}
+ #intro .local-note{font-size:12px}
+ .nav button,#help,.opt{min-height:37px}
+ .transport,.controlbar,.strip button{font-size:13px}
+ #save{gap:10px;padding:13px 0}
+ #save .flow:first-child button{flex:1}
+ #start,#load{min-height:40px}
+ .options{justify-content:space-between}
+ #intro{gap:6px;padding:16px}
+ .head .timer{font-size:14px}
+ #geometry{font-size:12px}
+ #trackNote{text-align:left}
+ footer{align-items:flex-start}
+}
+@media(max-width:445px){
+ #intro p{max-width:96%;line-height:1.28}
+ #intro h3{max-width:95%;line-height:1.22}
+ .flow,.options{row-gap:3px}
+ .stage .controlbar{gap:5px;padding:8px}
+ .stage .controlbar button,.stage .controlbar select{flex:1 1 auto}
+ .stage .controlbar select{width:auto;max-width:100%}
+ #rec{margin-left:0}
+ #save a{padding:7px 9px;font-size:13px}
+ #save select{padding-right:22px}
+ .tracks .line{align-items:baseline}
+ #help{min-width:37px}
+ .transport #seek{order:4;flex-basis:100%;margin:0}
+ .transport #position{order:2;font-size:12px;margin:auto}
+ .transport #listen{order:3}
+ .transport button{min-width:66px}
+ .line,.head{flex-wrap:wrap}
+ #quality{font-size:10.5px}
+ #origin{font-size:11px}
+ #info .line:first-child,#movie .line:first-child{top:-14px}
+ dialog{padding:14px;max-height:90dvh}
+ #intro .reticle{width:33px;margin:0}
+ #intro .reticle svg{width:19px}
+ #regions,.log{gap:10px}
+}
+@media(max-width:370px){
+ .stage .controlbar{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .stage .controlbar select,.stage .controlbar button{width:100%}
+ .stage .controlbar button{justify-content:center}
+ .stage .controlbar select{text-align:center}
+ .flow #start,.flow #load{flex:1 0 auto}
+ .brand h1{font-size:16px}
+ #micLabel{margin-right:auto}
+ #quality{order:3;flex-basis:100%;text-align:left;margin:0}
+ #intro .local-note{font-size:11px}
+ .source .head{min-height:43px}
+ #views button{font-size:12px;padding:4px}
+ .insights .head select{max-width:59%}
+ .nav .tabs button{min-width:34px}
+ button#obj{font-size:12px}
+ .readout{left:10px}
+ footer{flex-wrap:wrap;gap:7px}
+}
+@media(max-width:310px){
+ header{flex-wrap:wrap;padding:7px 0}
+ .brand{flex:1 0 100%}
+ .nav{justify-content:space-between;width:100%}
+ #intro .reticle{display:none}
+ .stage .controlbar{display:flex}
+ #views{flex-wrap:wrap}
+}
+@media(max-height:480px) and (orientation:landscape){
+ .stage .screen{min-height:175px}
+ .reticle{width:34px}
+ #intro{gap:4px;padding:12px}
+ .strip{padding:6px 0}
+}
+
+@media(max-width:370px){
+ #turnHint{bottom:5px;right:8px;border-radius:6px;padding:3px 4px;background:#101319e8}
+ .face #orbit{min-height:260px}
+}

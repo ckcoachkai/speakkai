@@ -7,11 +7,12 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; media-src 'self' blob:; img-src 'self' blob: data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Speaker Lens · SpeakKai</title>
+<link rel="canonical" href="https://speakkai.com/geo/">
 <meta name="description" content="Practice with your camera or a local video. Compare individual gestures, explore face geometry in 3D, and follow the sound of your voice.">
 <!-- This standalone camera workspace has its own high contrast controls. Skip editorial-theme.css -->
 <link rel="icon" href="./symbol.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./studio.css">
-<script defer src="./main.js"></script>
+<link rel="stylesheet" href="./studio.css?v=20261226a">
+<script defer src="./main.js?v=20261226a"></script>
 </head>
 <body>
 <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -28,7 +29,7 @@
 <div class="shell">
 <header><div class="brand"><img width="36" height="36" src="./symbol.svg" alt=""><h1>Speaker Lens</h1><span class="by">SPEAKKAI</span></div>
  <div class="nav"><span class="private"><svg><use href="#ic-lock"/></svg><span data-i>On device</span></span>
- <div id="languages" class="tabs" aria-label="Language / 语言"><button id="en" lang="en" aria-pressed="true">EN</button><button id="cn" lang="zh-CN" aria-pressed="false">简中</button></div>
+ <div id="languages" role="group" class="tabs" aria-label="Language / 语言"><button id="en" lang="en" aria-pressed="true">EN</button><button id="cn" lang="zh-CN" aria-pressed="false">简中</button></div>
  <button id="help" class="sub"><svg><use href="#ic-help"/></svg><span data-i>Help</span></button></div>
 </header>
 <main>
@@ -36,6 +37,7 @@
  <div class="flow">
   <button id="start" class="primary"><svg><use href="#ic-cam"/></svg><span data-i>Start camera</span></button>
   <button id="load"><svg><use href="#ic-video"/></svg><span data-i>Open video</span></button>
+  <span id="localOnly" hidden data-i>Camera unavailable. Choose a local video.</span>
   <input id="file" type="file" accept="video/*" hidden>
   <button id="endSource" hidden class="warn" data-i>Close source</button>
   <label id="micLabel" class="opt"><input type="checkbox" id="mic"><svg><use href="#ic-mic"/></svg><span data-i>Microphone</span></label>
@@ -46,19 +48,20 @@
  <label class="opt"><input type="checkbox" id="mirror"><span data-i>Mirror</span></label>
  </div>
 </section>
-<div class="render" id="render" hidden><span id="renderLabel" role="status"></span><progress id="progress" value="0" max="100"></progress><button id="cancel" data-i>Cancel export</button><button id="retry" data-i hidden>Retry export</button><a id="saveSource" hidden data-i>Save original</a></div>
+<div class="render" id="render" hidden><span id="renderLabel" role="status"></span><progress id="progress" aria-labelledby="renderLabel" value="0" max="100"></progress><button id="cancel" data-i>Cancel export</button><button id="retry" data-i hidden>Retry export</button><a id="saveSource" hidden data-i>Save original</a></div>
 <div class="notice" role="status" id="notice" hidden></div>
 <div class="stage">
  <section class="panel source">
   <div class="head"><h2><span class="led" id="led"></span><span id="name" data-i>Studio</span></h2><span id="quality"></span><strong class="timer" id="time">00:00.0</strong></div>
-  <div class="screen" id="screen"><video playsinline id="video" muted></video><canvas id="still" hidden></canvas>
+  <div class="screen" id="screen"><video playsinline disablepictureinpicture id="video" muted></video><canvas id="still" hidden></canvas>
    <div id="intro"><div class="reticle"><svg><use href="#ic-cam"/></svg></div>
     <h3 data-i>Practice solo or together</h3>
     <p data-i>Fit up to four people in frame. Keep hands in view.</p>
+    <span class="local-note" data-i>Video and audio stay on this device.</span>
    </div>
    <span class="badge" id="recBadge" hidden></span>
   </div>
-  <div class="transport" hidden id="player"><button id="play" data-i>Play</button><input type="range" id="seek" aria-label="Position" data-a="Position" min="0" max="1" step=".001" value="0"><span id="position"></span><button id="listen" data-i>Sound off</button></div>
+  <div class="transport" hidden id="player"><button id="play" data-i>Play</button><input type="range" id="seek" aria-describedby="position" aria-label="Position" data-a="Position" min="0" max="1" step=".001" value="0"><span id="position"></span><button id="listen" data-i>Sound off</button></div>
   <div class="controlbar">
    <select id="limit" aria-label="Take length" data-a="Take length"><option value="0" data-i>Continuous</option><option value="10">10 s</option><option value="15">15 s</option></select>
    <button id="restart" disabled data-i>Restart</button>
@@ -75,7 +78,7 @@
    <span id="turnHint"><svg><use href="#ic-rotate"/></svg><span data-i>Drag to turn</span></span>
   </div>
   <div id="geometry" class="foot"></div>
-  <div class="views tabs" id="views"><button data-view="live" data-i>Follow</button><button data-view="0" data-i>Front</button><button data-view="45" aria-pressed="true">45°</button><button data-view="90" data-i>Profile</button></div>
+  <div class="views tabs" id="views" role="group" aria-label="3D view" data-a="3D view"><button data-view="live" data-i>Follow</button><button data-view="0" data-i>Front</button><button data-view="45" aria-pressed="true">45°</button><button data-view="90" data-i>Profile</button></div>
  </section>
 </div>
 <section class="tracks"><div class="line"><h2 id="count" data-i>Speakers</h2><span id="trackNote" data-i>Separate tracks · shared sound</span></div><div id="people"></div></section>
@@ -106,10 +109,10 @@
 <footer><span data-i>Practice with everyone’s permission. Media stays on this device.</span> <a href="./credits.txt" rel="noopener" target="_blank" data-i>Credits</a></footer>
 </main>
 </div>
-<dialog id="info"><div class="line"><h2 data-i>How it works</h2><button autofocus data-close data-i>Close</button></div><div id="guide"></div>
+<dialog id="info" aria-labelledby="infoTitle"><div class="line"><h2 id="infoTitle" data-i>How it works</h2><button autofocus data-close data-i>Close</button></div><div id="guide"></div>
 <div class="line"><button id="verify" data-i>Check tracking engine</button><span role="status" id="tested"></span></div></dialog>
-<dialog id="movie"><div class="line"><h2 data-i>Review recording</h2><button autofocus data-close data-i>Close</button></div><video id="playback" controls playsinline></video><p id="movieText"></p></dialog>
-<dialog id="confirm"><h2 id="question"></h2><p id="reason"></p><div class="line"><button id="no" data-i>Cancel</button><button id="yes" class="primary"></button></div></dialog>
+<dialog id="movie" aria-labelledby="reviewTitle"><div class="line"><h2 id="reviewTitle" data-i>Review recording</h2><button autofocus data-close data-i>Close</button></div><video id="playback" controls playsinline></video><p id="movieText"></p></dialog>
+<dialog id="confirm" aria-labelledby="question" aria-describedby="reason"><h2 id="question"></h2><p id="reason"></p><div class="line"><button id="no" data-i>Cancel</button><button id="yes" class="primary"></button></div></dialog>
 <noscript>Enable JavaScript to use Speaker Lens. 请启用 JavaScript 来使用此功能。</noscript>
 </body>
 </html>
